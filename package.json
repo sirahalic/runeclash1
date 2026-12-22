@@ -7,7 +7,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "import:content": "node scripts/import-content.mjs",
-    "validate:content": "node scripts/validate-content.mjs"
+    "validate:content": "node scripts/validate-content.mjs",
+    "generate:content": "node scripts/generate-wikidata-content.mjs",
+    "test:content-generator": "node --test scripts/generate-wikidata-content.test.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",
