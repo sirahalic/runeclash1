@@ -69,16 +69,30 @@ async function insert(table, rows) {
 let insertedTasks = 0, insertedTranslations = 0, skippedTasks = 0;
 for (let i = 0; i < batch.length; i += 100) {
   const chunk = batch.slice(i, i + 100);
-  const taskRows = chunk.map(t => ({
+  // Preflight existing content hashes so a duplicate with a different ID is skipped cleanly.
+  const hashes = chunk.map(t => t.content_hash);
+  for (let h = 0; h < hashes.length; h += 50) {
+    const group = hashes.slice(h, h + 50);
+    const query = group.map(v => encodeURIComponent(v)).join(',');
+    const check = await fetch(url + '/rest/v1/tasks?select=content_hash&content_hash=in.(' + query + ')', {
+      headers: { apikey:key, Authorization:'Bearer ' + key }
+    });
+    if (!check.ok) throw new Error('Provera duplikata nije uspela: HTTP ' + check.status + ' ' + await check.text());
+    const existing = new Set((await check.json()).map(x => x.content_hash));
+    for (const t of chunk) if (existing.has(t.content_hash)) t._duplicate_hash = true;
+  }
+  const uniqueChunk = chunk.filter(t => !t._duplicate_hash);
+  skippedTasks += chunk.length - uniqueChunk.length;
+  const taskRows = uniqueChunk.map(t => ({
     id:t.id, round_type:t.round_type, arena_scope:t.arena_scope ?? 'global',
     country_code:t.country_code ?? null, payload:t.payload, active:t.active ?? false,
     category:t.category ?? 'opste', difficulty:t.difficulty,
     source_name:t.source_name ?? null, source_url:t.source_url ?? null,
     verified_at:t.verified_at ?? null, content_hash:t.content_hash
   }));
-  const inserted = await insert('tasks', taskRows);
+  const inserted = uniqueChunk.length ? await insert('tasks', taskRows) : [];
   insertedTasks += inserted.length;
-  skippedTasks += chunk.length - inserted.length;
+  skippedTasks += uniqueChunk.length - inserted.length;
   const insertedIds = new Set(inserted.map(t => t.id));
   const translations = [];
   for (const task of chunk) if (insertedIds.has(task.id)) {
