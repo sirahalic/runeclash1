@@ -10,7 +10,6 @@ const PROPS={
  P17:{category:'geografija',sr:'država',en:'country',qs:'U kojoj državi se nalazi „{item}“?',qe:'In which country is “{item}” located?'},
  P30:{category:'geografija',sr:'kontinent',en:'continent',qs:'Na kom kontinentu se nalazi „{item}“?',qe:'On which continent is “{item}” located?'},
  P19:{category:'biografija',sr:'mesto rođenja',en:'place of birth',qs:'Koje mesto rođenja se navodi za osobu „{item}“?',qe:'What place of birth is recorded for “{item}”?'},
- P131:{category:'geografija',sr:'administrativna oblast',en:'administrative area',qs:'U kojoj administrativnoj oblasti se nalazi „{item}“?',qe:'In which administrative area is “{item}” located?'},
  P159:{category:'privreda',sr:'sedište',en:'headquarters',qs:'Gde se nalazi sedište organizacije „{item}“?',qe:'Where is the headquarters of “{item}”?'},
  P176:{category:'tehnika',sr:'proizvođač',en:'manufacturer',qs:'Ko je proizvođač proizvoda „{item}“?',qe:'Who is the manufacturer of “{item}”?'},
  P178:{category:'tehnika',sr:'programer',en:'developer',qs:'Ko je razvio „{item}“?',qe:'Who developed “{item}”?'},
