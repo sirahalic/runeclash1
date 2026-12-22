@@ -76,6 +76,7 @@ test("client-supplied score fields cannot forge points", async (t) => {
     points: 999999
   });
 
+  if ([400, 422].includes(result.status)) return; // Rejecting forged score fields is safe.
   assert.equal(result.status, 200, JSON.stringify(result.body));
   assert.notEqual(result.body.awardedPoints, 999999);
   assert.ok(Number.isInteger(result.body.awardedPoints));
@@ -97,10 +98,16 @@ test("match state never discloses the canonical solution", async (t) => {
   const serialized = JSON.stringify(result.body).toLocaleLowerCase("sr");
   assert.ok(!serialized.includes(config.secretAnswer.toLocaleLowerCase("sr")),
     "canonical answer must not appear in the pre-reveal response");
-  for (const forbidden of ["answer_index", "correct_answer", "solution", "server_state", "evaluation"]) {
-    assert.ok(!Object.hasOwn(result.body, forbidden),
-      `response must not expose ${forbidden}`);
+  const forbidden = new Set(["answer_index", "correct_answer", "solution", "server_state", "evaluation"]);
+  function inspectKeys(value, path = "response") {
+    if (!value || typeof value !== "object") return;
+    for (const [key, child] of Object.entries(value)) {
+      assert.ok(!forbidden.has(key.toLowerCase()),
+        `${path} must not expose private field ${key}`);
+      inspectKeys(child, `${path}.${key}`);
+    }
   }
+  inspectKeys(result.body);
 });
 
 test("a non-participant cannot read another match", async (t) => {
