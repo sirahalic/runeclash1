@@ -1,6 +1,6 @@
 # RuneClash — izveštaj generatora
 
-- Generisano: 2026-12-22T23:42:57.324Z
+- Generisano: 2026-12-22T23:44:59.641Z
 - Izvor/licenca: Wikidata strukturirani podaci, CC0.
 - Cilj: 1000 (pitanja 500, spojnice 500).
 - Svi zadaci: na proveri; active=false.
@@ -9,416 +9,374 @@
 
 | Metrika | Broj |
 |---|---:|
-| SPARQL redovi | 54000 |
-| Prihvaćene činjenice | 35864 |
+| SPARQL redovi | 42465 |
+| Prihvaćene činjenice | 647 |
 | Pitanja | 500 |
-| Zadaci spojnica (8 parova) | 500 |
-| Zadaci sa nazivima za lokalizaciju | 985 |
-| Ukupno | 1000 |
-| Odbijeno / preskočeno | 16298 |
-| Nedostaje do cilja | 0 |
+| Zadaci spojnica (8 parova) | 12 |
+| Zadaci sa nazivima za lokalizaciju | 0 |
+| Ukupno | 512 |
+| Odbijeno / preskočeno | 40889 |
+| Nedostaje do cilja | 488 |
 
 ## Razlozi odbijanja
 
-- neispravan Wikidata ID: **6143**
-- nedostaje naziv na oba jezika: **5260**
-- više različitih vrednosti za isto svojstvo: **1351**
-- naziv stavke je isti kao odgovor: **1453**
-- dvosmislen naziv entiteta: **2091**
+- neispravan Wikidata ID: **6121**
+- nedostaje_prirodan_naziv_na_srpskom_i_engleskom: **34034**
+- više različitih vrednosti za isto svojstvo: **715**
+- naziv stavke je isti kao odgovor: **19**
 
 ## Ograničenja
 Automatska kontrola proverava strukturu, jedinstvenost, broj vrednosti, prevode i distraktore. Ne može dokazati da je izvorna Wikidata tvrdnja tačna niti da je pitanje pedagoški idealno. Zbog toga je sve ostalo neaktivno i zahteva ljudsko odobrenje.
 
 ## 50 nasumičnih primera
 
-1. **spojnice** — Poveži svih 8 pojmova sa odgovarajućim parovima (mesto rođenja).
-   - Parovi: Eusebio Ollo → Altsasu – Alsasua; Isapic Qanguq → Kikiktaluk (region); Baba Munkaila → Zabzugu; Lacey Reynolds → Šelbi; László Ferenczy → Višeu de Sus; Oscar Abbeloos → Gent; Petra van der Burg → IJmuiden; Brian Chewe → Chililabombwe
-   - EN: Match all 8 terms with their corresponding pairs (place of birth).
-   - Izvor: https://www.wikidata.org/wiki/Q100331230#P19
+1. **pitanja** — Na kom kontinentu se nalazi „Malavi“?
+   - Opcije: Afrika / Azija / Evropa / Južna Amerika
+   - Tačan odgovor: Afrika
+   - EN: On which continent is “Malawi” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1020#P30
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-2. **pitanja** — Gde je osnovana/ustanovljena organizacija „Witch Fever“?
-   - Opcije: Mančester / Boston / Gabon / Saut Portland
-   - Tačan odgovor: Mančester
-   - EN: Where was “Witch Fever” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q114830252#P740
+2. **pitanja** — Koji je glavni grad države/oblasti „Nemačka“?
+   - Opcije: Belfast / Torshavn / Berlin / Kardif
+   - Tačan odgovor: Berlin
+   - EN: What is the capital of “Germany”?
+   - Izvor: https://www.wikidata.org/wiki/Q183#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-3. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Navajoe“?
-   - Opcije: Hostine / Samit / Teksas / Caravaggio
-   - Tačan odgovor: Teksas
-   - EN: In which administrative area is “Navajoe” located?
-   - Izvor: https://www.wikidata.org/wiki/Q100252091#P131
+3. **pitanja** — Na kom kontinentu se nalazi „Kšiž Vjelkopolski“?
+   - Opcije: Južna Amerika / Azija / Afrika / Evropa
+   - Tačan odgovor: Evropa
+   - EN: On which continent is “Krzyż Wielkopolski” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1021294#P30
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-4. **pitanja** — Koje mesto rođenja se navodi za osobu „Thomas Lauritz Christian Frederik Blich“?
-   - Opcije: Enshede / Gabon / Christiania / Boston
-   - Tačan odgovor: Christiania
-   - EN: What place of birth is recorded for “Thomas Lauritz Christian Frederik Blich”?
-   - Izvor: https://www.wikidata.org/wiki/Q100261636#P19
+4. **pitanja** — Na kom kontinentu se nalazi „Klima Afrike“?
+   - Opcije: Evropa / Afrika / Azija / Južna Amerika
+   - Tačan odgovor: Afrika
+   - EN: On which continent is “climate of Africa” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1049930#P30
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-5. **pitanja** — Gde je osnovana/ustanovljena organizacija „The Locos“?
-   - Opcije: Vallecas / Saut Portland / Gabon / Boston
-   - Tačan odgovor: Vallecas
-   - EN: Where was “The Locos” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q1048821#P740
+5. **pitanja** — Koji je glavni grad države/oblasti „Jermenija“?
+   - Opcije: Kardif / Belfast / Jerevan / Torshavn
+   - Tačan odgovor: Jerevan
+   - EN: What is the capital of “Armenia”?
+   - Izvor: https://www.wikidata.org/wiki/Q399#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-6. **pitanja** — Koje mesto rođenja se navodi za osobu „Johann Christoph von Naumann“?
-   - Opcije: Drezden / Gabon / Boston / Enshede
-   - Tačan odgovor: Drezden
-   - EN: What place of birth is recorded for “Johann Christoph von Naumann”?
-   - Izvor: https://www.wikidata.org/wiki/Q100228#P19
+6. **pitanja** — Koji je glavni grad države/oblasti „Eritreja“?
+   - Opcije: Belfast / Kardif / Asmara / Torshavn
+   - Tačan odgovor: Asmara
+   - EN: What is the capital of “Eritrea”?
+   - Izvor: https://www.wikidata.org/wiki/Q986#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-7. **pitanja** — Na kom kontinentu se nalazi „Günışığı“?
-   - Opcije: Alfrey / Thuria / Hyboria / Azija
-   - Tačan odgovor: Azija
-   - EN: On which continent is “Günışığı” located?
-   - Izvor: https://www.wikidata.org/wiki/Q10764104#P30
+7. **pitanja** — Koji je glavni grad države/oblasti „Litvanija“?
+   - Opcije: Vilnjus / Kardif / Torshavn / Belfast
+   - Tačan odgovor: Vilnjus
+   - EN: What is the capital of “Lithuania”?
+   - Izvor: https://www.wikidata.org/wiki/Q37#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-8. **pitanja** — Gde se nalazi sedište organizacije „Maharaja Sayajirao University of Baroda Department of Zoology“?
-   - Opcije: Finspong / Lanškroun / Vadodara / Boston
-   - Tačan odgovor: Vadodara
-   - EN: Where is the headquarters of “Maharaja Sayajirao University of Baroda Department of Zoology”?
-   - Izvor: https://www.wikidata.org/wiki/Q101004287#P159
+8. **pitanja** — Koji je glavni grad države/oblasti „Samoa“?
+   - Opcije: Torshavn / Belfast / Apija / Kardif
+   - Tačan odgovor: Apija
+   - EN: What is the capital of “Samoa”?
+   - Izvor: https://www.wikidata.org/wiki/Q683#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-9. **pitanja** — Na kom kontinentu se nalazi „Konaktepe“?
-   - Opcije: Thuria / Alfrey / Azija / Hyboria
-   - Tačan odgovor: Azija
-   - EN: On which continent is “Konaktepe” located?
-   - Izvor: https://www.wikidata.org/wiki/Q10780982#P30
+9. **pitanja** — Koji je glavni grad države/oblasti „Bihar“?
+   - Opcije: Belfast / Torshavn / Patna / Kardif
+   - Tačan odgovor: Patna
+   - EN: What is the capital of “Bihar”?
+   - Izvor: https://www.wikidata.org/wiki/Q1165#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-10. **pitanja** — Gde se nalazi sedište organizacije „Embassy of Algeria, Muscat“?
-   - Opcije: Boston / Lanškroun / Maskat / Finspong
-   - Tačan odgovor: Maskat
-   - EN: Where is the headquarters of “Embassy of Algeria, Muscat”?
-   - Izvor: https://www.wikidata.org/wiki/Q100269345#P159
+10. **pitanja** — Koji je glavni grad države/oblasti „Južni Sudan“?
+   - Opcije: Kardif / Džuba / Torshavn / Belfast
+   - Tačan odgovor: Džuba
+   - EN: What is the capital of “South Sudan”?
+   - Izvor: https://www.wikidata.org/wiki/Q958#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-11. **pitanja** — Koji je glavni grad države/oblasti „Chichaoua (Province)“?
-   - Opcije: Priluki / Güigüe / Novion-Porcien / Chichaoua
-   - Tačan odgovor: Chichaoua
-   - EN: What is the capital of “Chichaoua (Province)”?
-   - Izvor: https://www.wikidata.org/wiki/Q1072085#P36
+11. **pitanja** — Na kom kontinentu se nalazi „Kamjenj Krajenjski“?
+   - Opcije: Južna Amerika / Azija / Evropa / Afrika
+   - Tačan odgovor: Evropa
+   - EN: On which continent is “Kamień Krajeński” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1021223#P30
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-12. **pitanja** — Na kom kontinentu se nalazi „Neverwinter“?
-   - Opcije: Alfrey / Faerûn / Hyboria / Thuria
-   - Tačan odgovor: Faerûn
-   - EN: On which continent is “Neverwinter” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1066081#P30
+12. **pitanja** — Koje mesto rođenja se navodi za osobu „James Johnson“?
+   - Opcije: Lagos / Šartr / Zaječar / Ujpešt (istorijsko naselje)
+   - Tačan odgovor: Lagos
+   - EN: What place of birth is recorded for “James Johnson”?
+   - Izvor: https://www.wikidata.org/wiki/Q100227876#P19
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-13. **pitanja** — Na kom kontinentu se nalazi „Salmanlı“?
-   - Opcije: Thuria / Hyboria / Azija / Alfrey
-   - Tačan odgovor: Azija
-   - EN: On which continent is “Salmanlı” located?
-   - Izvor: https://www.wikidata.org/wiki/Q10812324#P30
+13. **pitanja** — Koji je glavni grad države/oblasti „Zimbabve“?
+   - Opcije: Torshavn / Harare / Belfast / Kardif
+   - Tačan odgovor: Harare
+   - EN: What is the capital of “Zimbabwe”?
+   - Izvor: https://www.wikidata.org/wiki/Q954#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-14. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Monument a en Patufet“?
-   - Opcije: Hostine / Granoljers / Caravaggio / Samit
-   - Tačan odgovor: Granoljers
-   - EN: In which administrative area is “Monument a en Patufet” located?
-   - Izvor: https://www.wikidata.org/wiki/Q100267453#P131
+14. **pitanja** — Gde je osnovana/ustanovljena organizacija „Cerrone“?
+   - Opcije: Boston / Vitri sir Sen / Njuport / Celje
+   - Tačan odgovor: Vitri sir Sen
+   - EN: Where was “Cerrone” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q1056163#P740
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-15. **pitanja** — Ko je proizvođač proizvoda „Ever Cast“?
-   - Opcije: Heliomalt Schweiz AG / Scheepswerf Peters, Kampen / Buell Motorcycle Company / HD Hyundai Mipo
-   - Tačan odgovor: HD Hyundai Mipo
-   - EN: Who is the manufacturer of “Ever Cast”?
-   - Izvor: https://www.wikidata.org/wiki/Q104380855#P176
+15. **pitanja** — Gde je osnovana/ustanovljena organizacija „Red hot čili pepers“?
+   - Opcije: Boston / Los Anđeles / Celje / Njuport
+   - Tačan odgovor: Los Anđeles
+   - EN: Where was “Red Hot Chili Peppers” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q10708#P740
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-16. **pitanja** — Na kom kontinentu se nalazi „Kervan“?
-   - Opcije: Hyboria / Thuria / Alfrey / Azija
-   - Tačan odgovor: Azija
-   - EN: On which continent is “Kervan” located?
-   - Izvor: https://www.wikidata.org/wiki/Q10779009#P30
+16. **pitanja** — Gde je osnovana/ustanovljena organizacija „Međunarodni biro za izložbe“?
+   - Opcije: Pariz / Celje / Njuport / Boston
+   - Tačan odgovor: Pariz
+   - EN: Where was “Bureau of International Expositions” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q1010514#P740
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-17. **pitanja** — Gde je osnovana/ustanovljena organizacija „The Neatbeats“?
-   - Opcije: Gabon / Osaka / Boston / Saut Portland
-   - Tačan odgovor: Osaka
-   - EN: Where was “The Neatbeats” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q11248954#P740
+17. **pitanja** — Gde je osnovana/ustanovljena organizacija „The Velvet Underground“?
+   - Opcije: Njuport / Celje / Boston / Njujork
+   - Tačan odgovor: Njujork
+   - EN: Where was “The Velvet Underground” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q103550#P740
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-18. **pitanja** — Gde je osnovana/ustanovljena organizacija „Buzz 72+“?
-   - Opcije: Boston / Saut Portland / Fukuoka / Gabon
-   - Tačan odgovor: Fukuoka
-   - EN: Where was “Buzz 72+” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q11192762#P740
+18. **pitanja** — Na kom kontinentu se nalazi „Libija“?
+   - Opcije: Afrika / Evropa / Azija / Južna Amerika
+   - Tačan odgovor: Afrika
+   - EN: On which continent is “Libya” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1016#P30
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-19. **pitanja** — Gde se nalazi sedište organizacije „University of Jammu Faculty of Education“?
-   - Opcije: Boston / Lanškroun / Finspong / Džamu
-   - Tačan odgovor: Džamu
-   - EN: Where is the headquarters of “University of Jammu Faculty of Education”?
-   - Izvor: https://www.wikidata.org/wiki/Q101003674#P159
+19. **pitanja** — Koji je glavni grad države/oblasti „Nigerija“?
+   - Opcije: Torshavn / Kardif / Abudža / Belfast
+   - Tačan odgovor: Abudža
+   - EN: What is the capital of “Nigeria”?
+   - Izvor: https://www.wikidata.org/wiki/Q1033#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-20. **pitanja** — Ko je proizvođač proizvoda „Fiat Palio II“?
-   - Opcije: Scheepswerf Peters, Kampen / Fijat / Buell Motorcycle Company / Heliomalt Schweiz AG
-   - Tačan odgovor: Fijat
-   - EN: Who is the manufacturer of “Fiat Palio II”?
-   - Izvor: https://www.wikidata.org/wiki/Q10282058#P176
+20. **pitanja** — Na kom kontinentu se nalazi „Slupsk“?
+   - Opcije: Južna Amerika / Azija / Afrika / Evropa
+   - Tačan odgovor: Evropa
+   - EN: On which continent is “Słupsk” located?
+   - Izvor: https://www.wikidata.org/wiki/Q105048#P30
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-21. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Pahanianski Sieĺsaviet“?
-   - Opcije: Hostine / Samit / Caravaggio / Hojnički rejon
-   - Tačan odgovor: Hojnički rejon
-   - EN: In which administrative area is “Pahanianski Sieĺsaviet” located?
-   - Izvor: https://www.wikidata.org/wiki/Q100261949#P131
+21. **pitanja** — Gde je osnovana/ustanovljena organizacija „Galasi ZMesta“?
+   - Opcije: Baranaviči / Boston / Celje / Njuport
+   - Tačan odgovor: Baranaviči
+   - EN: Where was “Galasy ZMesta” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q105839522#P740
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-22. **pitanja** — Na kom kontinentu se nalazi „Karaköçek“?
-   - Opcije: Azija / Hyboria / Thuria / Alfrey
-   - Tačan odgovor: Azija
-   - EN: On which continent is “Karaköçek” located?
-   - Izvor: https://www.wikidata.org/wiki/Q10777176#P30
+22. **pitanja** — Gde je osnovana/ustanovljena organizacija „Valdos pipl“?
+   - Opcije: Finska / Celje / Boston / Njuport
+   - Tačan odgovor: Finska
+   - EN: Where was “Waldo's People” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q1144536#P740
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-23. **pitanja** — Gde je osnovana/ustanovljena organizacija „Humania“?
-   - Opcije: Boston / Džakarta / Gabon / Saut Portland
-   - Tačan odgovor: Džakarta
-   - EN: Where was “Humania” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q110087167#P740
+23. **pitanja** — Na kom kontinentu se nalazi „Gogolin“?
+   - Opcije: Azija / Evropa / Južna Amerika / Afrika
+   - Tačan odgovor: Evropa
+   - EN: On which continent is “Gogolin” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1001307#P30
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-24. **pitanja** — Gde je osnovana/ustanovljena organizacija „Negicco“?
-   - Opcije: Saut Portland / Niigata / Boston / Gabon
-   - Tačan odgovor: Niigata
-   - EN: Where was “Negicco” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q11236458#P740
+24. **pitanja** — Ko je razvio „Resident Evil Re:Verse“?
+   - Opcije: GSC Game World / Capcom / Adobi / Astrotale Games
+   - Tačan odgovor: Capcom
+   - EN: Who developed “Resident Evil Re:Verse”?
+   - Izvor: https://www.wikidata.org/wiki/Q104991768#P178
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-25. **pitanja** — Gde se nalazi sedište organizacije „Region West Biathlon Association“?
-   - Opcije: Finspong / Boston / Lanškroun / Årjäng
-   - Tačan odgovor: Årjäng
-   - EN: Where is the headquarters of “Region West Biathlon Association”?
-   - Izvor: https://www.wikidata.org/wiki/Q100806383#P159
+25. **pitanja** — Koji je glavni grad države/oblasti „Vijetnam“?
+   - Opcije: Belfast / Kardif / Hanoj / Torshavn
+   - Tačan odgovor: Hanoj
+   - EN: What is the capital of “Vietnam”?
+   - Izvor: https://www.wikidata.org/wiki/Q881#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-26. **pitanja** — Gde se nalazi sedište organizacije „Unione Romana Biblioteche Scientifiche“?
-   - Opcije: Boston / Rim / Lanškroun / Finspong
-   - Tačan odgovor: Rim
-   - EN: Where is the headquarters of “Unione Romana Biblioteche Scientifiche”?
-   - Izvor: https://www.wikidata.org/wiki/Q100594815#P159
+26. **pitanja** — Na kom kontinentu se nalazi „Austrazija“?
+   - Opcije: Evropa / Azija / Afrika / Južna Amerika
+   - Tačan odgovor: Evropa
+   - EN: On which continent is “Austrasia” located?
+   - Izvor: https://www.wikidata.org/wiki/Q105098#P30
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-27. **pitanja** — Gde se nalazi sedište organizacije „Finnish Exegetical Society“?
-   - Opcije: Finspong / Lanškroun / Boston / Helsinki
-   - Tačan odgovor: Helsinki
-   - EN: Where is the headquarters of “Finnish Exegetical Society”?
-   - Izvor: https://www.wikidata.org/wiki/Q100222047#P159
+27. **pitanja** — Gde je osnovana/ustanovljena organizacija „Okean Eljzi“?
+   - Opcije: Njuport / Boston / Celje / Lavov
+   - Tačan odgovor: Lavov
+   - EN: Where was “Okean Elzy” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q1008489#P740
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-28. **pitanja** — Koje mesto rođenja se navodi za osobu „Bent Gabrielsen“?
-   - Opcije: Enshede / Søborg / Boston / Gabon
-   - Tačan odgovor: Søborg
-   - EN: What place of birth is recorded for “Bent Gabrielsen”?
-   - Izvor: https://www.wikidata.org/wiki/Q100323545#P19
+28. **pitanja** — Koji je glavni grad države/oblasti „Senegal“?
+   - Opcije: Kardif / Belfast / Torshavn / Dakar
+   - Tačan odgovor: Dakar
+   - EN: What is the capital of “Senegal”?
+   - Izvor: https://www.wikidata.org/wiki/Q1041#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-29. **pitanja** — Koji je glavni grad države/oblasti „Ålem municipality“?
-   - Opcije: Priluki / Ålem / Novion-Porcien / Güigüe
-   - Tačan odgovor: Ålem
-   - EN: What is the capital of “Ålem municipality”?
-   - Izvor: https://www.wikidata.org/wiki/Q10726462#P36
+29. **pitanja** — Koji je glavni grad države/oblasti „Kina“?
+   - Opcije: Torshavn / Belfast / Peking / Kardif
+   - Tačan odgovor: Peking
+   - EN: What is the capital of “People's Republic of China”?
+   - Izvor: https://www.wikidata.org/wiki/Q148#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-30. **pitanja** — Koji je glavni grad države/oblasti „Shirakawa Domain“?
-   - Opcije: Güigüe / Shirakawa / Novion-Porcien / Priluki
-   - Tačan odgovor: Shirakawa
-   - EN: What is the capital of “Shirakawa Domain”?
-   - Izvor: https://www.wikidata.org/wiki/Q1067555#P36
+30. **pitanja** — Na kom kontinentu se nalazi „Glogov Malopolski“?
+   - Opcije: Afrika / Azija / Južna Amerika / Evropa
+   - Tačan odgovor: Evropa
+   - EN: On which continent is “Głogów Małopolski” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1025309#P30
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-31. **pitanja** — Ko je proizvođač proizvoda „De Dion-Bouton Type DL“?
-   - Opcije: Heliomalt Schweiz AG / Scheepswerf Peters, Kampen / De Dion–Bouton / Buell Motorcycle Company
-   - Tačan odgovor: De Dion–Bouton
-   - EN: Who is the manufacturer of “De Dion-Bouton Type DL”?
-   - Izvor: https://www.wikidata.org/wiki/Q100452308#P176
+31. **pitanja** — Na kom kontinentu se nalazi „Lesnjica“?
+   - Opcije: Evropa / Azija / Afrika / Južna Amerika
+   - Tačan odgovor: Evropa
+   - EN: On which continent is “Leśnica” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1003016#P30
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-32. **pitanja** — Koje mesto rođenja se navodi za osobu „Rolf Steininger“?
-   - Opcije: Gabon / Boston / Pletenberg / Enshede
-   - Tačan odgovor: Pletenberg
-   - EN: What place of birth is recorded for “Rolf Steininger”?
-   - Izvor: https://www.wikidata.org/wiki/Q100353#P19
+32. **pitanja** — Koji je glavni grad države/oblasti „Meksiko“?
+   - Opcije: Torshavn / Kardif / Belfast / Meksiko Siti
+   - Tačan odgovor: Meksiko Siti
+   - EN: What is the capital of “Mexico”?
+   - Izvor: https://www.wikidata.org/wiki/Q96#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-33. **pitanja** — Gde je osnovana/ustanovljena organizacija „Nash Motors“?
-   - Opcije: Kenoša / Boston / Gabon / Saut Portland
-   - Tačan odgovor: Kenoša
-   - EN: Where was “Nash Motors” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q1081459#P740
+33. **pitanja** — Koji je glavni grad države/oblasti „Albanija“?
+   - Opcije: Belfast / Torshavn / Tirana / Kardif
+   - Tačan odgovor: Tirana
+   - EN: What is the capital of “Albania”?
+   - Izvor: https://www.wikidata.org/wiki/Q222#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-34. **pitanja** — Ko je razvio „Ame Agari no Neko-tachi e“?
-   - Opcije: Hooksoft / Total Mayhem Games / New Game Order / Donatello
-   - Tačan odgovor: Hooksoft
-   - EN: Who developed “Ame Agari no Neko-tachi e”?
-   - Izvor: https://www.wikidata.org/wiki/Q109602355#P178
+34. **pitanja** — Koji je glavni grad države/oblasti „Ujedinjeni Arapski Emirati“?
+   - Opcije: Abu Dabi / Belfast / Kardif / Torshavn
+   - Tačan odgovor: Abu Dabi
+   - EN: What is the capital of “United Arab Emirates”?
+   - Izvor: https://www.wikidata.org/wiki/Q878#P36
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
 
-35. **pitanja** — Ko je proizvođač proizvoda „Pepsi Perfect“?
-   - Opcije: Heliomalt Schweiz AG / Scheepswerf Peters, Kampen / Buell Motorcycle Company / PepsiCo
-   - Tačan odgovor: PepsiCo
-   - EN: Who is the manufacturer of “Pepsi Perfect”?
-   - Izvor: https://www.wikidata.org/wiki/Q100147873#P176
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-36. **spojnice** — Poveži svih 8 pojmova sa odgovarajućim parovima (mesto osnivanja).
-   - Parovi: Stilnovo → Milano; Editorial Pomaire → Čile; Republic of Letters → San Dijego; Contrada Lorì → Verona; Peace Burial at Sea → Hexham; Lost Society → Jiveskile; Materic → Petrozavodsk; Swaard → Francuska
-   - EN: Match all 8 terms with their corresponding pairs (location of formation).
-   - Izvor: https://www.wikidata.org/wiki/Q108512978#P740
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-37. **pitanja** — Koje mesto rođenja se navodi za osobu „Wilhelm von Roupov“?
-   - Opcije: Enshede / Gabon / Češka / Boston
-   - Tačan odgovor: Češka
-   - EN: What place of birth is recorded for “Wilhelm von Roupov”?
-   - Izvor: https://www.wikidata.org/wiki/Q100364458#P19
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-38. **pitanja** — Koji je glavni grad države/oblasti „Zubovo-Polyansky District“?
-   - Opcije: Priluki / Novion-Porcien / Zubova Polyana / Güigüe
-   - Tačan odgovor: Zubova Polyana
-   - EN: What is the capital of “Zubovo-Polyansky District”?
-   - Izvor: https://www.wikidata.org/wiki/Q1049529#P36
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-39. **spojnice** — Poveži svih 8 pojmova sa odgovarajućim parovima (programer).
-   - Parovi: Ender Lilies: Quietus of the Knights → Live Wire; Train Simulator: Marsdonshire Route Add-On → Just Trains; Dancing Ballz: Magic Dance Line Tiles Game → Amanotes; Lynn , The Girl Drawn On Puzzles → CFK; Overpass API → Roland Olbricht; Carnoustie → George Kinloch; Beechcraft King Air B200CT → Beechcraft; The Scriptwelder Collection → Scriptwelder Studio
-   - EN: Match all 8 terms with their corresponding pairs (developer).
-   - Izvor: https://www.wikidata.org/wiki/Q105768610#P178
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-40. **pitanja** — Ko je razvio „Excavate!“?
-   - Opcije: New Game Order / Donatello / Total Mayhem Games / Scriptwelder Studio
-   - Tačan odgovor: Scriptwelder Studio
-   - EN: Who developed “Excavate!”?
-   - Izvor: https://www.wikidata.org/wiki/Q101584273#P178
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-41. **spojnice** — Poveži svih 8 pojmova sa odgovarajućim parovima (mesto osnivanja).
-   - Parovi: Lateinschule → Hanover; IDN Pictures → Cilandak; Jimmy Fairly → Pariz; Protestant Church of Maluku → Molučka ostrva; Oligarkh → Sankt Peterburg; Monrif → Bolonja; Ancient Shu civilization → Sičuan; Gojira → Bajon
-   - EN: Match all 8 terms with their corresponding pairs (location of formation).
-   - Izvor: https://www.wikidata.org/wiki/Q110797678#P740
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-42. **spojnice** — Poveži svih 8 pojmova sa odgovarajućim parovima (proizvođač).
-   - Parovi: Volkswagen CrossGolf → Folksvagen grupa; Ferret → Daimler Company; Green Sea → HD Hyundai Mipo; Gaslog Santiago → Samsung Heavy Industries; Försiktigheten → Karlskrona shipyard; Hawker Siddeley AV-8A Harrier → Hawker Siddeley; Etron → CSC Jinling; Buick Excelle → SAIC General Motors
-   - EN: Match all 8 terms with their corresponding pairs (manufacturer).
-   - Izvor: https://www.wikidata.org/wiki/Q10392364#P176
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-43. **spojnice** — Poveži svih 8 pojmova sa odgovarajućim parovima (programer).
-   - Parovi: TS Marketplace: DRG BR 86 Grey Livery Pack Add-On → Bossman Games; The World Next Door → Rose City Games; Mahjong Hōrōki Classic → Alpha-Unit; Shinya Ichizoku The Battle for Hokkaido's Delicious Foods → SmileBoom; Citrix SD-WAN → Citrix Systems; Savage 2: A Tortured Soul → S2 Games; Train Simulator: BR Class 303 EMU Add-On → Dovetail Games; BookStack → Dan Brown
-   - EN: Match all 8 terms with their corresponding pairs (developer).
-   - Izvor: https://www.wikidata.org/wiki/Q108106319#P178
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-44. **spojnice** — Poveži svih 8 pojmova sa odgovarajućim parovima (proizvođač).
-   - Parovi: Ever Grade → Imabari Shipbuilding; Valero 81 mm → Esperanza y Cia; GEKE 87 and 88 → Hanomag; De Dion-Bouton Type CN → De Dion–Bouton; New Mingzhou 28 → Guangzhou Wenchong Shipyard; HSwMS Getorskär → Bröderna Larsson Wharf and Mechanical Factory; Burmah Agate → Nederlandse Scheepsbouw Maatschappij; Lôbo Bôbo / Maria Ninguém → Indústrias Elétricas e Musicais Fábrica Odeon S.A.
-   - EN: Match all 8 terms with their corresponding pairs (manufacturer).
-   - Izvor: https://www.wikidata.org/wiki/Q101932038#P176
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-45. **pitanja** — Gde se nalazi sedište organizacije „Bund der Freien Waldorfschulen“?
-   - Opcije: Boston / Lanškroun / Štutgart / Finspong
-   - Tačan odgovor: Štutgart
-   - EN: Where is the headquarters of “Bund der Freien Waldorfschulen”?
-   - Izvor: https://www.wikidata.org/wiki/Q1005178#P159
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-46. **spojnice** — Poveži svih 8 pojmova sa odgovarajućim parovima (glavni grad).
-   - Parovi: Minamikuwada district → Kameoka; Municipio Carlos Arvelo → Güigüe; Charters Towers Region → Charters Towers; Okrug Barbor → Klejton; Övertorneå tithing → Övertorneå; Flieseryd municipality → Fliseryd; Horodok urban hromada, Lviv Oblast → Horodok; Iĺicki Sieĺsaviet → Iĺičy
-   - EN: Match all 8 terms with their corresponding pairs (capital).
-   - Izvor: https://www.wikidata.org/wiki/Q10908175#P36
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-47. **spojnice** — Poveži svih 8 pojmova sa odgovarajućim parovima (administrativna oblast).
-   - Parovi: Stolperstein dedicated to Amalie Karoline Rose → Lineburg; Prairieville → Viskonsin; Town hall of Piedimulera → Piedimulera; Wat Wisutthi Chararam → Don Sak; Saint John's Figtree Anglican Church Cemetery → Saint John Figtree Parish; Stolperstein dedicated to Anna Kleine-Kappenberg → Alen; Ingwierrum → Noardeast-Fryslân; Eremo delle Carceri → Asizi
-   - EN: Match all 8 terms with their corresponding pairs (administrative area).
-   - Izvor: https://www.wikidata.org/wiki/Q100142459#P131
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-48. **pitanja** — Gde je osnovana/ustanovljena organizacija „Holidays of Seventeen“?
-   - Opcije: Boston / Saut Portland / Fukuoka / Gabon
-   - Tačan odgovor: Fukuoka
-   - EN: Where was “Holidays of Seventeen” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q11222741#P740
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-49. **pitanja** — Gde je osnovana/ustanovljena organizacija „N.V. Wilfried Deyhle“?
-   - Opcije: Gabon / Amsterdam / Boston / Saut Portland
-   - Tačan odgovor: Amsterdam
-   - EN: Where was “N.V. Wilfried Deyhle” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q109675394#P740
-   - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
-
-50. **pitanja** — Na kom kontinentu se nalazi „Timber Lake Picnic Area“?
-   - Opcije: Thuria / Alfrey / Severna Amerika / Hyboria
+35. **pitanja** — Na kom kontinentu se nalazi „Nju Bern“?
+   - Opcije: Afrika / Severna Amerika / Evropa / Južna Amerika
    - Tačan odgovor: Severna Amerika
-   - EN: On which continent is “Timber Lake Picnic Area” located?
-   - Izvor: https://www.wikidata.org/wiki/Q105069196#P30
+   - EN: On which continent is “New Bern” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1002490#P30
    - Status: na proveri
-   - Lokalizacija naziva: potrebna dodatna provera
+
+36. **pitanja** — Na kom kontinentu se nalazi „Liberija“?
+   - Opcije: Južna Amerika / Afrika / Azija / Evropa
+   - Tačan odgovor: Afrika
+   - EN: On which continent is “Liberia” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1014#P30
+   - Status: na proveri
+
+37. **pitanja** — Na kom kontinentu se nalazi „Đalošin“?
+   - Opcije: Azija / Južna Amerika / Evropa / Afrika
+   - Tačan odgovor: Evropa
+   - EN: On which continent is “Działoszyn” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1015152#P30
+   - Status: na proveri
+
+38. **pitanja** — Koje mesto rođenja se navodi za osobu „Margareta od Foa Kandala“?
+   - Opcije: Šartr / Ujpešt (istorijsko naselje) / Foa / Zaječar
+   - Tačan odgovor: Foa
+   - EN: What place of birth is recorded for “Margaret of Foix-Candale”?
+   - Izvor: https://www.wikidata.org/wiki/Q1002523#P19
+   - Status: na proveri
+
+39. **pitanja** — Na kom kontinentu se nalazi „Monsummano Terme“?
+   - Opcije: Afrika / Južna Amerika / Evropa / Azija
+   - Tačan odgovor: Evropa
+   - EN: On which continent is “Monsummano Terme” located?
+   - Izvor: https://www.wikidata.org/wiki/Q102634#P30
+   - Status: na proveri
+
+40. **pitanja** — Koji je glavni grad države/oblasti „Litvanska Sovjetska Socijalistička Republika“?
+   - Opcije: Vilnjus / Kardif / Belfast / Torshavn
+   - Tačan odgovor: Vilnjus
+   - EN: What is the capital of “Lithuanian Soviet Socialist Republic”?
+   - Izvor: https://www.wikidata.org/wiki/Q173761#P36
+   - Status: na proveri
+
+41. **pitanja** — Koji je glavni grad države/oblasti „Argentina“?
+   - Opcije: Torshavn / Belfast / Buenos Ajres / Kardif
+   - Tačan odgovor: Buenos Ajres
+   - EN: What is the capital of “Argentina”?
+   - Izvor: https://www.wikidata.org/wiki/Q414#P36
+   - Status: na proveri
+
+42. **pitanja** — Koji je glavni grad države/oblasti „Iran“?
+   - Opcije: Belfast / Kardif / Teheran / Torshavn
+   - Tačan odgovor: Teheran
+   - EN: What is the capital of “Iran”?
+   - Izvor: https://www.wikidata.org/wiki/Q794#P36
+   - Status: na proveri
+
+43. **pitanja** — Gde je osnovana/ustanovljena organizacija „ZAA“?
+   - Opcije: Njuport / Celje / Boston / Kruševac
+   - Tačan odgovor: Kruševac
+   - EN: Where was “ZAA” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q116060835#P740
+   - Status: na proveri
+
+44. **pitanja** — Na kom kontinentu se nalazi „Područje Ugovora o Antarktiku“?
+   - Opcije: Afrika / Antarktik / Evropa / Južna Amerika
+   - Tačan odgovor: Antarktik
+   - EN: On which continent is “Antarctic Treaty area” located?
+   - Izvor: https://www.wikidata.org/wiki/Q10372207#P30
+   - Status: na proveri
+
+45. **pitanja** — Koji je glavni grad države/oblasti „Italija“?
+   - Opcije: Belfast / Kardif / Rim / Torshavn
+   - Tačan odgovor: Rim
+   - EN: What is the capital of “Italy”?
+   - Izvor: https://www.wikidata.org/wiki/Q38#P36
+   - Status: na proveri
+
+46. **pitanja** — Gde je osnovana/ustanovljena organizacija „Grejt Vol motors“?
+   - Opcije: Celje / Njuport / Boston / Baoding
+   - Tačan odgovor: Baoding
+   - EN: Where was “Great Wall Motor” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q1117001#P740
+   - Status: na proveri
+
+47. **pitanja** — Koji je glavni grad države/oblasti „Grčka“?
+   - Opcije: Kardif / Atina / Belfast / Torshavn
+   - Tačan odgovor: Atina
+   - EN: What is the capital of “Greece”?
+   - Izvor: https://www.wikidata.org/wiki/Q41#P36
+   - Status: na proveri
+
+48. **pitanja** — Gde je osnovana/ustanovljena organizacija „Flajdubai“?
+   - Opcije: Dubai / Boston / Celje / Njuport
+   - Tačan odgovor: Dubai
+   - EN: Where was “flydubai” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q1048495#P740
+   - Status: na proveri
+
+49. **pitanja** — Koji je glavni grad države/oblasti „Gabon“?
+   - Opcije: Belfast / Kardif / Librvil / Torshavn
+   - Tačan odgovor: Librvil
+   - EN: What is the capital of “Gabon”?
+   - Izvor: https://www.wikidata.org/wiki/Q1000#P36
+   - Status: na proveri
+
+50. **pitanja** — Na kom kontinentu se nalazi „Oksitanija“?
+   - Opcije: Afrika / Evropa / Južna Amerika / Azija
+   - Tačan odgovor: Evropa
+   - EN: On which continent is “Occitania” located?
+   - Izvor: https://www.wikidata.org/wiki/Q104285#P30
+   - Status: na proveri
 
