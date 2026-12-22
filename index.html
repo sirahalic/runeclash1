@@ -75,23 +75,23 @@ function quizGame(){
  let qs=shuffle(quiz).slice(0,11),i=0,userPoints=0,botPoints=0,answered=false,questionTimer=null,botTimer=null,advanceTimer=null,left=10;
  const clearQuestionTimers=()=>{if(questionTimer){clearInterval(questionTimer);questionTimer=null}if(botTimer){clearTimeout(botTimer);botTimer=null}if(advanceTimer){clearTimeout(advanceTimer);advanceTimer=null}};
  const show=()=>{
-  if(i>=qs.length){finishRound(userPoints,'11 pitanja završeno · tačan odgovor +3, netačan odgovor −3',botPoints);return}
+  if(i>=qs.length){finishRound(userPoints,'11 pitanja završeno · tačan odgovor +6, netačan odgovor −3',botPoints);return}
   answered=false;clearQuestionTimers();left=10;
   const q=qs[i],botDelay=1800+Math.floor(Math.random()*5200);
-  frame('⚡ Pitanja','Pitanje '+(i+1)+' od 11 · Oba igrača dobijaju isto pitanje. Vreme: 10 sekundi. Tačan odgovor +3 boda, netačan −3 boda.','<div class="row"><span class="badge">DUEL BRZINE</span><span class="timer" id="quizClock">10 s</span></div><h3>'+q[0]+'</h3><div class="answergrid">'+q[1].map((x,j)=>'<button class="answer" data-answer="'+j+'">'+x+'</button>').join('')+'</div><p class="tiny muted" id="quizStatus">Prvi tačan odgovor osvaja 3 boda. Svaki netačan pokušaj oduzima 3 boda.</p><div class="stats"><div class="stat"><span class="muted tiny">TVOJI BODOVI</span><strong id="quizYou">'+userPoints+'</strong></div><div class="stat"><span class="muted tiny">RUNE BOT</span><strong id="quizBot">'+botPoints+'</strong></div></div>');
+  frame('⚡ Pitanja','Pitanje '+(i+1)+' od 11 · Oba igrača dobijaju isto pitanje. Vreme: 10 sekundi. Tačan odgovor +6 boda, netačan −3 boda.','<div class="row"><span class="badge">DUEL BRZINE</span><span class="timer" id="quizClock">10 s</span></div><h3>'+q[0]+'</h3><div class="answergrid">'+q[1].map((x,j)=>'<button class="answer" data-answer="'+j+'">'+x+'</button>').join('')+'</div><p class="tiny muted" id="quizStatus">Prvi tačan odgovor osvaja 3 boda. Svaki netačan pokušaj oduzima 3 boda.</p><div class="stats"><div class="stat"><span class="muted tiny">TVOJI BODOVI</span><strong id="quizYou">'+userPoints+'</strong></div><div class="stat"><span class="muted tiny">RUNE BOT</span><strong id="quizBot">'+botPoints+'</strong></div></div>');
   const settle=(winner,message)=>{
    if(answered)return;answered=true;clearQuestionTimers();
-   if(winner==='you')userPoints+=3;if(winner==='bot')botPoints+=3;
+   if(winner==='you')userPoints+=6;if(winner==='bot')botPoints+=6;
    $('#quizYou').textContent=userPoints;$('#quizBot').textContent=botPoints;$('#quizStatus').textContent=message;
    document.querySelectorAll('[data-answer]').forEach((x,j)=>{x.disabled=true;if(j===q[2])x.classList.add('correct')});
    advanceTimer=setTimeout(()=>{i++;show()},1050);
   };
   document.querySelectorAll('[data-answer]').forEach(btn=>btn.onclick=()=>{
    if(answered||btn.disabled)return;
-   if(+btn.dataset.answer===q[2])settle('you','Tačno! Ti si prvi odgovorio — +3 boda.');
+   if(+btn.dataset.answer===q[2])settle('you','Tačno! Ti si prvi odgovorio — +6 boda.');
    else {userPoints-=3;document.querySelectorAll('[data-answer]').forEach(x=>{x.disabled=true;if(+x.dataset.answer===q[2])x.classList.add('correct')});btn.classList.add('wrong');$('#quizYou').textContent=userPoints;$('#quizStatus').textContent='Netačno! −3 boda. Odgovor je zaključan — ne možeš ponovo da biraš. Čeka se RuneBot ili istek vremena.'}
   });
-  botTimer=setTimeout(()=>settle('bot','RuneBot je prvi tačno odgovorio — njemu +3 boda.'),botDelay);
+  botTimer=setTimeout(()=>settle('bot','RuneBot je prvi tačno odgovorio — njemu +6 boda.'),botDelay);
   questionTimer=setInterval(()=>{left--;const clock=$('#quizClock');if(clock)clock.textContent=left+' s';if(left<=0)settle('none','Vreme je isteklo. Nema dodatnih bodova.')},1000);
  };
  show();
