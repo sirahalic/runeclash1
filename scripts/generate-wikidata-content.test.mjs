@@ -16,3 +16,10 @@ test('ne pravi pitanje kada nema tri različita distraktora',()=>{
  const r=generateFromRows([row('Q1','P17','Q2','Grad','City','Država','Country')],{target:2});
  assert.equal(r.tasks.length,0);assert.equal(r.report.shortfall,2);
 });
+
+test('odbacuje činjenicu sa više različitih vrednosti istog svojstva',()=>{
+ const ambiguous=[row('Q900','P17','Q901','Mesto','Place','Država A','Country A'),row('Q900','P17','Q902','Mesto','Place','Država B','Country B')];
+ const r=generateFromRows(ambiguous,{target:2});
+ assert.equal(r.report.rejected_by_reason['više_vrednosti_za_isto_svojstvo'],1);
+ assert.equal(r.tasks.length,0);
+});
