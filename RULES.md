@@ -1,13 +1,18 @@
 # RuneClash — RULES.md
 
-**Status:** predlog pravila za odobrenje  
-**Važno:** Ovo je specifikacija. Ne menjati implementaciju dok vlasnik projekta izričito ne odobri ovaj dokument.
+**Status:** predlog pravila ažuriran prema prihvaćenim predlozima; čeka konačno odobrenje za implementaciju.  
+**Važno:** Ovaj dokument definiše specifikaciju. Kod igre, baza, bodovanje i tajmeri ne menjaju se dok vlasnik projekta izričito ne odobri ovaj dokument.
 
 ## 1. Format meča
 - Standardni meč je 1 na 1; oba igrača dobijaju iste zadatke i iste uslove.
 - Redosled: Slagalica, MemoryStrike, Kombinacije, Spojnice, Pitanja, Asocijacije.
 - Maksimumi: 60 + 60 + 60 + 48 + 60 + 80 = **368 poena po igraču**.
-- Nerešeno rešava se jednim dodatnim pitanjem; pobeđuje prvi tačan odgovor. Ako nema pobednika, server daje sledeće dodatno pitanje i nastavlja dok ne postoji pobednik. Ovo je predlog radi izbegavanja nerešenog ishoda.
+- Nerešen rezultat rešava se dodatnim pitanjima.
+- Oba igrača dobijaju isto dodatno pitanje i isti vremenski limit.
+- Ako jedan igrač odgovori tačno, a drugi netačno ili mu istekne vreme, pobeđuje igrač sa tačnim odgovorom.
+- Ako oba odgovore tačno, pobeđuje igrač sa bržim prihvaćenim odgovorom prema server-skom vremenu.
+- Ako oba odgovore netačno ili ne odgovore u roku, server daje sledeće dodatno pitanje. Postupak se ponavlja dok se ne dobije pobednik.
+- Dodatna pitanja ne menjaju rezultat regularnih rundi; služe samo za određivanje pobednika.
 
 ## 2. Bodovanje
 
@@ -39,7 +44,8 @@
 
 ### Pitanja — maksimum 60
 - Šest pitanja; tačan odgovor nosi 7 poena i do 3 dodatna poena za brzinu.
-- Predložena formula bonusa: floor(3 × preostalo_vreme / dozvoljeno_vreme), ograničeno na 0–3. Tačan odgovor = 7 + bonus.
+- Bonus za brzinu = floor(3 × preostalo_vreme / dozvoljeno_vreme), ograničeno na raspon 0–3.
+- Tačan odgovor = 7 + bonus.
 - Netačan odgovor: −3 poena.
 - Zbir runde ne može pasti ispod 0.
 - Jedan prihvaćen odgovor po pitanju; vreme meri server.
@@ -60,11 +66,16 @@
 - Rešenja se ne šalju klijentu pre nego što ih pravila dozvole otkriti.
 
 ## 4. Sabotaže
-- Najviše jedna aktivna sabotaža po igraču.
-- Nakon aktiviranja sledi 5 sekundi zaštite od nove sabotaže.
-- Sabotaža ne troši niti menja protivnikove pokušaje i ne menja već prihvaćene poteze ili poene.
-- Sabotaža se prihvata samo uz dovoljnu energiju i u dozvoljenom stanju runde.
-- Konkretni troškovi, trajanja i efekti sabotaža nisu definisani ovim zahtevom; moraju se posebno odobriti pre implementacije.
+- Svaki igrač ima najviše **2 aktiviranja sabotaže po meču**.
+- Igrač može imati najviše jednu svoju aktivnu sabotažu u datom trenutku.
+- Sabotaža traje najviše **3 sekunde**.
+- Nakon aktiviranja, pogođeni igrač dobija **5 sekundi zaštite** od nove sabotaže.
+- Sabotaža izaziva samo kratku vizuelnu interferenciju; ne sme da prekriva pitanje, odgovore, važne informacije ili kontrole.
+- Sabotaža ne troši niti menja protivnikove pokušaje, ne menja već prihvaćene poteze i ne oduzima poene.
+- Sabotaža se ne može aktivirati tokom poslednje sekunde zadatka.
+- Sabotaža se prihvata samo u dozvoljenom stanju runde i ako igrač ima preostalo aktiviranje.
+- Broj preostalih aktiviranja i stanje zaštite vode se na serveru. Klijent ne može samostalno da ih menja.
+- U ovom predlogu nema dodatne energetske valute niti troška energije za sabotažu.
 
 ## 5. Prekid veze
 - Prekid veze ne zaustavlja server-ski sat.
@@ -82,16 +93,18 @@
 - Odgovori i bodovi proveravaju se na serveru.
 
 ## 7. Testovi i simulacija
-Pre implementacije potrebno je:
+Pre puštanja implementacije u produkciju potrebno je:
 1. Jedinični test za svaku rundu, bodovanje, tajmere, pokušaje i zaključavanje poteza.
 2. Granični testovi: poslednja dozvoljena milisekunda, posle isteka, dupli i istovremeni zahtevi, neispravni odgovori, minimum/maksimum bodova.
-3. Sabotaže: nedovoljna energija, već aktivna sabotaža, zaštitni period, bez napretka i prekid veze.
+3. Sabotaže: potrošena oba aktiviranja, već aktivna sabotaža, zaštitni period, poslednja sekunda zadatka, istek trajanja, nedozvoljeno stanje i prekid veze.
 4. Reconnect testovi na 29.999 ms, 30.000 ms i nakon 30.000 ms.
-5. Najmanje 10.000 bot-vs-bot simulacija sa identičnim zadacima za oba igrača.
+5. Najmanje 10.000 bot-vs-bot simulacija sa identičnim zadacima za oba igrača i različitim profilima veštine (početnik, prosečan, iskusan i veoma brz).
 6. Izveštaj: prosečan rezultat po rundi, raspodela pobeda, nerešeni ishodi, doprinos svake runde razlici i uticaj sabotaža.
-7. Prikazati simulaciju sa sabotažama i bez njih. Unapred definisati prag upozorenja za rundu/sabotažu koja previše utiče na ishod.
-
-Simulacija botova nije dokaz fer-pleja među ljudima; služi za otkrivanje očigledne neravnoteže i dalju kalibraciju.
+7. Prikazati uporedive simulacije sa sabotažama i bez njih, koristeći iste seed-ove i zadatke gde je moguće.
+8. Prag upozorenja za balans:
+   - Runda dobija upozorenje ako objašnjava više od **40% varijanse razlika u ukupnom rezultatu** između igrača.
+   - Sabotaža dobija upozorenje ako njeno uključivanje menja procenjenu verovatnoću pobede za više od **5 procentnih poena**.
+9. Rezultati simulacije moraju navesti metod, profil botova, broj simulacija i ograničenja. Simulacija botova nije dokaz fer-pleja među ljudima; služi za otkrivanje očigledne neravnoteže i dalju kalibraciju.
 
 ## 8. Odobrenje
-Ovaj dokument je predlog. **Ne menjati kod igre, bazu, bodovanje ili tajmere dok vlasnik projekta izričito ne odobri RULES.md.**
+Ovaj dokument je ažuriran prema prihvaćenim predlozima, ali je i dalje **predlog za konačno odobrenje**. **Ne menjati kod igre, bazu, bodovanje ili tajmere dok vlasnik projekta izričito ne odobri ovu verziju RULES.md.**
