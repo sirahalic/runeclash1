@@ -32,7 +32,8 @@ test('odbacuje dvosmislene nazive entiteta',()=>{
 
 test('SPARQL query koristi direktne Wikidata property URI-jeve',()=>{
  const q=buildQuery();
+ assert.match(buildQuery('P36'),/wdt:P36/);
+ assert.match(buildQuery('P17'),/wdt:P17/);
  assert.match(q,/wdt:P36/);
- assert.match(q,/wdt:P17/);
  assert.ok(q.includes('FILTER(isIRI(?value))'));
 });
