@@ -7,7 +7,7 @@ for(let i=1;i<=40;i++)rows.push(row('Q'+i,'P17','Q'+(100+i),'Grad '+i,'City '+i,
 for(let i=1;i<=40;i++)rows.push(row('Q'+(200+i),'P36','Q'+(300+i),'Oblast '+i,'Region '+i,'Glavni grad '+i,'Capital '+i));
 test('pitanja imaju četiri različite opcije, spojnice osam različitih parova i sve je na proveri',()=>{
  const r=generateFromRows(rows,{target:10,generatedAt:'2026-12-23T00:00:00.000Z'});
- const q=r.tasks.filter(x=>x.round_type==='pitanja'),p=r.tasks.filter(x=>x.round_type==='spojnice'); console.log('DEBUG',r.report.generated,r.report.rejected_by_reason,r.report.accepted_facts);
+ const q=r.tasks.filter(x=>x.round_type==='pitanja'),p=r.tasks.filter(x=>x.round_type==='spojnice');
  assert.equal(q.length,5);assert.equal(p.length,5);
  for(const t of q){assert.equal(t.translations[0].options.length,4);assert.equal(new Set(t.translations[0].options).size,4);assert.equal(t.active,false);assert.equal(t.review_status,'pending_review');}
  for(const t of p){assert.equal(t.payload.pairs.length,8);assert.equal(new Set(t.payload.pairs.map(x=>x.left)).size,8);assert.equal(new Set(t.payload.pairs.map(x=>x.right)).size,8);assert.equal(t.active,false);}
@@ -34,5 +34,5 @@ test('SPARQL query koristi direktne Wikidata property URI-jeve',()=>{
  const q=buildQuery();
  assert.match(q,/wdt:P36/);
  assert.match(q,/wdt:P17/);
- assert.match(q,/COUNT/);
+ assert.match(q,/FILTER\\(isIRI\\(\\?value\\)\\)/);
 });
