@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {generateFromRows} from './generate-wikidata-content.mjs';
+import {generateFromRows,buildQuery} from './generate-wikidata-content.mjs';
 const row=(a,p,b,as,ae,bs,be)=>({item:'https://www.wikidata.org/entity/'+a,property:p,value:'https://www.wikidata.org/entity/'+b,itemSrLatn:as,itemEn:ae,valueSrLatn:bs,valueEn:be});
 const rows=[];
 for(let i=1;i<=40;i++)rows.push(row('Q'+i,'P17','Q'+(100+i),'Grad '+i,'City '+i,'Država '+(i%10),'Country '+(i%10)));
@@ -28,4 +28,11 @@ test('odbacuje dvosmislene nazive entiteta',()=>{
  const ambiguous=[row('Q910','P17','Q911','Novi Grad','New Town','Država A','Country A'),row('Q912','P17','Q913','Novi Grad','New Town','Država B','Country B')];
  const r=generateFromRows(ambiguous,{target:2});
  assert.equal(r.report.rejected_by_reason['dvosmislen_naziv_stavke'],2);
+});
+
+test('SPARQL query koristi direktne Wikidata property URI-jeve',()=>{
+ const q=buildQuery();
+ assert.match(q,/wdt:P36/);
+ assert.match(q,/wdt:P17/);
+ assert.match(q,/COUNT/);
 });
