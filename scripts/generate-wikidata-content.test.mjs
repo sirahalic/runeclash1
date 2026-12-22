@@ -23,3 +23,9 @@ test('odbacuje činjenicu sa više različitih vrednosti istog svojstva',()=>{
  assert.equal(r.report.rejected_by_reason['više_vrednosti_za_isto_svojstvo'],1);
  assert.equal(r.tasks.length,0);
 });
+
+test('odbacuje dvosmislene nazive entiteta',()=>{
+ const ambiguous=[row('Q910','P17','Q911','Novi Grad','New Town','Država A','Country A'),row('Q912','P17','Q913','Novi Grad','New Town','Država B','Country B')];
+ const r=generateFromRows(ambiguous,{target:2});
+ assert.equal(r.report.rejected_by_reason['dvosmislen_naziv_stavke'],2);
+});
