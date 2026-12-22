@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:40:14.611Z",
+  "generated_at": "2026-12-22T23:40:43.186Z",
   "source": "Wikidata structured data",
   "license": "CC0",
   "target": 1000,
@@ -26,7 +26,214 @@
   "shortfall": 451,
   "sample_50": [
     {
-      "id": "wdq-q10828323-p36",
+      "id": "wdp-38cef948e26ee635",
+      "round_type": "spojnice",
+      "arena_scope": "global",
+      "category": "opste",
+      "difficulty": 3,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q104720#P30",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "matching_pairs",
+        "pairs": [
+          {
+            "left_id": "Q104720",
+            "right_id": "Q46",
+            "left": "Zjelona Gora",
+            "right": "Evropa"
+          },
+          {
+            "left_id": "Q1032739",
+            "right_id": "Q84",
+            "left": "Kraljevsko hortikulturno društvo",
+            "right": "London"
+          },
+          {
+            "left_id": "Q1130581",
+            "right_id": "Q8652",
+            "left": "KC and the Sunshine Band",
+            "right": "Majami"
+          },
+          {
+            "left_id": "Q109150",
+            "right_id": "Q982431",
+            "left": "Okrug Kas",
+            "right": "Linden"
+          },
+          {
+            "left_id": "Q100091",
+            "right_id": "Q16209",
+            "left": "Riolunato",
+            "right": "Modena"
+          },
+          {
+            "left_id": "Q1036287",
+            "right_id": "Q15",
+            "left": "Jero",
+            "right": "Afrika"
+          },
+          {
+            "left_id": "Q100206855",
+            "right_id": "Q144495",
+            "left": "Petar Petković",
+            "right": "Zaječar"
+          },
+          {
+            "left_id": "Q1020440",
+            "right_id": "Q565053",
+            "left": "Biker Bü 180 Student",
+            "right": "Kompanija Biker"
+          }
+        ],
+        "source_facts": [
+          {
+            "subject_id": "Q104720",
+            "value_id": "Q46",
+            "property_id": "P30",
+            "source_url": "https://www.wikidata.org/wiki/Q104720#P30"
+          },
+          {
+            "subject_id": "Q1032739",
+            "value_id": "Q84",
+            "property_id": "P740",
+            "source_url": "https://www.wikidata.org/wiki/Q1032739#P740"
+          },
+          {
+            "subject_id": "Q1130581",
+            "value_id": "Q8652",
+            "property_id": "P740",
+            "source_url": "https://www.wikidata.org/wiki/Q1130581#P740"
+          },
+          {
+            "subject_id": "Q109150",
+            "value_id": "Q982431",
+            "property_id": "P36",
+            "source_url": "https://www.wikidata.org/wiki/Q109150#P36"
+          },
+          {
+            "subject_id": "Q100091",
+            "value_id": "Q16209",
+            "property_id": "P131",
+            "source_url": "https://www.wikidata.org/wiki/Q100091#P131"
+          },
+          {
+            "subject_id": "Q1036287",
+            "value_id": "Q15",
+            "property_id": "P30",
+            "source_url": "https://www.wikidata.org/wiki/Q1036287#P30"
+          },
+          {
+            "subject_id": "Q100206855",
+            "value_id": "Q144495",
+            "property_id": "P19",
+            "source_url": "https://www.wikidata.org/wiki/Q100206855#P19"
+          },
+          {
+            "subject_id": "Q1020440",
+            "value_id": "Q565053",
+            "property_id": "P176",
+            "source_url": "https://www.wikidata.org/wiki/Q1020440#P176"
+          }
+        ],
+        "automated_checks": [
+          "osam_parova",
+          "jedinstvene_leve_i_desne_stavke",
+          "jedna_vrednost_za_svojstvo"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Poveži svih 8 pojmova sa odgovarajućim parovima (različite oblasti).",
+          "options": [],
+          "answer_index": null,
+          "extra": {
+            "pairs": [
+              {
+                "left": "Zjelona Gora",
+                "right": "Evropa"
+              },
+              {
+                "left": "Kraljevsko hortikulturno društvo",
+                "right": "London"
+              },
+              {
+                "left": "KC and the Sunshine Band",
+                "right": "Majami"
+              },
+              {
+                "left": "Okrug Kas",
+                "right": "Linden"
+              },
+              {
+                "left": "Riolunato",
+                "right": "Modena"
+              },
+              {
+                "left": "Jero",
+                "right": "Afrika"
+              },
+              {
+                "left": "Petar Petković",
+                "right": "Zaječar"
+              },
+              {
+                "left": "Biker Bü 180 Student",
+                "right": "Kompanija Biker"
+              }
+            ]
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Match all 8 terms with their corresponding pairs (mixed topics).",
+          "options": [],
+          "answer_index": null,
+          "extra": {
+            "pairs": [
+              {
+                "left": "Zielona Góra",
+                "right": "Europe"
+              },
+              {
+                "left": "Royal Horticultural Society",
+                "right": "London"
+              },
+              {
+                "left": "KC and the Sunshine Band",
+                "right": "Miami"
+              },
+              {
+                "left": "Cass County",
+                "right": "Linden"
+              },
+              {
+                "left": "Riolunato",
+                "right": "Province of Modena"
+              },
+              {
+                "left": "El Hierro",
+                "right": "Africa"
+              },
+              {
+                "left": "Petar Petković",
+                "right": "Zaječar"
+              },
+              {
+                "left": "Bü 180 Student",
+                "right": "Bücker Flugzeugbau"
+              }
+            ]
+          }
+        }
+      ],
+      "content_hash": "88288bd9ff09701da06942dead2c1052808c3f7224f9aa454c1a14918019cf44"
+    },
+    {
+      "id": "wdq-q1027830-p36",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "geografija",
@@ -34,15 +241,15 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q10828323#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q1027830#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
-        "correct_answer_id": "Q36167",
+        "correct_answer_id": "Q54757",
         "property_id": "P36",
         "source_fact": {
-          "subject_id": "Q10828323",
-          "value_id": "Q36167",
+          "subject_id": "Q1027830",
+          "value_id": "Q54757",
           "property_id": "P36"
         },
         "automated_checks": [
@@ -54,269 +261,37 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Anam“?",
+          "prompt": "Koji je glavni grad države/oblasti „Gotland“?",
           "options": [
-            "Hue",
+            "Visbi",
             "Kuščjovskaja",
-            "Poza Rika de Idalgo",
-            "Kluž-Napoka"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Hue"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "What is the capital of “French Annam”?",
-          "options": [
-            "Huế",
-            "Kushchyovskaya",
-            "Poza Rica de Hidalgo",
-            "Cluj-Napoca"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Huế"
-          }
-        }
-      ],
-      "content_hash": "d8cd1919a38cd78e8472f364bc2b94891b58f97a238a7342eda7ba202977ce0a"
-    },
-    {
-      "id": "wdq-q1025-p30",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1025#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q15",
-        "property_id": "P30",
-        "source_fact": {
-          "subject_id": "Q1025",
-          "value_id": "Q15",
-          "property_id": "P30"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Mauritanija“?",
-          "options": [
-            "Južna Amerika",
-            "Evropa",
-            "Afrika",
-            "Azija"
-          ],
-          "answer_index": 2,
-          "extra": {
-            "correct_answer": "Afrika"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "On which continent is “Mauritania” located?",
-          "options": [
-            "South America",
-            "Europe",
-            "Africa",
-            "Asia"
-          ],
-          "answer_index": 2,
-          "extra": {
-            "correct_answer": "Africa"
-          }
-        }
-      ],
-      "content_hash": "37b9bc60042365b7b33fab4e950e1e1f414ee42a782c46b2220e4b7c252436e0"
-    },
-    {
-      "id": "wdq-q1019067-p36",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1019067#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q1065374",
-        "property_id": "P36",
-        "source_fact": {
-          "subject_id": "Q1019067",
-          "value_id": "Q1065374",
-          "property_id": "P36"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Opština Grad“?",
-          "options": [
-            "Grad",
             "Kluž-Napoka",
-            "Poza Rika de Idalgo",
-            "Kuščjovskaja"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Grad"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "What is the capital of “Municipality of Grad”?",
-          "options": [
-            "Grad",
-            "Cluj-Napoca",
-            "Poza Rica de Hidalgo",
-            "Kushchyovskaya"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Grad"
-          }
-        }
-      ],
-      "content_hash": "b96ef6e87e1f5024ce53470e2fb8e1db9a5b1e6c3d8b2cedf737a3885cba9307"
-    },
-    {
-      "id": "wdq-q1094029-p36",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1094029#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q2089807",
-        "property_id": "P36",
-        "source_fact": {
-          "subject_id": "Q1094029",
-          "value_id": "Q2089807",
-          "property_id": "P36"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Verhnjekolimski rejon“?",
-          "options": [
-            "Zirjanka",
-            "Poza Rika de Idalgo",
-            "Kuščjovskaja",
-            "Kluž-Napoka"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Zirjanka"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "What is the capital of “Verkhnekolymsky District”?",
-          "options": [
-            "Zyryanka",
-            "Poza Rica de Hidalgo",
-            "Kushchyovskaya",
-            "Cluj-Napoca"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Zyryanka"
-          }
-        }
-      ],
-      "content_hash": "caa7a6620038f0cf9ea98bae34d248006249bcb1d36d6c1137c9fafa46bd6f18"
-    },
-    {
-      "id": "wdq-q109204-p36",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q109204#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q574612",
-        "property_id": "P36",
-        "source_fact": {
-          "subject_id": "Q109204",
-          "value_id": "Q574612",
-          "property_id": "P36"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Okrug Komal“?",
-          "options": [
-            "Nju Bronfels",
-            "Kluž-Napoka",
-            "Kuščjovskaja",
             "Poza Rika de Idalgo"
           ],
           "answer_index": 0,
           "extra": {
-            "correct_answer": "Nju Bronfels"
+            "correct_answer": "Visbi"
           }
         },
         {
           "locale": "en",
-          "prompt": "What is the capital of “Comal County”?",
+          "prompt": "What is the capital of “Gotland”?",
           "options": [
-            "New Braunfels",
-            "Cluj-Napoca",
+            "Visby",
             "Kushchyovskaya",
+            "Cluj-Napoca",
             "Poza Rica de Hidalgo"
           ],
           "answer_index": 0,
           "extra": {
-            "correct_answer": "New Braunfels"
+            "correct_answer": "Visby"
           }
         }
       ],
-      "content_hash": "0e166c3e23eeb6ced2dfa8c53d0580872571fc95ff0d2f8a656560238b2f2636"
+      "content_hash": "b575a88357e13c76435535b1a22e4e8026fc97107db6144a7938e7b490f03b7a"
     },
     {
-      "id": "wdq-q100039-p131",
+      "id": "wdq-q1048184-p36",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "geografija",
@@ -324,14 +299,130 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q100039#P131",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q1048184#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q729524",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q1048184",
+          "value_id": "Q729524",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Toplički okrug“?",
+          "options": [
+            "Poza Rika de Idalgo",
+            "Kluž-Napoka",
+            "Kuščjovskaja",
+            "Prokuplje"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Prokuplje"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Toplica District”?",
+          "options": [
+            "Poza Rica de Hidalgo",
+            "Cluj-Napoca",
+            "Kushchyovskaya",
+            "Prokuplje"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Prokuplje"
+          }
+        }
+      ],
+      "content_hash": "a03a42886ac31e6ff74f723f7d44d7f7d4a54990c35a46c15ef9e7c9599bdee9"
+    },
+    {
+      "id": "wdq-q1142452-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1142452#P740",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q42622",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q1142452",
+          "value_id": "Q42622",
+          "property_id": "P740"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Sky-Watcher“?",
+          "options": [
+            "Njuport",
+            "Sudžou",
+            "Boston",
+            "Celje"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Sudžou"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “Sky-Watcher” founded?",
+          "options": [
+            "Newport",
+            "Suzhou",
+            "Boston",
+            "Celje"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Suzhou"
+          }
+        }
+      ],
+      "content_hash": "d57e7e8ef20d6dfa4e24fcf98230ca7bbf576230e4a442fcd43e528bc0642108"
+    },
+    {
+      "id": "wdq-q100050-p131",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q100050#P131",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
         "correct_answer_id": "Q16209",
         "property_id": "P131",
         "source_fact": {
-          "subject_id": "Q100039",
+          "subject_id": "Q100050",
           "value_id": "Q16209",
           "property_id": "P131"
         },
@@ -344,37 +435,37 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "U kojoj administrativnoj oblasti se nalazi „Campogalliano“?",
+          "prompt": "U kojoj administrativnoj oblasti se nalazi „Finale Emilia“?",
           "options": [
-            "Okrug King",
             "Okrug Sent Luis",
-            "Modena",
-            "Grad Pančevo"
+            "Okrug King",
+            "Grad Pančevo",
+            "Modena"
           ],
-          "answer_index": 2,
+          "answer_index": 3,
           "extra": {
             "correct_answer": "Modena"
           }
         },
         {
           "locale": "en",
-          "prompt": "In which administrative area is “Campogalliano” located?",
+          "prompt": "In which administrative area is “Finale Emilia” located?",
           "options": [
-            "King County",
             "St. Louis County",
-            "Province of Modena",
-            "Pančevo City"
+            "King County",
+            "Pančevo City",
+            "Province of Modena"
           ],
-          "answer_index": 2,
+          "answer_index": 3,
           "extra": {
             "correct_answer": "Province of Modena"
           }
         }
       ],
-      "content_hash": "fe14f77ff23d6d8a7d29216d8b5a4187c719efd79190f74dd2100c6f24bbe883"
+      "content_hash": "946edc80d945400dd3cfb46ad2976d57e156a846cdb02c181d12b9118077e638"
     },
     {
-      "id": "wdq-q100235012-p19",
+      "id": "wdq-q100227876-p19",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "biografija",
@@ -382,15 +473,15 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q100235012#P19",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q100227876#P19",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
-        "correct_answer_id": "Q3711",
+        "correct_answer_id": "Q8673",
         "property_id": "P19",
         "source_fact": {
-          "subject_id": "Q100235012",
-          "value_id": "Q3711",
+          "subject_id": "Q100227876",
+          "value_id": "Q8673",
           "property_id": "P19"
         },
         "automated_checks": [
@@ -402,37 +493,37 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "Koje mesto rođenja se navodi za osobu „Vuk Mirčetić“?",
+          "prompt": "Koje mesto rođenja se navodi za osobu „James Johnson“?",
           "options": [
-            "Zaječar",
-            "Beograd",
+            "Lagos",
             "Šartr",
+            "Zaječar",
             "Ujpešt (istorijsko naselje)"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "extra": {
-            "correct_answer": "Beograd"
+            "correct_answer": "Lagos"
           }
         },
         {
           "locale": "en",
-          "prompt": "What place of birth is recorded for “Vuk Mirčetić”?",
+          "prompt": "What place of birth is recorded for “James Johnson”?",
           "options": [
-            "Zaječar",
-            "Belgrade",
+            "Lagos",
             "Chartres",
+            "Zaječar",
             "Újpest"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "extra": {
-            "correct_answer": "Belgrade"
+            "correct_answer": "Lagos"
           }
         }
       ],
-      "content_hash": "b62738869d19e90a9129aa0ff365f0c6a5472a5245ca1ef94cf9097805ce94bf"
+      "content_hash": "141d5a737f8fe50d7256aaeb66488495392365a7de5e6cfcea0ed3bf59fef477"
     },
     {
-      "id": "wdq-q1005359-p30",
+      "id": "wdq-q1021272-p30",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "geografija",
@@ -440,14 +531,14 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1005359#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q1021272#P30",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
         "correct_answer_id": "Q46",
         "property_id": "P30",
         "source_fact": {
-          "subject_id": "Q1005359",
+          "subject_id": "Q1021272",
           "value_id": "Q46",
           "property_id": "P30"
         },
@@ -460,965 +551,37 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Strumjenj“?",
-          "options": [
-            "Evropa",
-            "Afrika",
-            "Azija",
-            "Južna Amerika"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Evropa"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "On which continent is “Strumień” located?",
-          "options": [
-            "Europe",
-            "Africa",
-            "Asia",
-            "South America"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Europe"
-          }
-        }
-      ],
-      "content_hash": "45b538f38fc976f0811e75032ee09fa53372fff9548b2a547dcd604b7e82deba"
-    },
-    {
-      "id": "wdq-q1002371-p36",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1002371#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q1972051",
-        "property_id": "P36",
-        "source_fact": {
-          "subject_id": "Q1002371",
-          "value_id": "Q1972051",
-          "property_id": "P36"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Opština Majšperk“?",
-          "options": [
-            "Poza Rika de Idalgo",
-            "Kluž-Napoka",
-            "Kuščjovskaja",
-            "Majšperk"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Majšperk"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "What is the capital of “Municipality of Majšperk”?",
-          "options": [
-            "Poza Rica de Hidalgo",
-            "Cluj-Napoca",
-            "Kushchyovskaya",
-            "Majšperk"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Majšperk"
-          }
-        }
-      ],
-      "content_hash": "328a3232e2a5171885a523be490db38d4135ec1d8af424509101940f30b01f38"
-    },
-    {
-      "id": "wdq-q1061099-p36",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1061099#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q211645",
-        "property_id": "P36",
-        "source_fact": {
-          "subject_id": "Q1061099",
-          "value_id": "Q211645",
-          "property_id": "P36"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Pčinjski okrug“?",
-          "options": [
-            "Poza Rika de Idalgo",
-            "Kluž-Napoka",
-            "Kuščjovskaja",
-            "Vranje"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Vranje"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "What is the capital of “Pčinja District”?",
-          "options": [
-            "Poza Rica de Hidalgo",
-            "Cluj-Napoca",
-            "Kushchyovskaya",
-            "Vranje"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Vranje"
-          }
-        }
-      ],
-      "content_hash": "5a9e6ebcc9e567ae21fe42d1e7a2fcdcc8c9b66336f1ffe48679dc8526b06972"
-    },
-    {
-      "id": "wdq-q1005540-p159",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "privreda",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1005540#P159",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q64",
-        "property_id": "P159",
-        "source_fact": {
-          "subject_id": "Q1005540",
-          "value_id": "Q64",
-          "property_id": "P159"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Gde se nalazi sedište organizacije „Savezni zavod za istraživanje i ispitivanje materijala (BAM)“?",
-          "options": [
-            "Berlin",
-            "Bukurešt",
-            "Gdanjsk",
-            "Budimpešta"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Berlin"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "Where is the headquarters of “Federal Institute for Materials Research and Testing”?",
-          "options": [
-            "Berlin",
-            "Bucharest",
-            "Gdańsk",
-            "Budapest"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Berlin"
-          }
-        }
-      ],
-      "content_hash": "4fef8020e50c265ce28a7232ca0831cd53b01c6e4a216e19ab855587ce137ad1"
-    },
-    {
-      "id": "wdq-q1094018-p36",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1094018#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q2476679",
-        "property_id": "P36",
-        "source_fact": {
-          "subject_id": "Q1094018",
-          "value_id": "Q2476679",
-          "property_id": "P36"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Ust-Majski rejon“?",
-          "options": [
-            "Ust-Maja",
-            "Kuščjovskaja",
-            "Kluž-Napoka",
-            "Poza Rika de Idalgo"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Ust-Maja"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "What is the capital of “Ust-Maysky District”?",
-          "options": [
-            "Ust-Maya",
-            "Kushchyovskaya",
-            "Cluj-Napoca",
-            "Poza Rica de Hidalgo"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Ust-Maya"
-          }
-        }
-      ],
-      "content_hash": "bd573a03a6a6331595700b5558ce4205b63212ac463d4e6a914e708c965a2259"
-    },
-    {
-      "id": "wdq-q1005511-p30",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1005511#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q46",
-        "property_id": "P30",
-        "source_fact": {
-          "subject_id": "Q1005511",
-          "value_id": "Q46",
-          "property_id": "P30"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Kšepice“?",
-          "options": [
-            "Evropa",
-            "Južna Amerika",
-            "Afrika",
-            "Azija"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Evropa"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "On which continent is “Krzepice” located?",
-          "options": [
-            "Europe",
-            "South America",
-            "Africa",
-            "Asia"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Europe"
-          }
-        }
-      ],
-      "content_hash": "39fa9cb262a93642a7d16062e36b4ae0dfba12d4e7d11bb3d5865914b504e0cc"
-    },
-    {
-      "id": "wdq-q10972458-p36",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q10972458#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q1710837",
-        "property_id": "P36",
-        "source_fact": {
-          "subject_id": "Q10972458",
-          "value_id": "Q1710837",
-          "property_id": "P36"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Opština Eroika Siudad de Hučitan de Zaragoza“?",
-          "options": [
-            "Kluž-Napoka",
-            "Poza Rika de Idalgo",
-            "Kuščjovskaja",
-            "Eroika Siudad de Hučitan de Zaragoza"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Eroika Siudad de Hučitan de Zaragoza"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "What is the capital of “Juchitán de Zaragoza Municipality”?",
-          "options": [
-            "Cluj-Napoca",
-            "Poza Rica de Hidalgo",
-            "Kushchyovskaya",
-            "Juchitán de Zaragoza"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Juchitán de Zaragoza"
-          }
-        }
-      ],
-      "content_hash": "1cad61358723e53e000cdab9296a2c24ecbabfe3c4aa39e166f0b953c9999d8e"
-    },
-    {
-      "id": "wdq-q109622-p36",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q109622#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q982382",
-        "property_id": "P36",
-        "source_fact": {
-          "subject_id": "Q109622",
-          "value_id": "Q982382",
-          "property_id": "P36"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Okrug Kotl“?",
-          "options": [
-            "Padjuka",
-            "Kluž-Napoka",
-            "Kuščjovskaja",
-            "Poza Rika de Idalgo"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Padjuka"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "What is the capital of “Cottle County”?",
-          "options": [
-            "Paducah",
-            "Cluj-Napoca",
-            "Kushchyovskaya",
-            "Poza Rica de Hidalgo"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Paducah"
-          }
-        }
-      ],
-      "content_hash": "c345a3e9c5c8b8ebfbddbfba29e81259f5c4f18a3c5d8ca1515a0be5740571c7"
-    },
-    {
-      "id": "wdq-q1000481-p131",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1000481#P131",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q1041943",
-        "property_id": "P131",
-        "source_fact": {
-          "subject_id": "Q1000481",
-          "value_id": "Q1041943",
-          "property_id": "P131"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "U kojoj administrativnoj oblasti se nalazi „Kačarevo“?",
-          "options": [
-            "Okrug Dakota",
-            "Grad Pančevo",
-            "Okrug Sent Luis",
-            "Okrug King"
-          ],
-          "answer_index": 1,
-          "extra": {
-            "correct_answer": "Grad Pančevo"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "In which administrative area is “Kačarevo” located?",
-          "options": [
-            "Dakota County",
-            "Pančevo City",
-            "St. Louis County",
-            "King County"
-          ],
-          "answer_index": 1,
-          "extra": {
-            "correct_answer": "Pančevo City"
-          }
-        }
-      ],
-      "content_hash": "244309d66c0f66639d0cc1d6f4512fc6b5784fafebe677b6131e2fa75103aaba"
-    },
-    {
-      "id": "wdq-q100044-p131",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q100044#P131",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q16209",
-        "property_id": "P131",
-        "source_fact": {
-          "subject_id": "Q100044",
-          "value_id": "Q16209",
-          "property_id": "P131"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "U kojoj administrativnoj oblasti se nalazi „Castelnuovo Rangone“?",
-          "options": [
-            "Okrug Sent Luis",
-            "Grad Pančevo",
-            "Okrug King",
-            "Modena"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Modena"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "In which administrative area is “Castelnuovo Rangone” located?",
-          "options": [
-            "St. Louis County",
-            "Pančevo City",
-            "King County",
-            "Province of Modena"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Province of Modena"
-          }
-        }
-      ],
-      "content_hash": "9b186a7d10ffc0148af2e88537eacef82be86994337791c49de3f804d6c1f7f1"
-    },
-    {
-      "id": "wdq-q105206-p36",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q105206#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q157725",
-        "property_id": "P36",
-        "source_fact": {
-          "subject_id": "Q105206",
-          "value_id": "Q157725",
-          "property_id": "P36"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Bukovina“?",
-          "options": [
-            "Poza Rika de Idalgo",
-            "Černivci",
-            "Kuščjovskaja",
-            "Kluž-Napoka"
-          ],
-          "answer_index": 1,
-          "extra": {
-            "correct_answer": "Černivci"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "What is the capital of “Bukovina”?",
-          "options": [
-            "Poza Rica de Hidalgo",
-            "Chernivtsi",
-            "Kushchyovskaya",
-            "Cluj-Napoca"
-          ],
-          "answer_index": 1,
-          "extra": {
-            "correct_answer": "Chernivtsi"
-          }
-        }
-      ],
-      "content_hash": "7d2192f57790f8108870fd821a1fb603e2278777abe729e532d70b32f80b3a3b"
-    },
-    {
-      "id": "wdq-q1100680-p740",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "istorija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1100680#P740",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q34932",
-        "property_id": "P740",
-        "source_fact": {
-          "subject_id": "Q1100680",
-          "value_id": "Q34932",
-          "property_id": "P740"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Gde je osnovana/ustanovljena organizacija „Džesika Origlijaso“?",
-          "options": [
-            "Njuport",
-            "Celje",
-            "Boston",
-            "Brizbejn"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Brizbejn"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "Where was “Jessica Origliasso” founded?",
-          "options": [
-            "Newport",
-            "Celje",
-            "Boston",
-            "Brisbane"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Brisbane"
-          }
-        }
-      ],
-      "content_hash": "b13471e06af79e1d3561c6e6a60e647226c8966f77f9a7e114b5a54d65079f11"
-    },
-    {
-      "id": "wdq-q1007342-p30",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1007342#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q46",
-        "property_id": "P30",
-        "source_fact": {
-          "subject_id": "Q1007342",
-          "value_id": "Q46",
-          "property_id": "P30"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Ksjonž Vjelkopolski“?",
+          "prompt": "Na kom kontinentu se nalazi „Okonek“?",
           "options": [
             "Južna Amerika",
-            "Azija",
-            "Afrika",
-            "Evropa"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Evropa"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "On which continent is “Książ Wielkopolski” located?",
-          "options": [
-            "South America",
-            "Asia",
-            "Africa",
-            "Europe"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Europe"
-          }
-        }
-      ],
-      "content_hash": "f3416202b4b3cd6c8d88a14753d00e1b1f46508b5e305f020172323bc9417084"
-    },
-    {
-      "id": "wdq-q1002571-p131",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1002571#P131",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q2367345",
-        "property_id": "P131",
-        "source_fact": {
-          "subject_id": "Q1002571",
-          "value_id": "Q2367345",
-          "property_id": "P131"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "U kojoj administrativnoj oblasti se nalazi „Nikelj“?",
-          "options": [
-            "Grad Pančevo",
-            "Okrug Sent Luis",
-            "Pečenški rejon",
-            "Okrug King"
-          ],
-          "answer_index": 2,
-          "extra": {
-            "correct_answer": "Pečenški rejon"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "In which administrative area is “Nikel” located?",
-          "options": [
-            "Pančevo City",
-            "St. Louis County",
-            "Pechengsky District",
-            "King County"
-          ],
-          "answer_index": 2,
-          "extra": {
-            "correct_answer": "Pechengsky District"
-          }
-        }
-      ],
-      "content_hash": "9be61a67ada8452bf77c0cb500555d647ec4b4a3739932f98c3238d94a044b15"
-    },
-    {
-      "id": "wdq-q109779-p36",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q109779#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q965773",
-        "property_id": "P36",
-        "source_fact": {
-          "subject_id": "Q109779",
-          "value_id": "Q965773",
-          "property_id": "P36"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Okrug Kokran“?",
-          "options": [
-            "Kuščjovskaja",
-            "Poza Rika de Idalgo",
-            "Morton",
-            "Kluž-Napoka"
-          ],
-          "answer_index": 2,
-          "extra": {
-            "correct_answer": "Morton"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "What is the capital of “Cochran County”?",
-          "options": [
-            "Kushchyovskaya",
-            "Poza Rica de Hidalgo",
-            "Morton",
-            "Cluj-Napoca"
-          ],
-          "answer_index": 2,
-          "extra": {
-            "correct_answer": "Morton"
-          }
-        }
-      ],
-      "content_hash": "2c2790edfb5da987b20a2b3d8795a49b6c3c5c46b853253095af2a799d995aef"
-    },
-    {
-      "id": "wdq-q111337-p740",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "istorija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q111337#P740",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q28911",
-        "property_id": "P740",
-        "source_fact": {
-          "subject_id": "Q111337",
-          "value_id": "Q28911",
-          "property_id": "P740"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Gde je osnovana/ustanovljena organizacija „Korpiklani“?",
-          "options": [
-            "Boston",
-            "Lahti",
-            "Celje",
-            "Njuport"
-          ],
-          "answer_index": 1,
-          "extra": {
-            "correct_answer": "Lahti"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "Where was “Korpiklaani” founded?",
-          "options": [
-            "Boston",
-            "Lahti",
-            "Celje",
-            "Newport"
-          ],
-          "answer_index": 1,
-          "extra": {
-            "correct_answer": "Lahti"
-          }
-        }
-      ],
-      "content_hash": "5bfd9b3f57134e614c6393fd78621dee81d16e162d5727f3e49c183ac6901283"
-    },
-    {
-      "id": "wdq-q1001326-p30",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1001326#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q46",
-        "property_id": "P30",
-        "source_fact": {
-          "subject_id": "Q1001326",
-          "value_id": "Q46",
-          "property_id": "P30"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Piskovice“?",
-          "options": [
-            "Južna Amerika",
-            "Azija",
             "Evropa",
+            "Azija",
             "Afrika"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "extra": {
             "correct_answer": "Evropa"
           }
         },
         {
           "locale": "en",
-          "prompt": "On which continent is “Pyskowice” located?",
+          "prompt": "On which continent is “Okonek” located?",
           "options": [
             "South America",
-            "Asia",
             "Europe",
+            "Asia",
             "Africa"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "extra": {
             "correct_answer": "Europe"
           }
         }
       ],
-      "content_hash": "3c6ee8cf09fc638bc218df9af329b47bfe060f405183bd5386c6731ad36a252e"
+      "content_hash": "8d5894490cb18861d990c9aa401ad64538a65e88ecad18de940bb1be87707687"
     },
     {
-      "id": "wdq-q1014-p36",
+      "id": "wdq-q103732-p36",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "geografija",
@@ -1426,15 +589,15 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1014#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q103732#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
-        "correct_answer_id": "Q3748",
+        "correct_answer_id": "Q26509",
         "property_id": "P36",
         "source_fact": {
-          "subject_id": "Q1014",
-          "value_id": "Q3748",
+          "subject_id": "Q103732",
+          "value_id": "Q26509",
           "property_id": "P36"
         },
         "automated_checks": [
@@ -1446,266 +609,92 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Liberija“?",
+          "prompt": "Koji je glavni grad države/oblasti „Dalarna“?",
           "options": [
+            "Kuščjovskaja",
             "Poza Rika de Idalgo",
-            "Kluž-Napoka",
-            "Monrovija",
-            "Kuščjovskaja"
+            "Falun",
+            "Kluž-Napoka"
           ],
           "answer_index": 2,
           "extra": {
-            "correct_answer": "Monrovija"
+            "correct_answer": "Falun"
           }
         },
         {
           "locale": "en",
-          "prompt": "What is the capital of “Liberia”?",
+          "prompt": "What is the capital of “Dalarna County”?",
           "options": [
+            "Kushchyovskaya",
             "Poza Rica de Hidalgo",
+            "Falun",
+            "Cluj-Napoca"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Falun"
+          }
+        }
+      ],
+      "content_hash": "41fa93f0977c14004eeecc498f20cb24eb9c806f59dd9b97f0f1f32962edf591"
+    },
+    {
+      "id": "wdq-q10783842-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q10783842#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q61295515",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q10783842",
+          "value_id": "Q61295515",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Opština La Magdalena Tlatlaukitepek“?",
+          "options": [
+            "Kluž-Napoka",
+            "Poza Rika de Idalgo",
+            "Kuščjovskaja",
+            "La Magdalena Tlatlaukitepek"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "La Magdalena Tlatlaukitepek"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “La Magdalena Tlatlauquitepec Municipality”?",
+          "options": [
             "Cluj-Napoca",
-            "Monrovia",
-            "Kushchyovskaya"
+            "Poza Rica de Hidalgo",
+            "Kushchyovskaya",
+            "La Magdalena Tlatlauquitepec"
           ],
-          "answer_index": 2,
+          "answer_index": 3,
           "extra": {
-            "correct_answer": "Monrovia"
+            "correct_answer": "La Magdalena Tlatlauquitepec"
           }
         }
       ],
-      "content_hash": "03ba3bb3c4a254d708c02f236563722a6ae83bbbc35857d3e5efea212cb73599"
-    },
-    {
-      "id": "wdq-q1001543-p131",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1001543#P131",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q330026",
-        "property_id": "P131",
-        "source_fact": {
-          "subject_id": "Q1001543",
-          "value_id": "Q330026",
-          "property_id": "P131"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "U kojoj administrativnoj oblasti se nalazi „ambasada Finske u Budimpešti“?",
-          "options": [
-            "Okrug Sent Luis",
-            "Budimpešta XI okrug",
-            "Okrug King",
-            "Grad Pančevo"
-          ],
-          "answer_index": 1,
-          "extra": {
-            "correct_answer": "Budimpešta XI okrug"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "In which administrative area is “Embassy of Finland, Budapest” located?",
-          "options": [
-            "St. Louis County",
-            "Budapest District XI",
-            "King County",
-            "Pančevo City"
-          ],
-          "answer_index": 1,
-          "extra": {
-            "correct_answer": "Budapest District XI"
-          }
-        }
-      ],
-      "content_hash": "c5bbd78efba52f382239813483ed68566cc4bc39bee97d446416c76f81d721d2"
-    },
-    {
-      "id": "wdq-q1029-p30",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1029#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q15",
-        "property_id": "P30",
-        "source_fact": {
-          "subject_id": "Q1029",
-          "value_id": "Q15",
-          "property_id": "P30"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Mozambik“?",
-          "options": [
-            "Evropa",
-            "Južna Amerika",
-            "Afrika",
-            "Azija"
-          ],
-          "answer_index": 2,
-          "extra": {
-            "correct_answer": "Afrika"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "On which continent is “Mozambique” located?",
-          "options": [
-            "Europe",
-            "South America",
-            "Africa",
-            "Asia"
-          ],
-          "answer_index": 2,
-          "extra": {
-            "correct_answer": "Africa"
-          }
-        }
-      ],
-      "content_hash": "0224cb78a7e72fd0f6fcdd8a5e6ffc71c6a51d129f14f28938ef0f1017b2d999"
-    },
-    {
-      "id": "wdq-q1002618-p131",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1002618#P131",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q912473",
-        "property_id": "P131",
-        "source_fact": {
-          "subject_id": "Q1002618",
-          "value_id": "Q912473",
-          "property_id": "P131"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "U kojoj administrativnoj oblasti se nalazi „Fokte“?",
-          "options": [
-            "Kaločajski srez",
-            "Okrug King",
-            "Okrug Sent Luis",
-            "Grad Pančevo"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Kaločajski srez"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "In which administrative area is “Foktő” located?",
-          "options": [
-            "Kalocsa District",
-            "King County",
-            "St. Louis County",
-            "Pančevo City"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Kalocsa District"
-          }
-        }
-      ],
-      "content_hash": "216e7b4b20f2069de4e54cae5521c670d7500548c1c4e5ff3ec4187d3960336f"
-    },
-    {
-      "id": "wdq-q1001225-p30",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1001225#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q46",
-        "property_id": "P30",
-        "source_fact": {
-          "subject_id": "Q1001225",
-          "value_id": "Q46",
-          "property_id": "P30"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Dušnjiki-Zdroj“?",
-          "options": [
-            "Afrika",
-            "Evropa",
-            "Južna Amerika",
-            "Azija"
-          ],
-          "answer_index": 1,
-          "extra": {
-            "correct_answer": "Evropa"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "On which continent is “Duszniki-Zdrój” located?",
-          "options": [
-            "Africa",
-            "Europe",
-            "South America",
-            "Asia"
-          ],
-          "answer_index": 1,
-          "extra": {
-            "correct_answer": "Europe"
-          }
-        }
-      ],
-      "content_hash": "81387122dd92e4acce3373af85978449caef1e55cca5bfba9d217744b2ee89cb"
+      "content_hash": "eae9894ece2a8b4e67b9421a2933e7c052332bccbeb769f12f63da19cabecb38"
     },
     {
       "id": "wdq-q1138789-p740",
@@ -1717,7 +706,7 @@
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
       "source_url": "https://www.wikidata.org/wiki/Q1138789#P740",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
         "correct_answer_id": "Q60",
@@ -1766,7 +755,65 @@
       "content_hash": "36000c49dbe625740468e2fb27093c904c4e6991fb9b6352519fe3dfdf2f8841"
     },
     {
-      "id": "wdq-q102217-p30",
+      "id": "wdq-q110966462-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q110966462#P740",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q1012",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q110966462",
+          "value_id": "Q1012",
+          "property_id": "P740"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Last Pizza Slice“?",
+          "options": [
+            "Boston",
+            "Kardif",
+            "Celje",
+            "Njuport"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Celje"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “Last Pizza Slice” founded?",
+          "options": [
+            "Boston",
+            "Cardiff",
+            "Celje",
+            "Newport"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Celje"
+          }
+        }
+      ],
+      "content_hash": "3a3a3c946c973465c95ceb24e889ff0070dd4b3d88bd2906ec455043d6abddd2"
+    },
+    {
+      "id": "wdq-q108137-p36",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "geografija",
@@ -1774,14 +821,304 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q102217#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q108137#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q60537",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q108137",
+          "value_id": "Q60537",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Okrug Napa“?",
+          "options": [
+            "Kuščjovskaja",
+            "Poza Rika de Idalgo",
+            "Kluž-Napoka",
+            "Napa"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Napa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Napa County”?",
+          "options": [
+            "Kushchyovskaya",
+            "Poza Rica de Hidalgo",
+            "Cluj-Napoca",
+            "Napa"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Napa"
+          }
+        }
+      ],
+      "content_hash": "64d83dd01dfadd658ed84459f532b433a2cc1bcf9e7b5cd554d7c0898fd66f1c"
+    },
+    {
+      "id": "wdq-q1022977-p176",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "tehnika",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1022977#P176",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q208305",
+        "property_id": "P176",
+        "source_fact": {
+          "subject_id": "Q1022977",
+          "value_id": "Q208305",
+          "property_id": "P176"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Ko je proizvođač proizvoda „Commodore CBM 80xx“?",
+          "options": [
+            "Komodor internešonal",
+            "Hočkis",
+            "Ikarbus",
+            "Foker"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Komodor internešonal"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Who is the manufacturer of “CBM 8000 series”?",
+          "options": [
+            "Commodore International",
+            "Hotchkiss et Cie",
+            "Ikarbus",
+            "Fokker"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Commodore International"
+          }
+        }
+      ],
+      "content_hash": "b04eafd1bcd03f6e9f666f3db5aea4023184dad39228e3294f6ca28b6440c885"
+    },
+    {
+      "id": "wdq-q1044141-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1044141#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q145292",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q1044141",
+          "value_id": "Q145292",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Županija Silađ (bivša)“?",
+          "options": [
+            "Kluž-Napoka",
+            "Poza Rika de Idalgo",
+            "Kuščjovskaja",
+            "Zalau"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Zalau"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Szilágy County”?",
+          "options": [
+            "Cluj-Napoca",
+            "Poza Rica de Hidalgo",
+            "Kushchyovskaya",
+            "Zalău"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Zalău"
+          }
+        }
+      ],
+      "content_hash": "c7a6f69d9ae29df374736f86e5e5cb0623a61e6b7eb4e68b759e49ed12df8ec5"
+    },
+    {
+      "id": "wdq-q109810-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q109810#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q128361",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q109810",
+          "value_id": "Q128361",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Okrug Ektor“?",
+          "options": [
+            "Odesa",
+            "Kuščjovskaja",
+            "Kluž-Napoka",
+            "Poza Rika de Idalgo"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Odesa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Ector County”?",
+          "options": [
+            "Odessa",
+            "Kushchyovskaya",
+            "Cluj-Napoca",
+            "Poza Rica de Hidalgo"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Odessa"
+          }
+        }
+      ],
+      "content_hash": "ef472d40be8defe0afa7b4170f42e597f39f984fbc68dfd8c01371d5c1508486"
+    },
+    {
+      "id": "wdq-q10834762-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q10834762#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q20232821",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q10834762",
+          "value_id": "Q20232821",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Opština Hajakatlan de Bravo“?",
+          "options": [
+            "Poza Rika de Idalgo",
+            "Hajakatlan de Bravo",
+            "Kluž-Napoka",
+            "Kuščjovskaja"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Hajakatlan de Bravo"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Xayacatlán de Bravo Municipality”?",
+          "options": [
+            "Poza Rica de Hidalgo",
+            "Xayacatlán de Bravo",
+            "Cluj-Napoca",
+            "Kushchyovskaya"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Xayacatlán de Bravo"
+          }
+        }
+      ],
+      "content_hash": "c4a696ffdb44cdfebaae2933ed279497de4ad627e3f4e02f994df308360a7959"
+    },
+    {
+      "id": "wdq-q1005403-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1005403#P30",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
         "correct_answer_id": "Q46",
         "property_id": "P30",
         "source_fact": {
-          "subject_id": "Q102217",
+          "subject_id": "Q1005403",
           "value_id": "Q46",
           "property_id": "P30"
         },
@@ -1794,153 +1131,37 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Vitepsk“?",
+          "prompt": "Na kom kontinentu se nalazi „Lubavka“?",
           "options": [
-            "Afrika",
-            "Azija",
-            "Južna Amerika",
-            "Evropa"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Evropa"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "On which continent is “Vitebsk” located?",
-          "options": [
-            "Africa",
-            "Asia",
-            "South America",
-            "Europe"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Europe"
-          }
-        }
-      ],
-      "content_hash": "dc2c8cb55d4d16e22bbabc37a312d57f3001dbe10d49e1d3a22c109e8ab64559"
-    },
-    {
-      "id": "wdq-q100016-p131",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q100016#P131",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q16137",
-        "property_id": "P131",
-        "source_fact": {
-          "subject_id": "Q100016",
-          "value_id": "Q16137",
-          "property_id": "P131"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "U kojoj administrativnoj oblasti se nalazi „Brumano“?",
-          "options": [
-            "Okrug King",
-            "Okrug Sent Luis",
-            "Bergamo",
-            "Grad Pančevo"
-          ],
-          "answer_index": 2,
-          "extra": {
-            "correct_answer": "Bergamo"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "In which administrative area is “Brumano” located?",
-          "options": [
-            "King County",
-            "St. Louis County",
-            "Province of Bergamo",
-            "Pančevo City"
-          ],
-          "answer_index": 2,
-          "extra": {
-            "correct_answer": "Province of Bergamo"
-          }
-        }
-      ],
-      "content_hash": "28e14207392df53364bc0b49ba0662fcac1c7b877a809f0f09675e8e2fd9addb"
-    },
-    {
-      "id": "wdq-q1015152-p30",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1015152#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q46",
-        "property_id": "P30",
-        "source_fact": {
-          "subject_id": "Q1015152",
-          "value_id": "Q46",
-          "property_id": "P30"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Đalošin“?",
-          "options": [
-            "Azija",
-            "Južna Amerika",
             "Evropa",
+            "Azija",
+            "Južna Amerika",
             "Afrika"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "extra": {
             "correct_answer": "Evropa"
           }
         },
         {
           "locale": "en",
-          "prompt": "On which continent is “Działoszyn” located?",
+          "prompt": "On which continent is “Lubawka” located?",
           "options": [
+            "Europe",
             "Asia",
             "South America",
-            "Europe",
             "Africa"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "extra": {
             "correct_answer": "Europe"
           }
         }
       ],
-      "content_hash": "41086436210cc9bbbe37b75e65638b85fc5caef911f6ed0000102baef84a35e6"
+      "content_hash": "bf53cf410db0d26ccfc7d002c1333745747ca99aaab7a02a11bfae39e449e3b5"
     },
     {
-      "id": "wdq-q1000241-p131",
+      "id": "wdq-q10493-p36",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "geografija",
@@ -1948,16 +1169,16 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1000241#P131",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q10493#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
-        "correct_answer_id": "Q421963",
-        "property_id": "P131",
+        "correct_answer_id": "Q125652",
+        "property_id": "P36",
         "source_fact": {
-          "subject_id": "Q1000241",
-          "value_id": "Q421963",
-          "property_id": "P131"
+          "subject_id": "Q10493",
+          "value_id": "Q125652",
+          "property_id": "P36"
         },
         "automated_checks": [
           "jedna_vrednost_za_svojstvo",
@@ -1968,34 +1189,92 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "U kojoj administrativnoj oblasti se nalazi „Nju Filadelfija“?",
+          "prompt": "Koji je glavni grad države/oblasti „Okrug Nojburg-Šrobenhauzen“?",
           "options": [
-            "Okrug Taskarovas",
-            "Okrug Sent Luis",
-            "Okrug King",
-            "Grad Pančevo"
+            "Kuščjovskaja",
+            "Poza Rika de Idalgo",
+            "Kluž-Napoka",
+            "Nojburg na Dunavu"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "extra": {
-            "correct_answer": "Okrug Taskarovas"
+            "correct_answer": "Nojburg na Dunavu"
           }
         },
         {
           "locale": "en",
-          "prompt": "In which administrative area is “New Philadelphia” located?",
+          "prompt": "What is the capital of “Neuburg-Schrobenhausen District”?",
           "options": [
-            "Tuscarawas County",
-            "St. Louis County",
-            "King County",
-            "Pančevo City"
+            "Kushchyovskaya",
+            "Poza Rica de Hidalgo",
+            "Cluj-Napoca",
+            "Neuburg an der Donau"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "extra": {
-            "correct_answer": "Tuscarawas County"
+            "correct_answer": "Neuburg an der Donau"
           }
         }
       ],
-      "content_hash": "2bf93fe1ab9b1ed9d779e3a01147d95881bb1b9969bfaa8fc2a4d37c54bc83b3"
+      "content_hash": "fff76c5560ca7efc1e96f4c51d8dce7921056743b52ec6b99d1b2b22b480be94"
+    },
+    {
+      "id": "wdq-q1068393-p178",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "tehnika",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1068393#P178",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q11463",
+        "property_id": "P178",
+        "source_fact": {
+          "subject_id": "Q1068393",
+          "value_id": "Q11463",
+          "property_id": "P178"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Ko je razvio „Adobe Bridge“?",
+          "options": [
+            "Astrotale Games",
+            "Embraer",
+            "Adobi",
+            "GSC Game World"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Adobi"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Who developed “Adobe Bridge”?",
+          "options": [
+            "Astrotale Games",
+            "Embraer",
+            "Adobe",
+            "GSC Game World"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Adobe"
+          }
+        }
+      ],
+      "content_hash": "8656dabbd426b56d1fc74c9385efa8746f9d3ab70bd40f499f069a46d183eef0"
     },
     {
       "id": "wdq-q100145-p131",
@@ -2007,7 +1286,7 @@
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
       "source_url": "https://www.wikidata.org/wiki/Q100145#P131",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
         "correct_answer_id": "Q16137",
@@ -2056,7 +1335,7 @@
       "content_hash": "f83eea5b5a57ccfbea363ca96b2766c6315c36684e6b2867945739a256755f5a"
     },
     {
-      "id": "wdq-q1021223-p30",
+      "id": "wdq-q10487-p36",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "geografija",
@@ -2064,131 +1343,15 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1021223#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q10487#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
-        "correct_answer_id": "Q46",
-        "property_id": "P30",
-        "source_fact": {
-          "subject_id": "Q1021223",
-          "value_id": "Q46",
-          "property_id": "P30"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Kamjenj Krajenjski“?",
-          "options": [
-            "Južna Amerika",
-            "Azija",
-            "Evropa",
-            "Afrika"
-          ],
-          "answer_index": 2,
-          "extra": {
-            "correct_answer": "Evropa"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "On which continent is “Kamień Krajeński” located?",
-          "options": [
-            "South America",
-            "Asia",
-            "Europe",
-            "Africa"
-          ],
-          "answer_index": 2,
-          "extra": {
-            "correct_answer": "Europe"
-          }
-        }
-      ],
-      "content_hash": "16ad4fbe8b2911c63057838c4353191afbfd76d55a671ee1f97075d1a5210fd3"
-    },
-    {
-      "id": "wdq-q10295972-p30",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q10295972#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q46",
-        "property_id": "P30",
-        "source_fact": {
-          "subject_id": "Q10295972",
-          "value_id": "Q46",
-          "property_id": "P30"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Hunski kaganat“?",
-          "options": [
-            "Afrika",
-            "Azija",
-            "Južna Amerika",
-            "Evropa"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Evropa"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "On which continent is “Hunnic Empire” located?",
-          "options": [
-            "Africa",
-            "Asia",
-            "South America",
-            "Europe"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Europe"
-          }
-        }
-      ],
-      "content_hash": "84dc24fe2bdb7d759abec9afca6306fec307ca6e2ad62144800fe5f2cdf6ec3e"
-    },
-    {
-      "id": "wdq-q10748091-p36",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q10748091#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q200252",
+        "correct_answer_id": "Q502378",
         "property_id": "P36",
         "source_fact": {
-          "subject_id": "Q10748091",
-          "value_id": "Q200252",
+          "subject_id": "Q10487",
+          "value_id": "Q502378",
           "property_id": "P36"
         },
         "automated_checks": [
@@ -2200,385 +1363,37 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Čurinzio“?",
+          "prompt": "Koji je glavni grad države/oblasti „Okrug Frejung-Grafenau“?",
           "options": [
-            "Morelija",
-            "Poza Rika de Idalgo",
             "Kluž-Napoka",
-            "Kuščjovskaja"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Morelija"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "What is the capital of “Churintzio”?",
-          "options": [
-            "Morelia",
-            "Poza Rica de Hidalgo",
-            "Cluj-Napoca",
-            "Kushchyovskaya"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Morelia"
-          }
-        }
-      ],
-      "content_hash": "7e21da55ce293d62f1e5496dd3b1b55ecf17d1a1e49cfa04f9f1588582d6497b"
-    },
-    {
-      "id": "wdq-q1019983-p740",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "istorija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1019983#P740",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q1748",
-        "property_id": "P740",
-        "source_fact": {
-          "subject_id": "Q1019983",
-          "value_id": "Q1748",
-          "property_id": "P740"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Gde je osnovana/ustanovljena organizacija „Kopenhagenska berza“?",
-          "options": [
-            "Kopenhagen",
-            "Boston",
-            "Celje",
-            "Njuport"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Kopenhagen"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "Where was “Nasdaq Copenhagen A/S” founded?",
-          "options": [
-            "Copenhagen",
-            "Boston",
-            "Celje",
-            "Newport"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Copenhagen"
-          }
-        }
-      ],
-      "content_hash": "eefcdf4fa38c9972e4254ac839567426e1e805036a28979f842889f8f6e58d3d"
-    },
-    {
-      "id": "wdq-q112406961-p740",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "istorija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q112406961#P740",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q649",
-        "property_id": "P740",
-        "source_fact": {
-          "subject_id": "Q112406961",
-          "value_id": "Q649",
-          "property_id": "P740"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Gde je osnovana/ustanovljena organizacija „Vkusno i točka“?",
-          "options": [
-            "Boston",
-            "Moskva",
-            "Njuport",
-            "Celje"
-          ],
-          "answer_index": 1,
-          "extra": {
-            "correct_answer": "Moskva"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "Where was “Vkusno i Tochka” founded?",
-          "options": [
-            "Boston",
-            "Moscow",
-            "Newport",
-            "Celje"
-          ],
-          "answer_index": 1,
-          "extra": {
-            "correct_answer": "Moscow"
-          }
-        }
-      ],
-      "content_hash": "df871495e6d57f8201b6db0ae5e17b284f79206e22c758189d24636b064801e6"
-    },
-    {
-      "id": "wdq-q101530-p30",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q101530#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q46",
-        "property_id": "P30",
-        "source_fact": {
-          "subject_id": "Q101530",
-          "value_id": "Q46",
-          "property_id": "P30"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Vjelunj“?",
-          "options": [
-            "Evropa",
-            "Azija",
-            "Afrika",
-            "Južna Amerika"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Evropa"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "On which continent is “Wieluń” located?",
-          "options": [
-            "Europe",
-            "Asia",
-            "Africa",
-            "South America"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Europe"
-          }
-        }
-      ],
-      "content_hash": "6139b19aadcffe6f1ea780d0d8684e15c523910638b0a40179660eb21dde5208"
-    },
-    {
-      "id": "wdq-q1028816-p178",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "tehnika",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1028816#P178",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q182477",
-        "property_id": "P178",
-        "source_fact": {
-          "subject_id": "Q1028816",
-          "value_id": "Q182477",
-          "property_id": "P178"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Ko je razvio „GeForce 256“?",
-          "options": [
-            "Embraer",
-            "Astrotale Games",
-            "Adobi",
-            "Nvidia"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Nvidia"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "Who developed “GeForce 256”?",
-          "options": [
-            "Embraer",
-            "Astrotale Games",
-            "Adobe",
-            "Nvidia"
-          ],
-          "answer_index": 3,
-          "extra": {
-            "correct_answer": "Nvidia"
-          }
-        }
-      ],
-      "content_hash": "8b12a974fca9babccc330c5236b493feef880cc91de5437faa8bd13faaf35f77"
-    },
-    {
-      "id": "wdq-q1010153-p30",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1010153#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q46",
-        "property_id": "P30",
-        "source_fact": {
-          "subject_id": "Q1010153",
-          "value_id": "Q46",
-          "property_id": "P30"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Senpopol“?",
-          "options": [
-            "Evropa",
-            "Južna Amerika",
-            "Azija",
-            "Afrika"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Evropa"
-          }
-        },
-        {
-          "locale": "en",
-          "prompt": "On which continent is “Sępopol” located?",
-          "options": [
-            "Europe",
-            "South America",
-            "Asia",
-            "Africa"
-          ],
-          "answer_index": 0,
-          "extra": {
-            "correct_answer": "Europe"
-          }
-        }
-      ],
-      "content_hash": "85f617708141aa66dd27729d7f6c824369550d45c43aff93ad2cbc465122d914"
-    },
-    {
-      "id": "wdq-q1007272-p36",
-      "round_type": "pitanja",
-      "arena_scope": "global",
-      "category": "geografija",
-      "difficulty": 2,
-      "active": false,
-      "review_status": "pending_review",
-      "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1007272#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
-      "payload": {
-        "type": "multiple_choice",
-        "correct_answer_id": "Q180131",
-        "property_id": "P36",
-        "source_fact": {
-          "subject_id": "Q1007272",
-          "value_id": "Q180131",
-          "property_id": "P36"
-        },
-        "automated_checks": [
-          "jedna_vrednost_za_svojstvo",
-          "četiri_jedinstvene_opcije",
-          "tri_distraktora_iz_istog_svojstva"
-        ]
-      },
-      "translations": [
-        {
-          "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Gabrovska oblast“?",
-          "options": [
             "Kuščjovskaja",
-            "Gabrovo",
-            "Kluž-Napoka",
+            "Frajung",
             "Poza Rika de Idalgo"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "extra": {
-            "correct_answer": "Gabrovo"
+            "correct_answer": "Frajung"
           }
         },
         {
           "locale": "en",
-          "prompt": "What is the capital of “Gabrovo Province”?",
+          "prompt": "What is the capital of “Freyung-Grafenau District”?",
           "options": [
-            "Kushchyovskaya",
-            "Gabrovo",
             "Cluj-Napoca",
+            "Kushchyovskaya",
+            "Freyung",
             "Poza Rica de Hidalgo"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "extra": {
-            "correct_answer": "Gabrovo"
+            "correct_answer": "Freyung"
           }
         }
       ],
-      "content_hash": "e634485b170d28de18700f60d6676651f11c355664b84755b08e05eda70be6f3"
+      "content_hash": "733c52b45a51dfc119ea7feb47dff691bd63fe5e876d0372998c3302b4094fce"
     },
     {
-      "id": "wdq-q1000213-p131",
+      "id": "wdq-q100-p30",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "geografija",
@@ -2586,15 +1401,131 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1000213#P131",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q100#P30",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
-        "correct_answer_id": "Q491292",
+        "correct_answer_id": "Q49",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q100",
+          "value_id": "Q49",
+          "property_id": "P30"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Boston“?",
+          "options": [
+            "Afrika",
+            "Severna Amerika",
+            "Evropa",
+            "Južna Amerika"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Severna Amerika"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Boston” located?",
+          "options": [
+            "Africa",
+            "North America",
+            "Europe",
+            "South America"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "North America"
+          }
+        }
+      ],
+      "content_hash": "798a649bb31d1c41e351131ed8899d082b0965d47dc01ea97ccdc3a2f6642305"
+    },
+    {
+      "id": "wdq-q1001496-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1001496#P30",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q46",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1001496",
+          "value_id": "Q46",
+          "property_id": "P30"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Jezjorani“?",
+          "options": [
+            "Afrika",
+            "Južna Amerika",
+            "Evropa",
+            "Azija"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Evropa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Jeziorany” located?",
+          "options": [
+            "Africa",
+            "South America",
+            "Europe",
+            "Asia"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Europe"
+          }
+        }
+      ],
+      "content_hash": "063c7af1591de49e6e875ee96bc724c7048edab8fadbaff6bc15aab8d5408791"
+    },
+    {
+      "id": "wdq-q1003240-p131",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1003240#P131",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q115583",
         "property_id": "P131",
         "source_fact": {
-          "subject_id": "Q1000213",
-          "value_id": "Q491292",
+          "subject_id": "Q1003240",
+          "value_id": "Q115583",
           "property_id": "P131"
         },
         "automated_checks": [
@@ -2606,37 +1537,37 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "U kojoj administrativnoj oblasti se nalazi „Madilija“?",
+          "prompt": "U kojoj administrativnoj oblasti se nalazi „Kanjon Siti“?",
           "options": [
+            "Okrug Frimont",
             "Okrug Sent Luis",
             "Okrug King",
-            "Okrug Vatanvon",
             "Grad Pančevo"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "extra": {
-            "correct_answer": "Okrug Vatanvon"
+            "correct_answer": "Okrug Frimont"
           }
         },
         {
           "locale": "en",
-          "prompt": "In which administrative area is “Madelia” located?",
+          "prompt": "In which administrative area is “Cañon City” located?",
           "options": [
+            "Fremont County",
             "St. Louis County",
             "King County",
-            "Watonwan County",
             "Pančevo City"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "extra": {
-            "correct_answer": "Watonwan County"
+            "correct_answer": "Fremont County"
           }
         }
       ],
-      "content_hash": "de7c08054c8474b5360a25531171dcf6ae8e5a4667e538cad1ba22ca9d88ff5a"
+      "content_hash": "fa468d4fe78d5b82bdb5854f968c39d626b8fdaab8d862195000ffb5c6c9d8f2"
     },
     {
-      "id": "wdq-q1008079-p36",
+      "id": "wdq-q1041926-p36",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "geografija",
@@ -2644,15 +1575,15 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1008079#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q1041926#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
-        "correct_answer_id": "Q2135530",
+        "correct_answer_id": "Q617416",
         "property_id": "P36",
         "source_fact": {
-          "subject_id": "Q1008079",
-          "value_id": "Q2135530",
+          "subject_id": "Q1041926",
+          "value_id": "Q617416",
           "property_id": "P36"
         },
         "automated_checks": [
@@ -2664,54 +1595,54 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Opština Sodražica“?",
+          "prompt": "Koji je glavni grad države/oblasti „Opština Kovin“?",
           "options": [
-            "Kuščjovskaja",
-            "Sodražica",
+            "Kovin",
             "Poza Rika de Idalgo",
+            "Kuščjovskaja",
             "Kluž-Napoka"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "extra": {
-            "correct_answer": "Sodražica"
+            "correct_answer": "Kovin"
           }
         },
         {
           "locale": "en",
-          "prompt": "What is the capital of “Municipality of Sodražica”?",
+          "prompt": "What is the capital of “Kovin Municipality”?",
           "options": [
-            "Kushchyovskaya",
-            "Sodražica",
+            "Kovin",
             "Poza Rica de Hidalgo",
+            "Kushchyovskaya",
             "Cluj-Napoca"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "extra": {
-            "correct_answer": "Sodražica"
+            "correct_answer": "Kovin"
           }
         }
       ],
-      "content_hash": "c591906626499b93c1038db2a732d96d52bfbcd9ad9aede53434d8a1cd0683c2"
+      "content_hash": "596fd44cbbfd739560609f2849361a72b048d1f5a256e14d13551e907eedec04"
     },
     {
-      "id": "wdq-q109751-p36",
+      "id": "wdq-q1097673-p740",
       "round_type": "pitanja",
       "arena_scope": "global",
-      "category": "geografija",
+      "category": "istorija",
       "difficulty": 2,
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q109751#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q1097673#P740",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
-        "correct_answer_id": "Q982513",
-        "property_id": "P36",
+        "correct_answer_id": "Q1384",
+        "property_id": "P740",
         "source_fact": {
-          "subject_id": "Q109751",
-          "value_id": "Q982513",
-          "property_id": "P36"
+          "subject_id": "Q1097673",
+          "value_id": "Q1384",
+          "property_id": "P740"
         },
         "automated_checks": [
           "jedna_vrednost_za_svojstvo",
@@ -2722,37 +1653,37 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Okrug Čildres“?",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Pokret svetaca posljednjeg dana“?",
           "options": [
-            "Poza Rika de Idalgo",
-            "Kluž-Napoka",
-            "Kuščjovskaja",
-            "Čildres"
+            "Njuport",
+            "Njujork",
+            "Boston",
+            "Celje"
           ],
-          "answer_index": 3,
+          "answer_index": 1,
           "extra": {
-            "correct_answer": "Čildres"
+            "correct_answer": "Njujork"
           }
         },
         {
           "locale": "en",
-          "prompt": "What is the capital of “Childress County”?",
+          "prompt": "Where was “Latter Day Saint movement” founded?",
           "options": [
-            "Poza Rica de Hidalgo",
-            "Cluj-Napoca",
-            "Kushchyovskaya",
-            "Childress"
+            "Newport",
+            "New York",
+            "Boston",
+            "Celje"
           ],
-          "answer_index": 3,
+          "answer_index": 1,
           "extra": {
-            "correct_answer": "Childress"
+            "correct_answer": "New York"
           }
         }
       ],
-      "content_hash": "92697dca6d660a6b1dbd723969d4c591f0d8d3400d3f291d7b9678dafb70dd82"
+      "content_hash": "d13825244b336a402041e34a29b3b0fdfc743d72e72c111578a46079dcde587e"
     },
     {
-      "id": "wdq-q100088-p131",
+      "id": "wdq-q100056-p131",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "geografija",
@@ -2760,14 +1691,14 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q100088#P131",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q100056#P131",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
         "correct_answer_id": "Q16209",
         "property_id": "P131",
         "source_fact": {
-          "subject_id": "Q100088",
+          "subject_id": "Q100056",
           "value_id": "Q16209",
           "property_id": "P131"
         },
@@ -2780,37 +1711,37 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "U kojoj administrativnoj oblasti se nalazi „Prignano sulla Secchia“?",
+          "prompt": "U kojoj administrativnoj oblasti se nalazi „Frassinoro“?",
           "options": [
             "Grad Pančevo",
-            "Okrug Sent Luis",
             "Modena",
+            "Okrug Sent Luis",
             "Okrug King"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "extra": {
             "correct_answer": "Modena"
           }
         },
         {
           "locale": "en",
-          "prompt": "In which administrative area is “Prignano sulla Secchia” located?",
+          "prompt": "In which administrative area is “Frassinoro” located?",
           "options": [
             "Pančevo City",
-            "St. Louis County",
             "Province of Modena",
+            "St. Louis County",
             "King County"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "extra": {
             "correct_answer": "Province of Modena"
           }
         }
       ],
-      "content_hash": "cac56967d5efe46b956886bc2910a235d15483edc1801cf97aafa1e05301feb0"
+      "content_hash": "9bfb7b20a3b3675637e0e6e7f3ca83388161a7361b4b9c9d04740ab8f49cb5bb"
     },
     {
-      "id": "wdq-q1059386-p36",
+      "id": "wdq-q1016-p36",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "geografija",
@@ -2818,15 +1749,15 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1059386#P36",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q1016#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
-        "correct_answer_id": "Q474651",
+        "correct_answer_id": "Q3579",
         "property_id": "P36",
         "source_fact": {
-          "subject_id": "Q1059386",
-          "value_id": "Q474651",
+          "subject_id": "Q1016",
+          "value_id": "Q3579",
           "property_id": "P36"
         },
         "automated_checks": [
@@ -2838,37 +1769,95 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "Koji je glavni grad države/oblasti „Đakovički okrug“?",
+          "prompt": "Koji je glavni grad države/oblasti „Libija“?",
           "options": [
-            "Kluž-Napoka",
             "Kuščjovskaja",
             "Poza Rika de Idalgo",
-            "Đakovica"
+            "Kluž-Napoka",
+            "Tripoli"
           ],
           "answer_index": 3,
           "extra": {
-            "correct_answer": "Đakovica"
+            "correct_answer": "Tripoli"
           }
         },
         {
           "locale": "en",
-          "prompt": "What is the capital of “Gjakova District”?",
+          "prompt": "What is the capital of “Libya”?",
           "options": [
-            "Cluj-Napoca",
             "Kushchyovskaya",
             "Poza Rica de Hidalgo",
-            "Gjakova"
+            "Cluj-Napoca",
+            "Tripoli"
           ],
           "answer_index": 3,
           "extra": {
-            "correct_answer": "Gjakova"
+            "correct_answer": "Tripoli"
           }
         }
       ],
-      "content_hash": "9a8bc73e8b0b84dd66d8481ac16d842c09bf5d8f1bd75667b210aad715887d31"
+      "content_hash": "ddd1bf4bc6ac3875b7618bcdd944f358820efcd59af6ddefc8e94890afc0878d"
     },
     {
-      "id": "wdq-q1021272-p30",
+      "id": "wdq-q1113168-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1113168#P740",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q2256",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q1113168",
+          "value_id": "Q2256",
+          "property_id": "P740"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Esoteric“?",
+          "options": [
+            "Njuport",
+            "Boston",
+            "Birmingem",
+            "Celje"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Birmingem"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “Esoteric” founded?",
+          "options": [
+            "Newport",
+            "Boston",
+            "Birmingham",
+            "Celje"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Birmingham"
+          }
+        }
+      ],
+      "content_hash": "6377923fa671b19b69f3fca8b4b681ee5e51608b20cf7b93e52adb17137060c1"
+    },
+    {
+      "id": "wdq-q1070189-p36",
       "round_type": "pitanja",
       "arena_scope": "global",
       "category": "geografija",
@@ -2876,14 +1865,884 @@
       "active": false,
       "review_status": "pending_review",
       "source_name": "Wikidata (CC0)",
-      "source_url": "https://www.wikidata.org/wiki/Q1021272#P30",
-      "verified_at": "2026-12-22T23:40:14.611Z",
+      "source_url": "https://www.wikidata.org/wiki/Q1070189#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q373542",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q1070189",
+          "value_id": "Q373542",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Sigetvarski srez“?",
+          "options": [
+            "Poza Rika de Idalgo",
+            "Kuščjovskaja",
+            "Kluž-Napoka",
+            "Siget"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Siget"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Szigetvár District”?",
+          "options": [
+            "Poza Rica de Hidalgo",
+            "Kushchyovskaya",
+            "Cluj-Napoca",
+            "Szigetvár"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Szigetvár"
+          }
+        }
+      ],
+      "content_hash": "047d32f78176b8da4357831d074e8b5c66c3d172e586c1cfdfd83e89c0424fac"
+    },
+    {
+      "id": "wdq-q1020-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1020#P30",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q15",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1020",
+          "value_id": "Q15",
+          "property_id": "P30"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Malavi“?",
+          "options": [
+            "Afrika",
+            "Azija",
+            "Evropa",
+            "Južna Amerika"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Afrika"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Malawi” located?",
+          "options": [
+            "Africa",
+            "Asia",
+            "Europe",
+            "South America"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Africa"
+          }
+        }
+      ],
+      "content_hash": "4c60cbf6d4265d843551eb99a9538f38f24dce163d192192b4192565e86d402f"
+    },
+    {
+      "id": "wdq-q101246186-p178",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "tehnika",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q101246186#P178",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q219758",
+        "property_id": "P178",
+        "source_fact": {
+          "subject_id": "Q101246186",
+          "value_id": "Q219758",
+          "property_id": "P178"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Ko je razvio „Mass Effect Legendary Edition“?",
+          "options": [
+            "Astrotale Games",
+            "Bajover",
+            "Adobi",
+            "Embraer"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Bajover"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Who developed “Mass Effect Legendary Edition”?",
+          "options": [
+            "Astrotale Games",
+            "Bioware",
+            "Adobe",
+            "Embraer"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Bioware"
+          }
+        }
+      ],
+      "content_hash": "2cb17a435b9dc98b6ec7738f50297b70fd5b98a165d21eca099e505f878670bc"
+    },
+    {
+      "id": "wdq-q10818656-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q10818656#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q2466603",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q10818656",
+          "value_id": "Q2466603",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Opština Satevo“?",
+          "options": [
+            "Poza Rika de Idalgo",
+            "Kluž-Napoka",
+            "San Fransisko Havijer de Satevo",
+            "Kuščjovskaja"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "San Fransisko Havijer de Satevo"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Satevó Municipality”?",
+          "options": [
+            "Poza Rica de Hidalgo",
+            "Cluj-Napoca",
+            "San Francisco Javier de Satevó",
+            "Kushchyovskaya"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "San Francisco Javier de Satevó"
+          }
+        }
+      ],
+      "content_hash": "7c0ac17f5236edbed8e0477e0f5877127b7b12bdc5cfbe6fbd55379bc6821820"
+    },
+    {
+      "id": "wdq-q108087-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q108087#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q837105",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q108087",
+          "value_id": "Q837105",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Okrug Mendosino“?",
+          "options": [
+            "Poza Rika de Idalgo",
+            "Kuščjovskaja",
+            "Jukaja",
+            "Kluž-Napoka"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Jukaja"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Mendocino County”?",
+          "options": [
+            "Poza Rica de Hidalgo",
+            "Kushchyovskaya",
+            "Ukiah",
+            "Cluj-Napoca"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Ukiah"
+          }
+        }
+      ],
+      "content_hash": "4c67286d69631bd9ca0e5356b212a17b72c7a4befc7faadff582ac132ead3c8b"
+    },
+    {
+      "id": "wdq-q105075-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q105075#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q25412",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q105075",
+          "value_id": "Q25412",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Vestmanland“?",
+          "options": [
+            "Poza Rika de Idalgo",
+            "Vesteros",
+            "Kuščjovskaja",
+            "Kluž-Napoka"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Vesteros"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Västmanland County”?",
+          "options": [
+            "Poza Rica de Hidalgo",
+            "Västerås",
+            "Kushchyovskaya",
+            "Cluj-Napoca"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Västerås"
+          }
+        }
+      ],
+      "content_hash": "64e8f42d90a599c7d6ebfd26e3db614d07239efc25864fd4647a3490848e0dd5"
+    },
+    {
+      "id": "wdq-q1048331-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1048331#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q200061",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q1048331",
+          "value_id": "Q200061",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Prizrenski okrug“?",
+          "options": [
+            "Kluž-Napoka",
+            "Poza Rika de Idalgo",
+            "Prizren",
+            "Kuščjovskaja"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Prizren"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Prizren District”?",
+          "options": [
+            "Cluj-Napoca",
+            "Poza Rica de Hidalgo",
+            "Prizren",
+            "Kushchyovskaya"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Prizren"
+          }
+        }
+      ],
+      "content_hash": "50740176430d636bfbcf010d76e9c8dc9513224d45bb7afe0c352095c954ff7c"
+    },
+    {
+      "id": "wdq-q100051-p131",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q100051#P131",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q16209",
+        "property_id": "P131",
+        "source_fact": {
+          "subject_id": "Q100051",
+          "value_id": "Q16209",
+          "property_id": "P131"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "U kojoj administrativnoj oblasti se nalazi „Fiorano“?",
+          "options": [
+            "Okrug Sent Luis",
+            "Modena",
+            "Okrug King",
+            "Grad Pančevo"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Modena"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "In which administrative area is “Fiorano Modenese” located?",
+          "options": [
+            "St. Louis County",
+            "Province of Modena",
+            "King County",
+            "Pančevo City"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Province of Modena"
+          }
+        }
+      ],
+      "content_hash": "dcea58746b9449e69a78107c545441d56d2f22736561e17d437cb082e4d8c5b1"
+    },
+    {
+      "id": "wdq-q10551-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q10551#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q14859",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q10551",
+          "value_id": "Q14859",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Srednja Frankonija“?",
+          "options": [
+            "Ansbah",
+            "Kluž-Napoka",
+            "Kuščjovskaja",
+            "Poza Rika de Idalgo"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Ansbah"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Middle Franconia”?",
+          "options": [
+            "Ansbach",
+            "Cluj-Napoca",
+            "Kushchyovskaya",
+            "Poza Rica de Hidalgo"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Ansbach"
+          }
+        }
+      ],
+      "content_hash": "e76238c2dc99b6b101a2c55fc7246aab7a2cd34ed05a06a8800805c5baf884cf"
+    },
+    {
+      "id": "wdq-q1049930-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1049930#P30",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q15",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1049930",
+          "value_id": "Q15",
+          "property_id": "P30"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Klima Afrike“?",
+          "options": [
+            "Evropa",
+            "Afrika",
+            "Azija",
+            "Južna Amerika"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Afrika"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “climate of Africa” located?",
+          "options": [
+            "Europe",
+            "Africa",
+            "Asia",
+            "South America"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Africa"
+          }
+        }
+      ],
+      "content_hash": "7c8d8c3fa1bdd980b79a8a6b0262fa799b89bbe2fae2b10c233140ecebac4557"
+    },
+    {
+      "id": "wdq-q1003997-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1003997#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q319242",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q1003997",
+          "value_id": "Q319242",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Judeja“?",
+          "options": [
+            "Kluž-Napoka",
+            "Kuščjovskaja",
+            "Primorska Cezareja",
+            "Poza Rika de Idalgo"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Primorska Cezareja"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Judaea”?",
+          "options": [
+            "Cluj-Napoca",
+            "Kushchyovskaya",
+            "Caesarea Maritima",
+            "Poza Rica de Hidalgo"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Caesarea Maritima"
+          }
+        }
+      ],
+      "content_hash": "ed7e21139304fe258dbc23f66fb8197f915c3c69ca6611151a57f19703870930"
+    },
+    {
+      "id": "wdq-q1002260-p131",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1002260#P131",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q58289",
+        "property_id": "P131",
+        "source_fact": {
+          "subject_id": "Q1002260",
+          "value_id": "Q58289",
+          "property_id": "P131"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "U kojoj administrativnoj oblasti se nalazi „Janjina“?",
+          "options": [
+            "Dubrovačko-neretvanska županija",
+            "Okrug Sent Luis",
+            "Grad Pančevo",
+            "Okrug King"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Dubrovačko-neretvanska županija"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "In which administrative area is “Janjina” located?",
+          "options": [
+            "Dubrovnik-Neretva County",
+            "St. Louis County",
+            "Pančevo City",
+            "King County"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Dubrovnik-Neretva County"
+          }
+        }
+      ],
+      "content_hash": "ebaba7c5d5c56c10ab6810e72ba44bb606894c2db9578b68e27de6727860e71f"
+    },
+    {
+      "id": "wdq-q1009-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1009#P30",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q15",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1009",
+          "value_id": "Q15",
+          "property_id": "P30"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Kamerun“?",
+          "options": [
+            "Azija",
+            "Južna Amerika",
+            "Afrika",
+            "Evropa"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Afrika"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Cameroon” located?",
+          "options": [
+            "Asia",
+            "South America",
+            "Africa",
+            "Europe"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Africa"
+          }
+        }
+      ],
+      "content_hash": "92f09537094d04253baa2e42cb4ea950382599a7495f1a3bd5689bdcf5c11a95"
+    },
+    {
+      "id": "wdq-q1048495-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1048495#P740",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q612",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q1048495",
+          "value_id": "Q612",
+          "property_id": "P740"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Flajdubai“?",
+          "options": [
+            "Dubai",
+            "Boston",
+            "Celje",
+            "Njuport"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Dubai"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “flydubai” founded?",
+          "options": [
+            "Dubai",
+            "Boston",
+            "Celje",
+            "Newport"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Dubai"
+          }
+        }
+      ],
+      "content_hash": "b744b368e7f531d362c71b1ffacbf73f3f71488d879be520663ba66a6b633067"
+    },
+    {
+      "id": "wdq-q1027165-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1027165#P740",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q16563",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q1027165",
+          "value_id": "Q16563",
+          "property_id": "P740"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Tri siks mafija“?",
+          "options": [
+            "Njuport",
+            "Boston",
+            "Celje",
+            "Memfis"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Memfis"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “Three 6 Mafia” founded?",
+          "options": [
+            "Newport",
+            "Boston",
+            "Celje",
+            "Memphis"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Memphis"
+          }
+        }
+      ],
+      "content_hash": "3c9d6a526916cc910c2246bbf355c24b0c5904b1f5a84b803aa0662e9b548c6b"
+    },
+    {
+      "id": "wdq-q1005511-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1005511#P30",
+      "verified_at": "2026-12-22T23:40:43.186Z",
       "payload": {
         "type": "multiple_choice",
         "correct_answer_id": "Q46",
         "property_id": "P30",
         "source_fact": {
-          "subject_id": "Q1021272",
+          "subject_id": "Q1005511",
           "value_id": "Q46",
           "property_id": "P30"
         },
@@ -2896,34 +2755,324 @@
       "translations": [
         {
           "locale": "sr",
-          "prompt": "Na kom kontinentu se nalazi „Okonek“?",
+          "prompt": "Na kom kontinentu se nalazi „Kšepice“?",
           "options": [
-            "Južna Amerika",
             "Evropa",
-            "Azija",
-            "Afrika"
+            "Južna Amerika",
+            "Afrika",
+            "Azija"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "extra": {
             "correct_answer": "Evropa"
           }
         },
         {
           "locale": "en",
-          "prompt": "On which continent is “Okonek” located?",
+          "prompt": "On which continent is “Krzepice” located?",
           "options": [
-            "South America",
             "Europe",
-            "Asia",
-            "Africa"
+            "South America",
+            "Africa",
+            "Asia"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "extra": {
             "correct_answer": "Europe"
           }
         }
       ],
-      "content_hash": "8d5894490cb18861d990c9aa401ad64538a65e88ecad18de940bb1be87707687"
+      "content_hash": "39fa9cb262a93642a7d16062e36b4ae0dfba12d4e7d11bb3d5865914b504e0cc"
+    },
+    {
+      "id": "wdq-q1002618-p131",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1002618#P131",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q912473",
+        "property_id": "P131",
+        "source_fact": {
+          "subject_id": "Q1002618",
+          "value_id": "Q912473",
+          "property_id": "P131"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "U kojoj administrativnoj oblasti se nalazi „Fokte“?",
+          "options": [
+            "Kaločajski srez",
+            "Okrug King",
+            "Okrug Sent Luis",
+            "Grad Pančevo"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Kaločajski srez"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "In which administrative area is “Foktő” located?",
+          "options": [
+            "Kalocsa District",
+            "King County",
+            "St. Louis County",
+            "Pančevo City"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Kalocsa District"
+          }
+        }
+      ],
+      "content_hash": "216e7b4b20f2069de4e54cae5521c670d7500548c1c4e5ff3ec4187d3960336f"
+    },
+    {
+      "id": "wdq-q108626-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q108626#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q988558",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q108626",
+          "value_id": "Q988558",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Big Horn County“?",
+          "options": [
+            "Kluž-Napoka",
+            "Bejsin",
+            "Kuščjovskaja",
+            "Poza Rika de Idalgo"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Bejsin"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Big Horn County”?",
+          "options": [
+            "Cluj-Napoca",
+            "Basin",
+            "Kushchyovskaya",
+            "Poza Rica de Hidalgo"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Basin"
+          }
+        }
+      ],
+      "content_hash": "6e9339817fd3407066c62c51999aad6974f0a95b0f83275d0b22f799ca409dad"
+    },
+    {
+      "id": "wdq-q1070194-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1070194#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q842971",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q1070194",
+          "value_id": "Q842971",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Šeljski srez“?",
+          "options": [
+            "Kluž-Napoka",
+            "Šelje",
+            "Kuščjovskaja",
+            "Poza Rika de Idalgo"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Šelje"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Sellye District”?",
+          "options": [
+            "Cluj-Napoca",
+            "Sellye",
+            "Kushchyovskaya",
+            "Poza Rica de Hidalgo"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Sellye"
+          }
+        }
+      ],
+      "content_hash": "71f2b7c30c2c47468c46fcc384b7e0ad75f29aab48b57c850c9aa05918cd975c"
+    },
+    {
+      "id": "wdq-q1046537-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1046537#P740",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q8717",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q1046537",
+          "value_id": "Q8717",
+          "property_id": "P740"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Kuća Trgovine“?",
+          "options": [
+            "Boston",
+            "Njuport",
+            "Celje",
+            "Sevilja"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Sevilja"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “Casa de Contratación” founded?",
+          "options": [
+            "Boston",
+            "Newport",
+            "Celje",
+            "Seville"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Seville"
+          }
+        }
+      ],
+      "content_hash": "17412052846b087ba0be9deba16836b020403da88d4f5c4eea151aee01bfffed"
+    },
+    {
+      "id": "wdq-q1070534-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1070534#P36",
+      "verified_at": "2026-12-22T23:40:43.186Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q116417",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q1070534",
+          "value_id": "Q116417",
+          "property_id": "P36"
+        },
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Županija Zemplen (bivša)“?",
+          "options": [
+            "Šatoraljaujhelj",
+            "Kluž-Napoka",
+            "Poza Rika de Idalgo",
+            "Kuščjovskaja"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Šatoraljaujhelj"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Zemplén County”?",
+          "options": [
+            "Sátoraljaújhely",
+            "Cluj-Napoca",
+            "Poza Rica de Hidalgo",
+            "Kushchyovskaya"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Sátoraljaújhely"
+          }
+        }
+      ],
+      "content_hash": "2ba883f8d833df9830641d37a95743724b71217d9da5e1c53cc9fa7c50b82a5a"
     }
   ]
 }

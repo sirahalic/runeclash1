@@ -9,7 +9,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001891#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q390141",
@@ -67,7 +67,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1027#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -125,7 +125,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q106028008#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2283",
@@ -183,7 +183,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1046537#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q8717",
@@ -241,7 +241,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1009#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -299,7 +299,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1093194#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q173395",
@@ -357,7 +357,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1150105#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1509",
@@ -415,7 +415,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000445#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q590106",
@@ -473,7 +473,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108067#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q212991",
@@ -531,7 +531,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1016#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -589,7 +589,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q107094#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -647,7 +647,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100100#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -705,7 +705,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003997#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q319242",
@@ -763,7 +763,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q11268457#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1647",
@@ -821,7 +821,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1025304#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -879,7 +879,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000196#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q485364",
@@ -937,7 +937,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1072108#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -995,7 +995,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10562#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1726",
@@ -1053,7 +1053,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100064#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -1111,7 +1111,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q105839522#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q237655",
@@ -1169,7 +1169,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1019#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -1227,7 +1227,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108871#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q79362",
@@ -1285,7 +1285,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005185#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q5903623",
@@ -1343,7 +1343,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100135#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16137",
@@ -1401,7 +1401,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1021953#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q12081743",
@@ -1459,7 +1459,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1048495#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q612",
@@ -1517,7 +1517,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1016812#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1809670",
@@ -1575,7 +1575,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10001#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q773",
@@ -1633,7 +1633,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10475#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q269499",
@@ -1691,7 +1691,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10756854#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q12122313",
@@ -1749,7 +1749,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q103801#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -1807,7 +1807,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10516#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q535674",
@@ -1865,7 +1865,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104940#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q25413",
@@ -1923,7 +1923,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10960670#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q320623",
@@ -1981,7 +1981,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1061269#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q48",
@@ -2039,7 +2039,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002631#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q502428",
@@ -2097,7 +2097,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1096157#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q5925",
@@ -2155,7 +2155,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10708#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q65",
@@ -2213,7 +2213,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1021286#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -2271,7 +2271,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1025#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3688",
@@ -2329,7 +2329,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1025299#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -2387,7 +2387,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100123#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16137",
@@ -2445,7 +2445,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10973803#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2135975",
@@ -2503,7 +2503,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100038#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -2561,7 +2561,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10812443#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q61272381",
@@ -2619,7 +2619,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1006#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -2677,7 +2677,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1069175#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q90",
@@ -2735,7 +2735,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1051799#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q5836",
@@ -2793,7 +2793,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104735#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q48",
@@ -2851,7 +2851,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10554#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3923",
@@ -2909,7 +2909,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109518#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q574878",
@@ -2967,7 +2967,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1048340#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q19689",
@@ -3025,7 +3025,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104285#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -3083,7 +3083,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001322#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -3141,7 +3141,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1036#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3894",
@@ -3199,7 +3199,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100051#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -3257,7 +3257,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1008489#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q36036",
@@ -3315,7 +3315,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1037#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3859",
@@ -3373,7 +3373,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104319#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q810998",
@@ -3431,7 +3431,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104725#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -3489,7 +3489,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1033523#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q62621",
@@ -3547,7 +3547,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001134#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q495682",
@@ -3605,7 +3605,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003264#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -3663,7 +3663,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108499#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q49240",
@@ -3721,7 +3721,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1072180#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q37033",
@@ -3779,7 +3779,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1075633#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q801",
@@ -3837,7 +3837,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1044156#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q181276",
@@ -3895,7 +3895,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100251085#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q406",
@@ -3953,7 +3953,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10818220#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q61292648",
@@ -4011,7 +4011,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1074148#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q387017",
@@ -4069,7 +4069,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1043267#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q100188",
@@ -4127,7 +4127,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1054184#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1850",
@@ -4185,7 +4185,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100055#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -4243,7 +4243,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -4301,7 +4301,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002841#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q4195757",
@@ -4359,7 +4359,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1057147#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1408",
@@ -4417,7 +4417,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1030192#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q6494",
@@ -4475,7 +4475,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1093#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1309",
@@ -4533,7 +4533,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003730#P159",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q472",
@@ -4591,7 +4591,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1077031#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3711",
@@ -4649,7 +4649,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1061#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q11910",
@@ -4707,7 +4707,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1069874#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q789233",
@@ -4765,7 +4765,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1037#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -4823,7 +4823,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1062377#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q37995",
@@ -4881,7 +4881,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1120650#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q848393",
@@ -4939,7 +4939,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10502#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16003",
@@ -4997,7 +4997,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1070606#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1490",
@@ -5055,7 +5055,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1126563#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q649",
@@ -5113,7 +5113,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003#P159",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1792",
@@ -5171,7 +5171,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104991768#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q14428",
@@ -5229,7 +5229,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10812437#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q20143480",
@@ -5287,7 +5287,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001499#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q548293",
@@ -5345,7 +5345,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q105098#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -5403,7 +5403,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100161#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16137",
@@ -5461,7 +5461,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1071784#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q589309",
@@ -5519,7 +5519,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1031885#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1711497",
@@ -5577,7 +5577,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108397#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q814163",
@@ -5635,7 +5635,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1025336#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -5693,7 +5693,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1007888#P159",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q917500",
@@ -5751,7 +5751,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1077630#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q205832",
@@ -5809,7 +5809,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1094915#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q105477",
@@ -5867,7 +5867,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1033855#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q190184",
@@ -5925,7 +5925,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q105048#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -5983,7 +5983,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q103093#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q25287",
@@ -6041,7 +6041,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10773428#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q4204355",
@@ -6099,7 +6099,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10818656#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2466603",
@@ -6157,7 +6157,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002294#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1538019",
@@ -6215,7 +6215,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1042753#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q272040",
@@ -6273,7 +6273,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109526#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q576219",
@@ -6331,7 +6331,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1006#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3733",
@@ -6389,7 +6389,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1030582#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q134494",
@@ -6447,7 +6447,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1056163#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q72248",
@@ -6505,7 +6505,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10459#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q269447",
@@ -6563,7 +6563,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108952#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q981306",
@@ -6621,7 +6621,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108494#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16562",
@@ -6679,7 +6679,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1010514#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q90",
@@ -6737,7 +6737,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10372207#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q51",
@@ -6795,7 +6795,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005165#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q638284",
@@ -6853,7 +6853,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1008057#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q59074",
@@ -6911,7 +6911,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1008086#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3443700",
@@ -6969,7 +6969,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002523#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q184392",
@@ -7027,7 +7027,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104712#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -7085,7 +7085,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1144536#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q33",
@@ -7143,7 +7143,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002641#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q497424",
@@ -7201,7 +7201,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1158#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1754",
@@ -7259,7 +7259,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109636#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q979889",
@@ -7317,7 +7317,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1023929#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q20264063",
@@ -7375,7 +7375,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003303#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q8851",
@@ -7433,7 +7433,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109756#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q185609",
@@ -7491,7 +7491,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1117001#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q58584",
@@ -7549,7 +7549,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q102634#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -7607,7 +7607,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1022488#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q989616",
@@ -7665,7 +7665,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1021606#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q470481",
@@ -7723,7 +7723,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109568690#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q994",
@@ -7781,7 +7781,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1013#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -7839,7 +7839,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q102677#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -7897,7 +7897,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001307#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -7955,7 +7955,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1033#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3787",
@@ -8013,7 +8013,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1047701#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q217338",
@@ -8071,7 +8071,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1093705#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q144060",
@@ -8129,7 +8129,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000163#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q485361",
@@ -8187,7 +8187,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1094018#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2476679",
@@ -8245,7 +8245,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109779#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q965773",
@@ -8303,7 +8303,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100149#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16137",
@@ -8361,7 +8361,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10972458#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1710837",
@@ -8419,7 +8419,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000213#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q491292",
@@ -8477,7 +8477,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q105092#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q704864",
@@ -8535,7 +8535,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1100680#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q34932",
@@ -8593,7 +8593,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1009421#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3503148",
@@ -8651,7 +8651,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104891#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3240427",
@@ -8709,7 +8709,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q105206#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q157725",
@@ -8767,7 +8767,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1019067#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1065374",
@@ -8825,7 +8825,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109165#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q972949",
@@ -8883,7 +8883,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001696#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q501067",
@@ -8941,7 +8941,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100044#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -8999,7 +8999,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1004769#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q28225041",
@@ -9057,7 +9057,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1137304#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q17042",
@@ -9115,7 +9115,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100048#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -9173,7 +9173,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000217#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q111549",
@@ -9231,7 +9231,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108428#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q744550",
@@ -9289,7 +9289,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q112406961#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q649",
@@ -9347,7 +9347,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1025#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -9405,7 +9405,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q111337#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q28911",
@@ -9463,7 +9463,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1007342#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -9521,7 +9521,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100088#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -9579,7 +9579,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1071751#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3370",
@@ -9637,7 +9637,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001326#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -9695,7 +9695,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1014#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3748",
@@ -9753,7 +9753,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10824503#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q61289239",
@@ -9811,7 +9811,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1004666#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q6397066",
@@ -9869,7 +9869,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108408#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q24861",
@@ -9927,7 +9927,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001225#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -9985,7 +9985,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001543#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q330026",
@@ -10043,7 +10043,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1094029#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2089807",
@@ -10101,7 +10101,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1029#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -10159,7 +10159,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005359#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -10217,7 +10217,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1135582#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q10690",
@@ -10275,7 +10275,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108626#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q988558",
@@ -10333,7 +10333,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000103#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q115148",
@@ -10391,7 +10391,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1045820#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q51",
@@ -10449,7 +10449,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1046443#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q59473",
@@ -10507,7 +10507,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109265#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q128306",
@@ -10565,7 +10565,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10726489#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -10623,7 +10623,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1015#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -10681,7 +10681,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000186#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q487677",
@@ -10739,7 +10739,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001828#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q384737",
@@ -10797,7 +10797,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108101#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q505549",
@@ -10855,7 +10855,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002944#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -10913,7 +10913,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q110593#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q801",
@@ -10971,7 +10971,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1023647#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2283",
@@ -11029,7 +11029,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002371#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q215",
@@ -11087,7 +11087,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q11148#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q18125",
@@ -11145,7 +11145,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002269#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1256737",
@@ -11203,7 +11203,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1070345#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q171357",
@@ -11261,7 +11261,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10769258#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q61296488",
@@ -11319,7 +11319,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108143#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16552",
@@ -11377,7 +11377,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100046#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -11435,7 +11435,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q101246186#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q219758",
@@ -11493,7 +11493,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002208#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1538019",
@@ -11551,7 +11551,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1048340#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -11609,7 +11609,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10230#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1353",
@@ -11667,7 +11667,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1070194#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q842971",
@@ -11725,7 +11725,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100113#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -11783,7 +11783,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109317#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q974733",
@@ -11841,7 +11841,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1015744#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1658051",
@@ -11899,7 +11899,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1048331#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q200061",
@@ -11957,7 +11957,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100167#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16137",
@@ -12015,7 +12015,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1023760#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -12073,7 +12073,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002823#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q271797",
@@ -12131,7 +12131,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109785#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q980595",
@@ -12189,7 +12189,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1008079#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2135530",
@@ -12247,7 +12247,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10551#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q14859",
@@ -12305,7 +12305,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109665#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1152219",
@@ -12363,7 +12363,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001793#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q113423",
@@ -12421,7 +12421,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002845#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q488537",
@@ -12479,7 +12479,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002571#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2367345",
@@ -12537,7 +12537,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109651#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q488702",
@@ -12595,7 +12595,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002618#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q912473",
@@ -12653,7 +12653,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1049930#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -12711,7 +12711,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1007272#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q180131",
@@ -12769,7 +12769,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005511#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -12827,7 +12827,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100128#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16137",
@@ -12885,7 +12885,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002371#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1972051",
@@ -12943,7 +12943,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109622#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q982382",
@@ -13001,7 +13001,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q11231001#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1490",
@@ -13059,7 +13059,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1019983#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1748",
@@ -13117,7 +13117,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1126287#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q23129",
@@ -13175,7 +13175,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108851#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q575306",
@@ -13233,7 +13233,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1027165#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16563",
@@ -13291,7 +13291,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108083#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q323432",
@@ -13349,7 +13349,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1041#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3718",
@@ -13407,7 +13407,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100089#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -13465,7 +13465,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10295972#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -13523,7 +13523,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100039#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -13581,7 +13581,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005224#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2805176",
@@ -13639,7 +13639,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109284#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q482989",
@@ -13697,7 +13697,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109681#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q667268",
@@ -13755,7 +13755,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1061099#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q211645",
@@ -13813,7 +13813,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10803891#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q20292554",
@@ -13871,7 +13871,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100235012#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3711",
@@ -13929,7 +13929,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1070534#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q116417",
@@ -13987,7 +13987,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q103892#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -14045,7 +14045,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005538#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -14103,7 +14103,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1014#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -14161,7 +14161,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1070189#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q373542",
@@ -14219,7 +14219,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108803#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q979971",
@@ -14277,7 +14277,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003283#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -14335,7 +14335,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q107973#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q982501",
@@ -14393,7 +14393,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109204#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q574612",
@@ -14451,7 +14451,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1006813#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -14509,7 +14509,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1016698#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2749254",
@@ -14567,7 +14567,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1016820#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q12803710",
@@ -14625,7 +14625,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000481#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1041943",
@@ -14683,7 +14683,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1016800#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q6612742",
@@ -14741,7 +14741,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q103679#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q26515",
@@ -14799,7 +14799,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1008102#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2188414",
@@ -14857,7 +14857,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1071142#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q500888",
@@ -14915,7 +14915,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1012761#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q644115",
@@ -14973,7 +14973,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109275#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q852645",
@@ -15031,7 +15031,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q102385#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q65",
@@ -15089,7 +15089,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q103550#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q60",
@@ -15147,7 +15147,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002490#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q49",
@@ -15205,7 +15205,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104583509#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q14428",
@@ -15263,7 +15263,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001690#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q370161",
@@ -15321,7 +15321,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1044148#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q204850",
@@ -15379,7 +15379,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003016#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -15437,7 +15437,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1051775#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2593772",
@@ -15495,7 +15495,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002570#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3812",
@@ -15553,7 +15553,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10774132#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q6162203",
@@ -15611,7 +15611,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1079519#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1266990",
@@ -15669,7 +15669,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1007479#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -15727,7 +15727,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1021223#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -15785,7 +15785,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100275816#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2332350",
@@ -15843,7 +15843,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005540#P159",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q64",
@@ -15901,7 +15901,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108846#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q972986",
@@ -15959,7 +15959,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q103699#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q25748",
@@ -16017,7 +16017,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100016#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16137",
@@ -16075,7 +16075,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q102217#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -16133,7 +16133,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109312#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q976478",
@@ -16191,7 +16191,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109804#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q981218",
@@ -16249,7 +16249,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100111#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -16307,7 +16307,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1027089#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q630081",
@@ -16365,7 +16365,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1027#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3929",
@@ -16423,7 +16423,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1016826#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q8009736",
@@ -16481,7 +16481,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1025302#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -16539,7 +16539,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10812451#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q61272607",
@@ -16597,7 +16597,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3825",
@@ -16655,7 +16655,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1031520#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q829812",
@@ -16713,7 +16713,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1068393#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q11463",
@@ -16771,7 +16771,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003279#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -16829,7 +16829,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109810#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q128361",
@@ -16887,7 +16887,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108379#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q975590",
@@ -16945,7 +16945,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10819400#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q61264817",
@@ -17003,7 +17003,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100238182#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q162548",
@@ -17061,7 +17061,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10423#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q504768",
@@ -17119,7 +17119,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1048439#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2256",
@@ -17177,7 +17177,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q11157885#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q743502",
@@ -17235,7 +17235,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000172#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q113748",
@@ -17293,7 +17293,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109695#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q446281",
@@ -17351,7 +17351,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q107594447#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q387017",
@@ -17409,7 +17409,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001435#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q48905",
@@ -17467,7 +17467,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1045888#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q538",
@@ -17525,7 +17525,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q7984",
@@ -17583,7 +17583,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003240#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q115583",
@@ -17641,7 +17641,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1013819#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3254670",
@@ -17699,7 +17699,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108137#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q60537",
@@ -17757,7 +17757,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005464#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -17815,7 +17815,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1046997#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q40340",
@@ -17873,7 +17873,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000065#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q489891",
@@ -17931,7 +17931,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1009409#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2656228",
@@ -17989,7 +17989,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q11463#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16553",
@@ -18047,7 +18047,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1025458#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q19903651",
@@ -18105,7 +18105,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10832451#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1282527",
@@ -18163,7 +18163,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10834762#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q20232821",
@@ -18221,7 +18221,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109155#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q972961",
@@ -18279,7 +18279,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100145#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16137",
@@ -18337,7 +18337,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1010291#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -18395,7 +18395,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1004844#P159",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q64",
@@ -18453,7 +18453,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109751#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q982513",
@@ -18511,7 +18511,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1010153#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -18569,7 +18569,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1049854#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q25409",
@@ -18627,7 +18627,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002432#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q512937",
@@ -18685,7 +18685,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1025330#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -18743,7 +18743,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005453#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -18801,7 +18801,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003997#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q48",
@@ -18859,7 +18859,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1059386#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q474651",
@@ -18917,7 +18917,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1051600#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2634",
@@ -18975,7 +18975,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001316#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q484247",
@@ -19033,7 +19033,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002696#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -19091,7 +19091,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1025309#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -19149,7 +19149,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108131#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q18013",
@@ -19207,7 +19207,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002388#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q506363",
@@ -19265,7 +19265,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10786387#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15188520",
@@ -19323,7 +19323,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108372#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q980582",
@@ -19381,7 +19381,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10493#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q125652",
@@ -19439,7 +19439,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100193#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16137",
@@ -19497,7 +19497,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104407#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -19555,7 +19555,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1015036#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -19613,7 +19613,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1021294#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -19671,7 +19671,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109646#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q649075",
@@ -19729,7 +19729,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000175#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q485361",
@@ -19787,7 +19787,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q115134519#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3711",
@@ -19845,7 +19845,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10828323#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q36167",
@@ -19903,7 +19903,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10559#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3974",
@@ -19961,7 +19961,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1028325#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1435",
@@ -20019,7 +20019,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10420#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q262594",
@@ -20077,7 +20077,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q113189277#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q8684",
@@ -20135,7 +20135,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q101530#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -20193,7 +20193,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10748091#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q200252",
@@ -20251,7 +20251,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q11117229#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1288526",
@@ -20309,7 +20309,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1006081#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -20367,7 +20367,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100018#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16137",
@@ -20425,7 +20425,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q103732#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q26509",
@@ -20483,7 +20483,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100227876#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q8673",
@@ -20541,7 +20541,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1039230#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q334874",
@@ -20599,7 +20599,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10372#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -20657,7 +20657,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1035800#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1006076",
@@ -20715,7 +20715,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1044141#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q145292",
@@ -20773,7 +20773,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002537#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3851070",
@@ -20831,7 +20831,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1094346#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2359080",
@@ -20889,7 +20889,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1058926#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q408",
@@ -20947,7 +20947,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1039#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3932",
@@ -21005,7 +21005,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10802287#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q20289507",
@@ -21063,7 +21063,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q106789#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q25457",
@@ -21121,7 +21121,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1044#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -21179,7 +21179,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10449#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q504334",
@@ -21237,7 +21237,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1030#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3935",
@@ -21295,7 +21295,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1049763#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q376692",
@@ -21353,7 +21353,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10313#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -21411,7 +21411,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108111#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q49243",
@@ -21469,7 +21469,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109795#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q981865",
@@ -21527,7 +21527,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10462#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q492659",
@@ -21585,7 +21585,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108072#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q488125",
@@ -21643,7 +21643,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100277009#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q729524",
@@ -21701,7 +21701,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108058#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q506439",
@@ -21759,7 +21759,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q107647759#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q62081796",
@@ -21817,7 +21817,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108418#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1297",
@@ -21875,7 +21875,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002438#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q485641",
@@ -21933,7 +21933,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10783842#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q61295515",
@@ -21991,7 +21991,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1153045#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q49158",
@@ -22049,7 +22049,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1138789#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q60",
@@ -22107,7 +22107,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000178#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q156475",
@@ -22165,7 +22165,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100417135#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q488668",
@@ -22223,7 +22223,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003188#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q643400",
@@ -22281,7 +22281,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000245#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q386189",
@@ -22339,7 +22339,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1021272#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -22397,7 +22397,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1061082#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q206317",
@@ -22455,7 +22455,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1036323#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15248",
@@ -22513,7 +22513,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109686#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q495373",
@@ -22571,7 +22571,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1015152#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -22629,7 +22629,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q106577#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q167152",
@@ -22687,7 +22687,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10487#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q502378",
@@ -22745,7 +22745,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1026717#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q51103",
@@ -22803,7 +22803,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q116060835#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q201442",
@@ -22861,7 +22861,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109308#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q975411",
@@ -22919,7 +22919,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005435#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -22977,7 +22977,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1060648#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q8851",
@@ -23035,7 +23035,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1029847#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q185591",
@@ -23093,7 +23093,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000846#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q265964",
@@ -23151,7 +23151,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100087#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -23209,7 +23209,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1006772#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -23267,7 +23267,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10834849#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q61271008",
@@ -23325,7 +23325,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100056#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -23383,7 +23383,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10749854#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q112324299",
@@ -23441,7 +23441,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1057077#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q155896",
@@ -23499,7 +23499,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q106583#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -23557,7 +23557,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1043486#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q49247",
@@ -23615,7 +23615,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10857816#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1633919",
@@ -23673,7 +23673,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1008761#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -23731,7 +23731,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1039#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -23789,7 +23789,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1093157#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q985531",
@@ -23847,7 +23847,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1041926#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q617416",
@@ -23905,7 +23905,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1020#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -23963,7 +23963,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000241#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q421963",
@@ -24021,7 +24021,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1065835#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q5815",
@@ -24079,7 +24079,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1012004#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q95",
@@ -24137,7 +24137,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10400#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -24195,7 +24195,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003250#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q111774",
@@ -24253,7 +24253,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1028816#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q182477",
@@ -24311,7 +24311,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1004123#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q428964",
@@ -24369,7 +24369,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1045#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -24427,7 +24427,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1016#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3579",
@@ -24485,7 +24485,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100065#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -24543,7 +24543,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1097673#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1384",
@@ -24601,7 +24601,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001267#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q494624",
@@ -24659,7 +24659,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000438#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -24717,7 +24717,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002229#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2527695",
@@ -24775,7 +24775,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001496#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -24833,7 +24833,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002856#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q488805",
@@ -24891,7 +24891,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1113168#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2256",
@@ -24949,7 +24949,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1025311#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -25007,7 +25007,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1049#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -25065,7 +25065,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10832629#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q4967683",
@@ -25123,7 +25123,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108087#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q837105",
@@ -25181,7 +25181,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001522#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q6982543",
@@ -25239,7 +25239,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1049#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1963",
@@ -25297,7 +25297,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104731#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -25355,7 +25355,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10491#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q252772",
@@ -25413,7 +25413,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100050#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -25471,7 +25471,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q105098#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q22690",
@@ -25529,7 +25529,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109656599#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q14428",
@@ -25587,7 +25587,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104746#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q26152",
@@ -25645,7 +25645,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005403#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -25703,7 +25703,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100072#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -25761,7 +25761,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1008#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -25819,7 +25819,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005364#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q6565933",
@@ -25877,7 +25877,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q106648#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q84",
@@ -25935,7 +25935,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002863#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3162598",
@@ -25993,7 +25993,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q110966462#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1012",
@@ -26051,7 +26051,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10827384#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q20232597",
@@ -26109,7 +26109,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1048184#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q729524",
@@ -26167,7 +26167,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10370985#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q53227",
@@ -26225,7 +26225,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1074341#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q172343",
@@ -26283,7 +26283,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q105075#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q25412",
@@ -26341,7 +26341,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100099#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -26399,7 +26399,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1070397#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q638445",
@@ -26457,7 +26457,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10812444#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q61272666",
@@ -26515,7 +26515,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1142452#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q42622",
@@ -26573,7 +26573,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100108#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -26631,7 +26631,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1013#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3909",
@@ -26689,7 +26689,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001550#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q791591",
@@ -26747,7 +26747,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1022977#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q208305",
@@ -26805,7 +26805,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1008179#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2751186",
@@ -26863,7 +26863,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108127#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q490434",
@@ -26921,7 +26921,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109656#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q936919",
@@ -26979,7 +26979,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q49",
@@ -27037,7 +27037,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1031885#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q920568",
@@ -27095,7 +27095,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1027062#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2381766",
@@ -27153,7 +27153,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1032#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3674",
@@ -27211,7 +27211,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000951#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q108861",
@@ -27269,7 +27269,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005428#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -27327,7 +27327,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100158#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16137",
@@ -27385,7 +27385,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100300095#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15950",
@@ -27443,7 +27443,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005394#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -27501,7 +27501,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1027830#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q54757",
@@ -27559,7 +27559,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002260#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q58289",
@@ -27617,7 +27617,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1057130#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q220",
@@ -27675,7 +27675,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109289#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q974249",
@@ -27733,7 +27733,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q107426#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q38380",
@@ -27791,7 +27791,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q105063#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q18473951",
@@ -27849,7 +27849,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10293443#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q80978",
@@ -27907,7 +27907,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108053#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q486168",
@@ -27965,7 +27965,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1001750#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q115589",
@@ -28023,7 +28023,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q102791#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q2343463",
@@ -28081,7 +28081,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100092#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q16209",
@@ -28139,7 +28139,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q105967#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -28197,7 +28197,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005492#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -28255,7 +28255,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104285#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q7880",
@@ -28313,7 +28313,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10471#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q3942",
@@ -28371,7 +28371,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104302#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -28429,7 +28429,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100231119#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q1524",
@@ -28487,7 +28487,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108436#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q810678",
@@ -28545,7 +28545,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108251249#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q220",
@@ -28603,7 +28603,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10757945#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q20140685",
@@ -28661,7 +28661,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002533#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q46",
@@ -28719,7 +28719,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003245#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q19660",
@@ -28777,7 +28777,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10421#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q7042",
@@ -28835,7 +28835,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109508#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q737891",
@@ -28893,7 +28893,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1011#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -28951,7 +28951,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q102679#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "multiple_choice",
       "correct_answer_id": "Q15",
@@ -29009,7 +29009,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1033514#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -29216,7 +29216,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1072272#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -29423,7 +29423,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002658#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -29630,7 +29630,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000673#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -29837,7 +29837,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q107397#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -30044,7 +30044,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q103691#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -30251,7 +30251,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002490#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -30458,7 +30458,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1063466#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -30665,7 +30665,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108827#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -30872,7 +30872,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1020#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -31079,7 +31079,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q107170172#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -31286,7 +31286,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1088609#P178",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -31493,7 +31493,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1005#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -31524,7 +31524,7 @@
         {
           "left_id": "Q1056741",
           "right_id": "Q51",
-          "left": "Planina Teror",
+          "left": "Planina Teror (Antarktik)",
           "right": "Antarktik"
         },
         {
@@ -31627,7 +31627,7 @@
               "right": "Modena"
             },
             {
-              "left": "Planina Teror",
+              "left": "Planina Teror (Antarktik)",
               "right": "Antarktik"
             },
             {
@@ -31688,7 +31688,7 @@
         }
       }
     ],
-    "content_hash": "41e73b5fa09d8d776dff31eb0c186ccb40273fdb1b56beca0d50d23eb0995df3"
+    "content_hash": "c5a6cdb1526e5ef71176a0114a9b42f2ca468b66e4a7650632d063deb9cfc7b8"
   },
   {
     "id": "wdp-c09da8f9ca7486dd",
@@ -31700,7 +31700,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100199#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -31907,7 +31907,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1034410#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -32114,7 +32114,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100192#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -32321,7 +32321,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10862721#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -32528,7 +32528,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1018761#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -32735,7 +32735,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10427#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -32942,7 +32942,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10838523#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -33149,7 +33149,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108047#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -33356,7 +33356,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q106915#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -33563,7 +33563,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q115095#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -33770,7 +33770,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1056973#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -33977,7 +33977,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q110818920#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -34184,7 +34184,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000793#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -34391,7 +34391,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1021#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -34598,7 +34598,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1016840#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -34805,7 +34805,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q11146700#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -35012,7 +35012,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1041943#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -35219,7 +35219,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109626#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -35426,7 +35426,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q114196#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -35633,7 +35633,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1002198#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -35840,7 +35840,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1154614#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -36047,7 +36047,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10006#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -36254,7 +36254,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108106#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -36461,7 +36461,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10522#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -36668,7 +36668,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100036#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -36875,7 +36875,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1000642#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -37082,7 +37082,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q104720#P30",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -37289,7 +37289,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10389057#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -37496,7 +37496,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1059770#P740",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -37533,7 +37533,7 @@
         {
           "left_id": "Q1049555",
           "right_id": "Q101254",
-          "left": "Fider",
+          "left": "Feeder",
           "right": "Njuport"
         },
         {
@@ -37634,7 +37634,7 @@
               "right": "Kasel"
             },
             {
-              "left": "Fider",
+              "left": "Feeder",
               "right": "Njuport"
             },
             {
@@ -37691,7 +37691,7 @@
         }
       }
     ],
-    "content_hash": "a52b0b44bb5bd84700c7085ba4fdb6cd53ec851f733e8262269d25f498d6259b"
+    "content_hash": "c5861cc257206633f11216f2a5d540f009e6101da2eeba4cbd7c55bf7692c3ff"
   },
   {
     "id": "wdp-751210fcfd5afb6c",
@@ -37703,7 +37703,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q109442#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -37910,7 +37910,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1050584#P176",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -38117,7 +38117,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q1003655#P19",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -38324,7 +38324,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10812426#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -38531,7 +38531,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q108957#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -38738,7 +38738,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q10415#P36",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [
@@ -38945,7 +38945,7 @@
     "review_status": "pending_review",
     "source_name": "Wikidata (CC0)",
     "source_url": "https://www.wikidata.org/wiki/Q100109#P131",
-    "verified_at": "2026-12-22T23:40:14.611Z",
+    "verified_at": "2026-12-22T23:40:43.186Z",
     "payload": {
       "type": "matching_pairs",
       "pairs": [

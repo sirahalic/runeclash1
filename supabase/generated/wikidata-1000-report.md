@@ -1,6 +1,6 @@
 # RuneClash — izveštaj generatora
 
-- Generisano: 2026-12-22T23:40:14.611Z
+- Generisano: 2026-12-22T23:40:43.186Z
 - Izvor/licenca: Wikidata strukturirani podaci, CC0.
 - Cilj: 1000 (pitanja 500, spojnice 500).
 - Svi zadaci: na proveri; active=false.
@@ -30,353 +30,352 @@ Automatska kontrola proverava strukturu, jedinstvenost, broj vrednosti, prevode 
 
 ## 50 nasumičnih primera
 
-1. **pitanja** — Koji je glavni grad države/oblasti „Anam“?
-   - Opcije: Hue / Kuščjovskaja / Poza Rika de Idalgo / Kluž-Napoka
-   - Tačan odgovor: Hue
-   - EN: What is the capital of “French Annam”?
-   - Izvor: https://www.wikidata.org/wiki/Q10828323#P36
+1. **spojnice** — Poveži svih 8 pojmova sa odgovarajućim parovima (različite oblasti).
+   - Parovi: Zjelona Gora → Evropa; Kraljevsko hortikulturno društvo → London; KC and the Sunshine Band → Majami; Okrug Kas → Linden; Riolunato → Modena; Jero → Afrika; Petar Petković → Zaječar; Biker Bü 180 Student → Kompanija Biker
+   - EN: Match all 8 terms with their corresponding pairs (mixed topics).
+   - Izvor: https://www.wikidata.org/wiki/Q104720#P30
    - Status: na proveri
 
-2. **pitanja** — Na kom kontinentu se nalazi „Mauritanija“?
-   - Opcije: Južna Amerika / Evropa / Afrika / Azija
-   - Tačan odgovor: Afrika
-   - EN: On which continent is “Mauritania” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1025#P30
+2. **pitanja** — Koji je glavni grad države/oblasti „Gotland“?
+   - Opcije: Visbi / Kuščjovskaja / Kluž-Napoka / Poza Rika de Idalgo
+   - Tačan odgovor: Visbi
+   - EN: What is the capital of “Gotland”?
+   - Izvor: https://www.wikidata.org/wiki/Q1027830#P36
    - Status: na proveri
 
-3. **pitanja** — Koji je glavni grad države/oblasti „Opština Grad“?
-   - Opcije: Grad / Kluž-Napoka / Poza Rika de Idalgo / Kuščjovskaja
-   - Tačan odgovor: Grad
-   - EN: What is the capital of “Municipality of Grad”?
-   - Izvor: https://www.wikidata.org/wiki/Q1019067#P36
+3. **pitanja** — Koji je glavni grad države/oblasti „Toplički okrug“?
+   - Opcije: Poza Rika de Idalgo / Kluž-Napoka / Kuščjovskaja / Prokuplje
+   - Tačan odgovor: Prokuplje
+   - EN: What is the capital of “Toplica District”?
+   - Izvor: https://www.wikidata.org/wiki/Q1048184#P36
    - Status: na proveri
 
-4. **pitanja** — Koji je glavni grad države/oblasti „Verhnjekolimski rejon“?
-   - Opcije: Zirjanka / Poza Rika de Idalgo / Kuščjovskaja / Kluž-Napoka
-   - Tačan odgovor: Zirjanka
-   - EN: What is the capital of “Verkhnekolymsky District”?
-   - Izvor: https://www.wikidata.org/wiki/Q1094029#P36
+4. **pitanja** — Gde je osnovana/ustanovljena organizacija „Sky-Watcher“?
+   - Opcije: Njuport / Sudžou / Boston / Celje
+   - Tačan odgovor: Sudžou
+   - EN: Where was “Sky-Watcher” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q1142452#P740
    - Status: na proveri
 
-5. **pitanja** — Koji je glavni grad države/oblasti „Okrug Komal“?
-   - Opcije: Nju Bronfels / Kluž-Napoka / Kuščjovskaja / Poza Rika de Idalgo
-   - Tačan odgovor: Nju Bronfels
-   - EN: What is the capital of “Comal County”?
-   - Izvor: https://www.wikidata.org/wiki/Q109204#P36
-   - Status: na proveri
-
-6. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Campogalliano“?
-   - Opcije: Okrug King / Okrug Sent Luis / Modena / Grad Pančevo
+5. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Finale Emilia“?
+   - Opcije: Okrug Sent Luis / Okrug King / Grad Pančevo / Modena
    - Tačan odgovor: Modena
-   - EN: In which administrative area is “Campogalliano” located?
-   - Izvor: https://www.wikidata.org/wiki/Q100039#P131
+   - EN: In which administrative area is “Finale Emilia” located?
+   - Izvor: https://www.wikidata.org/wiki/Q100050#P131
    - Status: na proveri
 
-7. **pitanja** — Koje mesto rođenja se navodi za osobu „Vuk Mirčetić“?
-   - Opcije: Zaječar / Beograd / Šartr / Ujpešt (istorijsko naselje)
-   - Tačan odgovor: Beograd
-   - EN: What place of birth is recorded for “Vuk Mirčetić”?
-   - Izvor: https://www.wikidata.org/wiki/Q100235012#P19
+6. **pitanja** — Koje mesto rođenja se navodi za osobu „James Johnson“?
+   - Opcije: Lagos / Šartr / Zaječar / Ujpešt (istorijsko naselje)
+   - Tačan odgovor: Lagos
+   - EN: What place of birth is recorded for “James Johnson”?
+   - Izvor: https://www.wikidata.org/wiki/Q100227876#P19
    - Status: na proveri
 
-8. **pitanja** — Na kom kontinentu se nalazi „Strumjenj“?
-   - Opcije: Evropa / Afrika / Azija / Južna Amerika
+7. **pitanja** — Na kom kontinentu se nalazi „Okonek“?
+   - Opcije: Južna Amerika / Evropa / Azija / Afrika
    - Tačan odgovor: Evropa
-   - EN: On which continent is “Strumień” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1005359#P30
+   - EN: On which continent is “Okonek” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1021272#P30
    - Status: na proveri
 
-9. **pitanja** — Koji je glavni grad države/oblasti „Opština Majšperk“?
-   - Opcije: Poza Rika de Idalgo / Kluž-Napoka / Kuščjovskaja / Majšperk
-   - Tačan odgovor: Majšperk
-   - EN: What is the capital of “Municipality of Majšperk”?
-   - Izvor: https://www.wikidata.org/wiki/Q1002371#P36
+8. **pitanja** — Koji je glavni grad države/oblasti „Dalarna“?
+   - Opcije: Kuščjovskaja / Poza Rika de Idalgo / Falun / Kluž-Napoka
+   - Tačan odgovor: Falun
+   - EN: What is the capital of “Dalarna County”?
+   - Izvor: https://www.wikidata.org/wiki/Q103732#P36
    - Status: na proveri
 
-10. **pitanja** — Koji je glavni grad države/oblasti „Pčinjski okrug“?
-   - Opcije: Poza Rika de Idalgo / Kluž-Napoka / Kuščjovskaja / Vranje
-   - Tačan odgovor: Vranje
-   - EN: What is the capital of “Pčinja District”?
-   - Izvor: https://www.wikidata.org/wiki/Q1061099#P36
+9. **pitanja** — Koji je glavni grad države/oblasti „Opština La Magdalena Tlatlaukitepek“?
+   - Opcije: Kluž-Napoka / Poza Rika de Idalgo / Kuščjovskaja / La Magdalena Tlatlaukitepek
+   - Tačan odgovor: La Magdalena Tlatlaukitepek
+   - EN: What is the capital of “La Magdalena Tlatlauquitepec Municipality”?
+   - Izvor: https://www.wikidata.org/wiki/Q10783842#P36
    - Status: na proveri
 
-11. **pitanja** — Gde se nalazi sedište organizacije „Savezni zavod za istraživanje i ispitivanje materijala (BAM)“?
-   - Opcije: Berlin / Bukurešt / Gdanjsk / Budimpešta
-   - Tačan odgovor: Berlin
-   - EN: Where is the headquarters of “Federal Institute for Materials Research and Testing”?
-   - Izvor: https://www.wikidata.org/wiki/Q1005540#P159
-   - Status: na proveri
-
-12. **pitanja** — Koji je glavni grad države/oblasti „Ust-Majski rejon“?
-   - Opcije: Ust-Maja / Kuščjovskaja / Kluž-Napoka / Poza Rika de Idalgo
-   - Tačan odgovor: Ust-Maja
-   - EN: What is the capital of “Ust-Maysky District”?
-   - Izvor: https://www.wikidata.org/wiki/Q1094018#P36
-   - Status: na proveri
-
-13. **pitanja** — Na kom kontinentu se nalazi „Kšepice“?
-   - Opcije: Evropa / Južna Amerika / Afrika / Azija
-   - Tačan odgovor: Evropa
-   - EN: On which continent is “Krzepice” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1005511#P30
-   - Status: na proveri
-
-14. **pitanja** — Koji je glavni grad države/oblasti „Opština Eroika Siudad de Hučitan de Zaragoza“?
-   - Opcije: Kluž-Napoka / Poza Rika de Idalgo / Kuščjovskaja / Eroika Siudad de Hučitan de Zaragoza
-   - Tačan odgovor: Eroika Siudad de Hučitan de Zaragoza
-   - EN: What is the capital of “Juchitán de Zaragoza Municipality”?
-   - Izvor: https://www.wikidata.org/wiki/Q10972458#P36
-   - Status: na proveri
-
-15. **pitanja** — Koji je glavni grad države/oblasti „Okrug Kotl“?
-   - Opcije: Padjuka / Kluž-Napoka / Kuščjovskaja / Poza Rika de Idalgo
-   - Tačan odgovor: Padjuka
-   - EN: What is the capital of “Cottle County”?
-   - Izvor: https://www.wikidata.org/wiki/Q109622#P36
-   - Status: na proveri
-
-16. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Kačarevo“?
-   - Opcije: Okrug Dakota / Grad Pančevo / Okrug Sent Luis / Okrug King
-   - Tačan odgovor: Grad Pančevo
-   - EN: In which administrative area is “Kačarevo” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1000481#P131
-   - Status: na proveri
-
-17. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Castelnuovo Rangone“?
-   - Opcije: Okrug Sent Luis / Grad Pančevo / Okrug King / Modena
-   - Tačan odgovor: Modena
-   - EN: In which administrative area is “Castelnuovo Rangone” located?
-   - Izvor: https://www.wikidata.org/wiki/Q100044#P131
-   - Status: na proveri
-
-18. **pitanja** — Koji je glavni grad države/oblasti „Bukovina“?
-   - Opcije: Poza Rika de Idalgo / Černivci / Kuščjovskaja / Kluž-Napoka
-   - Tačan odgovor: Černivci
-   - EN: What is the capital of “Bukovina”?
-   - Izvor: https://www.wikidata.org/wiki/Q105206#P36
-   - Status: na proveri
-
-19. **pitanja** — Gde je osnovana/ustanovljena organizacija „Džesika Origlijaso“?
-   - Opcije: Njuport / Celje / Boston / Brizbejn
-   - Tačan odgovor: Brizbejn
-   - EN: Where was “Jessica Origliasso” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q1100680#P740
-   - Status: na proveri
-
-20. **pitanja** — Na kom kontinentu se nalazi „Ksjonž Vjelkopolski“?
-   - Opcije: Južna Amerika / Azija / Afrika / Evropa
-   - Tačan odgovor: Evropa
-   - EN: On which continent is “Książ Wielkopolski” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1007342#P30
-   - Status: na proveri
-
-21. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Nikelj“?
-   - Opcije: Grad Pančevo / Okrug Sent Luis / Pečenški rejon / Okrug King
-   - Tačan odgovor: Pečenški rejon
-   - EN: In which administrative area is “Nikel” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1002571#P131
-   - Status: na proveri
-
-22. **pitanja** — Koji je glavni grad države/oblasti „Okrug Kokran“?
-   - Opcije: Kuščjovskaja / Poza Rika de Idalgo / Morton / Kluž-Napoka
-   - Tačan odgovor: Morton
-   - EN: What is the capital of “Cochran County”?
-   - Izvor: https://www.wikidata.org/wiki/Q109779#P36
-   - Status: na proveri
-
-23. **pitanja** — Gde je osnovana/ustanovljena organizacija „Korpiklani“?
-   - Opcije: Boston / Lahti / Celje / Njuport
-   - Tačan odgovor: Lahti
-   - EN: Where was “Korpiklaani” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q111337#P740
-   - Status: na proveri
-
-24. **pitanja** — Na kom kontinentu se nalazi „Piskovice“?
-   - Opcije: Južna Amerika / Azija / Evropa / Afrika
-   - Tačan odgovor: Evropa
-   - EN: On which continent is “Pyskowice” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1001326#P30
-   - Status: na proveri
-
-25. **pitanja** — Koji je glavni grad države/oblasti „Liberija“?
-   - Opcije: Poza Rika de Idalgo / Kluž-Napoka / Monrovija / Kuščjovskaja
-   - Tačan odgovor: Monrovija
-   - EN: What is the capital of “Liberia”?
-   - Izvor: https://www.wikidata.org/wiki/Q1014#P36
-   - Status: na proveri
-
-26. **pitanja** — U kojoj administrativnoj oblasti se nalazi „ambasada Finske u Budimpešti“?
-   - Opcije: Okrug Sent Luis / Budimpešta XI okrug / Okrug King / Grad Pančevo
-   - Tačan odgovor: Budimpešta XI okrug
-   - EN: In which administrative area is “Embassy of Finland, Budapest” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1001543#P131
-   - Status: na proveri
-
-27. **pitanja** — Na kom kontinentu se nalazi „Mozambik“?
-   - Opcije: Evropa / Južna Amerika / Afrika / Azija
-   - Tačan odgovor: Afrika
-   - EN: On which continent is “Mozambique” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1029#P30
-   - Status: na proveri
-
-28. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Fokte“?
-   - Opcije: Kaločajski srez / Okrug King / Okrug Sent Luis / Grad Pančevo
-   - Tačan odgovor: Kaločajski srez
-   - EN: In which administrative area is “Foktő” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1002618#P131
-   - Status: na proveri
-
-29. **pitanja** — Na kom kontinentu se nalazi „Dušnjiki-Zdroj“?
-   - Opcije: Afrika / Evropa / Južna Amerika / Azija
-   - Tačan odgovor: Evropa
-   - EN: On which continent is “Duszniki-Zdrój” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1001225#P30
-   - Status: na proveri
-
-30. **pitanja** — Gde je osnovana/ustanovljena organizacija „The Weinstein Company“?
+10. **pitanja** — Gde je osnovana/ustanovljena organizacija „The Weinstein Company“?
    - Opcije: Njujork / Njuport / Celje / Boston
    - Tačan odgovor: Njujork
    - EN: Where was “The Weinstein Company” founded?
    - Izvor: https://www.wikidata.org/wiki/Q1138789#P740
    - Status: na proveri
 
-31. **pitanja** — Na kom kontinentu se nalazi „Vitepsk“?
-   - Opcije: Afrika / Azija / Južna Amerika / Evropa
+11. **pitanja** — Gde je osnovana/ustanovljena organizacija „Last Pizza Slice“?
+   - Opcije: Boston / Kardif / Celje / Njuport
+   - Tačan odgovor: Celje
+   - EN: Where was “Last Pizza Slice” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q110966462#P740
+   - Status: na proveri
+
+12. **pitanja** — Koji je glavni grad države/oblasti „Okrug Napa“?
+   - Opcije: Kuščjovskaja / Poza Rika de Idalgo / Kluž-Napoka / Napa
+   - Tačan odgovor: Napa
+   - EN: What is the capital of “Napa County”?
+   - Izvor: https://www.wikidata.org/wiki/Q108137#P36
+   - Status: na proveri
+
+13. **pitanja** — Ko je proizvođač proizvoda „Commodore CBM 80xx“?
+   - Opcije: Komodor internešonal / Hočkis / Ikarbus / Foker
+   - Tačan odgovor: Komodor internešonal
+   - EN: Who is the manufacturer of “CBM 8000 series”?
+   - Izvor: https://www.wikidata.org/wiki/Q1022977#P176
+   - Status: na proveri
+
+14. **pitanja** — Koji je glavni grad države/oblasti „Županija Silađ (bivša)“?
+   - Opcije: Kluž-Napoka / Poza Rika de Idalgo / Kuščjovskaja / Zalau
+   - Tačan odgovor: Zalau
+   - EN: What is the capital of “Szilágy County”?
+   - Izvor: https://www.wikidata.org/wiki/Q1044141#P36
+   - Status: na proveri
+
+15. **pitanja** — Koji je glavni grad države/oblasti „Okrug Ektor“?
+   - Opcije: Odesa / Kuščjovskaja / Kluž-Napoka / Poza Rika de Idalgo
+   - Tačan odgovor: Odesa
+   - EN: What is the capital of “Ector County”?
+   - Izvor: https://www.wikidata.org/wiki/Q109810#P36
+   - Status: na proveri
+
+16. **pitanja** — Koji je glavni grad države/oblasti „Opština Hajakatlan de Bravo“?
+   - Opcije: Poza Rika de Idalgo / Hajakatlan de Bravo / Kluž-Napoka / Kuščjovskaja
+   - Tačan odgovor: Hajakatlan de Bravo
+   - EN: What is the capital of “Xayacatlán de Bravo Municipality”?
+   - Izvor: https://www.wikidata.org/wiki/Q10834762#P36
+   - Status: na proveri
+
+17. **pitanja** — Na kom kontinentu se nalazi „Lubavka“?
+   - Opcije: Evropa / Azija / Južna Amerika / Afrika
    - Tačan odgovor: Evropa
-   - EN: On which continent is “Vitebsk” located?
-   - Izvor: https://www.wikidata.org/wiki/Q102217#P30
+   - EN: On which continent is “Lubawka” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1005403#P30
    - Status: na proveri
 
-32. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Brumano“?
-   - Opcije: Okrug King / Okrug Sent Luis / Bergamo / Grad Pančevo
-   - Tačan odgovor: Bergamo
-   - EN: In which administrative area is “Brumano” located?
-   - Izvor: https://www.wikidata.org/wiki/Q100016#P131
+18. **pitanja** — Koji je glavni grad države/oblasti „Okrug Nojburg-Šrobenhauzen“?
+   - Opcije: Kuščjovskaja / Poza Rika de Idalgo / Kluž-Napoka / Nojburg na Dunavu
+   - Tačan odgovor: Nojburg na Dunavu
+   - EN: What is the capital of “Neuburg-Schrobenhausen District”?
+   - Izvor: https://www.wikidata.org/wiki/Q10493#P36
    - Status: na proveri
 
-33. **pitanja** — Na kom kontinentu se nalazi „Đalošin“?
-   - Opcije: Azija / Južna Amerika / Evropa / Afrika
-   - Tačan odgovor: Evropa
-   - EN: On which continent is “Działoszyn” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1015152#P30
+19. **pitanja** — Ko je razvio „Adobe Bridge“?
+   - Opcije: Astrotale Games / Embraer / Adobi / GSC Game World
+   - Tačan odgovor: Adobi
+   - EN: Who developed “Adobe Bridge”?
+   - Izvor: https://www.wikidata.org/wiki/Q1068393#P178
    - Status: na proveri
 
-34. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Nju Filadelfija“?
-   - Opcije: Okrug Taskarovas / Okrug Sent Luis / Okrug King / Grad Pančevo
-   - Tačan odgovor: Okrug Taskarovas
-   - EN: In which administrative area is “New Philadelphia” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1000241#P131
-   - Status: na proveri
-
-35. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Caravaggio“?
+20. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Caravaggio“?
    - Opcije: Okrug Sent Luis / Grad Pančevo / Bergamo / Okrug King
    - Tačan odgovor: Bergamo
    - EN: In which administrative area is “Caravaggio” located?
    - Izvor: https://www.wikidata.org/wiki/Q100145#P131
    - Status: na proveri
 
-36. **pitanja** — Na kom kontinentu se nalazi „Kamjenj Krajenjski“?
-   - Opcije: Južna Amerika / Azija / Evropa / Afrika
+21. **pitanja** — Koji je glavni grad države/oblasti „Okrug Frejung-Grafenau“?
+   - Opcije: Kluž-Napoka / Kuščjovskaja / Frajung / Poza Rika de Idalgo
+   - Tačan odgovor: Frajung
+   - EN: What is the capital of “Freyung-Grafenau District”?
+   - Izvor: https://www.wikidata.org/wiki/Q10487#P36
+   - Status: na proveri
+
+22. **pitanja** — Na kom kontinentu se nalazi „Boston“?
+   - Opcije: Afrika / Severna Amerika / Evropa / Južna Amerika
+   - Tačan odgovor: Severna Amerika
+   - EN: On which continent is “Boston” located?
+   - Izvor: https://www.wikidata.org/wiki/Q100#P30
+   - Status: na proveri
+
+23. **pitanja** — Na kom kontinentu se nalazi „Jezjorani“?
+   - Opcije: Afrika / Južna Amerika / Evropa / Azija
    - Tačan odgovor: Evropa
-   - EN: On which continent is “Kamień Krajeński” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1021223#P30
+   - EN: On which continent is “Jeziorany” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1001496#P30
    - Status: na proveri
 
-37. **pitanja** — Na kom kontinentu se nalazi „Hunski kaganat“?
-   - Opcije: Afrika / Azija / Južna Amerika / Evropa
-   - Tačan odgovor: Evropa
-   - EN: On which continent is “Hunnic Empire” located?
-   - Izvor: https://www.wikidata.org/wiki/Q10295972#P30
+24. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Kanjon Siti“?
+   - Opcije: Okrug Frimont / Okrug Sent Luis / Okrug King / Grad Pančevo
+   - Tačan odgovor: Okrug Frimont
+   - EN: In which administrative area is “Cañon City” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1003240#P131
    - Status: na proveri
 
-38. **pitanja** — Koji je glavni grad države/oblasti „Čurinzio“?
-   - Opcije: Morelija / Poza Rika de Idalgo / Kluž-Napoka / Kuščjovskaja
-   - Tačan odgovor: Morelija
-   - EN: What is the capital of “Churintzio”?
-   - Izvor: https://www.wikidata.org/wiki/Q10748091#P36
+25. **pitanja** — Koji je glavni grad države/oblasti „Opština Kovin“?
+   - Opcije: Kovin / Poza Rika de Idalgo / Kuščjovskaja / Kluž-Napoka
+   - Tačan odgovor: Kovin
+   - EN: What is the capital of “Kovin Municipality”?
+   - Izvor: https://www.wikidata.org/wiki/Q1041926#P36
    - Status: na proveri
 
-39. **pitanja** — Gde je osnovana/ustanovljena organizacija „Kopenhagenska berza“?
-   - Opcije: Kopenhagen / Boston / Celje / Njuport
-   - Tačan odgovor: Kopenhagen
-   - EN: Where was “Nasdaq Copenhagen A/S” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q1019983#P740
+26. **pitanja** — Gde je osnovana/ustanovljena organizacija „Pokret svetaca posljednjeg dana“?
+   - Opcije: Njuport / Njujork / Boston / Celje
+   - Tačan odgovor: Njujork
+   - EN: Where was “Latter Day Saint movement” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q1097673#P740
    - Status: na proveri
 
-40. **pitanja** — Gde je osnovana/ustanovljena organizacija „Vkusno i točka“?
-   - Opcije: Boston / Moskva / Njuport / Celje
-   - Tačan odgovor: Moskva
-   - EN: Where was “Vkusno i Tochka” founded?
-   - Izvor: https://www.wikidata.org/wiki/Q112406961#P740
-   - Status: na proveri
-
-41. **pitanja** — Na kom kontinentu se nalazi „Vjelunj“?
-   - Opcije: Evropa / Azija / Afrika / Južna Amerika
-   - Tačan odgovor: Evropa
-   - EN: On which continent is “Wieluń” located?
-   - Izvor: https://www.wikidata.org/wiki/Q101530#P30
-   - Status: na proveri
-
-42. **pitanja** — Ko je razvio „GeForce 256“?
-   - Opcije: Embraer / Astrotale Games / Adobi / Nvidia
-   - Tačan odgovor: Nvidia
-   - EN: Who developed “GeForce 256”?
-   - Izvor: https://www.wikidata.org/wiki/Q1028816#P178
-   - Status: na proveri
-
-43. **pitanja** — Na kom kontinentu se nalazi „Senpopol“?
-   - Opcije: Evropa / Južna Amerika / Azija / Afrika
-   - Tačan odgovor: Evropa
-   - EN: On which continent is “Sępopol” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1010153#P30
-   - Status: na proveri
-
-44. **pitanja** — Koji je glavni grad države/oblasti „Gabrovska oblast“?
-   - Opcije: Kuščjovskaja / Gabrovo / Kluž-Napoka / Poza Rika de Idalgo
-   - Tačan odgovor: Gabrovo
-   - EN: What is the capital of “Gabrovo Province”?
-   - Izvor: https://www.wikidata.org/wiki/Q1007272#P36
-   - Status: na proveri
-
-45. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Madilija“?
-   - Opcije: Okrug Sent Luis / Okrug King / Okrug Vatanvon / Grad Pančevo
-   - Tačan odgovor: Okrug Vatanvon
-   - EN: In which administrative area is “Madelia” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1000213#P131
-   - Status: na proveri
-
-46. **pitanja** — Koji je glavni grad države/oblasti „Opština Sodražica“?
-   - Opcije: Kuščjovskaja / Sodražica / Poza Rika de Idalgo / Kluž-Napoka
-   - Tačan odgovor: Sodražica
-   - EN: What is the capital of “Municipality of Sodražica”?
-   - Izvor: https://www.wikidata.org/wiki/Q1008079#P36
-   - Status: na proveri
-
-47. **pitanja** — Koji je glavni grad države/oblasti „Okrug Čildres“?
-   - Opcije: Poza Rika de Idalgo / Kluž-Napoka / Kuščjovskaja / Čildres
-   - Tačan odgovor: Čildres
-   - EN: What is the capital of “Childress County”?
-   - Izvor: https://www.wikidata.org/wiki/Q109751#P36
-   - Status: na proveri
-
-48. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Prignano sulla Secchia“?
-   - Opcije: Grad Pančevo / Okrug Sent Luis / Modena / Okrug King
+27. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Frassinoro“?
+   - Opcije: Grad Pančevo / Modena / Okrug Sent Luis / Okrug King
    - Tačan odgovor: Modena
-   - EN: In which administrative area is “Prignano sulla Secchia” located?
-   - Izvor: https://www.wikidata.org/wiki/Q100088#P131
+   - EN: In which administrative area is “Frassinoro” located?
+   - Izvor: https://www.wikidata.org/wiki/Q100056#P131
    - Status: na proveri
 
-49. **pitanja** — Koji je glavni grad države/oblasti „Đakovički okrug“?
-   - Opcije: Kluž-Napoka / Kuščjovskaja / Poza Rika de Idalgo / Đakovica
-   - Tačan odgovor: Đakovica
-   - EN: What is the capital of “Gjakova District”?
-   - Izvor: https://www.wikidata.org/wiki/Q1059386#P36
+28. **pitanja** — Koji je glavni grad države/oblasti „Libija“?
+   - Opcije: Kuščjovskaja / Poza Rika de Idalgo / Kluž-Napoka / Tripoli
+   - Tačan odgovor: Tripoli
+   - EN: What is the capital of “Libya”?
+   - Izvor: https://www.wikidata.org/wiki/Q1016#P36
    - Status: na proveri
 
-50. **pitanja** — Na kom kontinentu se nalazi „Okonek“?
-   - Opcije: Južna Amerika / Evropa / Azija / Afrika
+29. **pitanja** — Gde je osnovana/ustanovljena organizacija „Esoteric“?
+   - Opcije: Njuport / Boston / Birmingem / Celje
+   - Tačan odgovor: Birmingem
+   - EN: Where was “Esoteric” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q1113168#P740
+   - Status: na proveri
+
+30. **pitanja** — Koji je glavni grad države/oblasti „Sigetvarski srez“?
+   - Opcije: Poza Rika de Idalgo / Kuščjovskaja / Kluž-Napoka / Siget
+   - Tačan odgovor: Siget
+   - EN: What is the capital of “Szigetvár District”?
+   - Izvor: https://www.wikidata.org/wiki/Q1070189#P36
+   - Status: na proveri
+
+31. **pitanja** — Na kom kontinentu se nalazi „Malavi“?
+   - Opcije: Afrika / Azija / Evropa / Južna Amerika
+   - Tačan odgovor: Afrika
+   - EN: On which continent is “Malawi” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1020#P30
+   - Status: na proveri
+
+32. **pitanja** — Ko je razvio „Mass Effect Legendary Edition“?
+   - Opcije: Astrotale Games / Bajover / Adobi / Embraer
+   - Tačan odgovor: Bajover
+   - EN: Who developed “Mass Effect Legendary Edition”?
+   - Izvor: https://www.wikidata.org/wiki/Q101246186#P178
+   - Status: na proveri
+
+33. **pitanja** — Koji je glavni grad države/oblasti „Opština Satevo“?
+   - Opcije: Poza Rika de Idalgo / Kluž-Napoka / San Fransisko Havijer de Satevo / Kuščjovskaja
+   - Tačan odgovor: San Fransisko Havijer de Satevo
+   - EN: What is the capital of “Satevó Municipality”?
+   - Izvor: https://www.wikidata.org/wiki/Q10818656#P36
+   - Status: na proveri
+
+34. **pitanja** — Koji je glavni grad države/oblasti „Okrug Mendosino“?
+   - Opcije: Poza Rika de Idalgo / Kuščjovskaja / Jukaja / Kluž-Napoka
+   - Tačan odgovor: Jukaja
+   - EN: What is the capital of “Mendocino County”?
+   - Izvor: https://www.wikidata.org/wiki/Q108087#P36
+   - Status: na proveri
+
+35. **pitanja** — Koji je glavni grad države/oblasti „Vestmanland“?
+   - Opcije: Poza Rika de Idalgo / Vesteros / Kuščjovskaja / Kluž-Napoka
+   - Tačan odgovor: Vesteros
+   - EN: What is the capital of “Västmanland County”?
+   - Izvor: https://www.wikidata.org/wiki/Q105075#P36
+   - Status: na proveri
+
+36. **pitanja** — Koji je glavni grad države/oblasti „Prizrenski okrug“?
+   - Opcije: Kluž-Napoka / Poza Rika de Idalgo / Prizren / Kuščjovskaja
+   - Tačan odgovor: Prizren
+   - EN: What is the capital of “Prizren District”?
+   - Izvor: https://www.wikidata.org/wiki/Q1048331#P36
+   - Status: na proveri
+
+37. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Fiorano“?
+   - Opcije: Okrug Sent Luis / Modena / Okrug King / Grad Pančevo
+   - Tačan odgovor: Modena
+   - EN: In which administrative area is “Fiorano Modenese” located?
+   - Izvor: https://www.wikidata.org/wiki/Q100051#P131
+   - Status: na proveri
+
+38. **pitanja** — Koji je glavni grad države/oblasti „Srednja Frankonija“?
+   - Opcije: Ansbah / Kluž-Napoka / Kuščjovskaja / Poza Rika de Idalgo
+   - Tačan odgovor: Ansbah
+   - EN: What is the capital of “Middle Franconia”?
+   - Izvor: https://www.wikidata.org/wiki/Q10551#P36
+   - Status: na proveri
+
+39. **pitanja** — Na kom kontinentu se nalazi „Klima Afrike“?
+   - Opcije: Evropa / Afrika / Azija / Južna Amerika
+   - Tačan odgovor: Afrika
+   - EN: On which continent is “climate of Africa” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1049930#P30
+   - Status: na proveri
+
+40. **pitanja** — Koji je glavni grad države/oblasti „Judeja“?
+   - Opcije: Kluž-Napoka / Kuščjovskaja / Primorska Cezareja / Poza Rika de Idalgo
+   - Tačan odgovor: Primorska Cezareja
+   - EN: What is the capital of “Judaea”?
+   - Izvor: https://www.wikidata.org/wiki/Q1003997#P36
+   - Status: na proveri
+
+41. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Janjina“?
+   - Opcije: Dubrovačko-neretvanska županija / Okrug Sent Luis / Grad Pančevo / Okrug King
+   - Tačan odgovor: Dubrovačko-neretvanska županija
+   - EN: In which administrative area is “Janjina” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1002260#P131
+   - Status: na proveri
+
+42. **pitanja** — Na kom kontinentu se nalazi „Kamerun“?
+   - Opcije: Azija / Južna Amerika / Afrika / Evropa
+   - Tačan odgovor: Afrika
+   - EN: On which continent is “Cameroon” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1009#P30
+   - Status: na proveri
+
+43. **pitanja** — Gde je osnovana/ustanovljena organizacija „Flajdubai“?
+   - Opcije: Dubai / Boston / Celje / Njuport
+   - Tačan odgovor: Dubai
+   - EN: Where was “flydubai” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q1048495#P740
+   - Status: na proveri
+
+44. **pitanja** — Gde je osnovana/ustanovljena organizacija „Tri siks mafija“?
+   - Opcije: Njuport / Boston / Celje / Memfis
+   - Tačan odgovor: Memfis
+   - EN: Where was “Three 6 Mafia” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q1027165#P740
+   - Status: na proveri
+
+45. **pitanja** — Na kom kontinentu se nalazi „Kšepice“?
+   - Opcije: Evropa / Južna Amerika / Afrika / Azija
    - Tačan odgovor: Evropa
-   - EN: On which continent is “Okonek” located?
-   - Izvor: https://www.wikidata.org/wiki/Q1021272#P30
+   - EN: On which continent is “Krzepice” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1005511#P30
+   - Status: na proveri
+
+46. **pitanja** — U kojoj administrativnoj oblasti se nalazi „Fokte“?
+   - Opcije: Kaločajski srez / Okrug King / Okrug Sent Luis / Grad Pančevo
+   - Tačan odgovor: Kaločajski srez
+   - EN: In which administrative area is “Foktő” located?
+   - Izvor: https://www.wikidata.org/wiki/Q1002618#P131
+   - Status: na proveri
+
+47. **pitanja** — Koji je glavni grad države/oblasti „Big Horn County“?
+   - Opcije: Kluž-Napoka / Bejsin / Kuščjovskaja / Poza Rika de Idalgo
+   - Tačan odgovor: Bejsin
+   - EN: What is the capital of “Big Horn County”?
+   - Izvor: https://www.wikidata.org/wiki/Q108626#P36
+   - Status: na proveri
+
+48. **pitanja** — Koji je glavni grad države/oblasti „Šeljski srez“?
+   - Opcije: Kluž-Napoka / Šelje / Kuščjovskaja / Poza Rika de Idalgo
+   - Tačan odgovor: Šelje
+   - EN: What is the capital of “Sellye District”?
+   - Izvor: https://www.wikidata.org/wiki/Q1070194#P36
+   - Status: na proveri
+
+49. **pitanja** — Gde je osnovana/ustanovljena organizacija „Kuća Trgovine“?
+   - Opcije: Boston / Njuport / Celje / Sevilja
+   - Tačan odgovor: Sevilja
+   - EN: Where was “Casa de Contratación” founded?
+   - Izvor: https://www.wikidata.org/wiki/Q1046537#P740
+   - Status: na proveri
+
+50. **pitanja** — Koji je glavni grad države/oblasti „Županija Zemplen (bivša)“?
+   - Opcije: Šatoraljaujhelj / Kluž-Napoka / Poza Rika de Idalgo / Kuščjovskaja
+   - Tačan odgovor: Šatoraljaujhelj
+   - EN: What is the capital of “Zemplén County”?
+   - Izvor: https://www.wikidata.org/wiki/Q1070534#P36
    - Status: na proveri
 
