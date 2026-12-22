@@ -1913,32 +1913,69 @@
     "id": "aso-sr-000001",
     "round_type": "asocijacije",
     "arena_scope": "global",
-    "category": "asocijacije",
+    "category": "voće",
     "difficulty": 1,
     "active": false,
     "payload": {
       "columns": [
         {
+          "id": "A",
           "clues": [
-            "Mreža",
-            "Signal",
-            "Poziv",
-            "Ekran"
+            "Jabuka",
+            "Kruška",
+            "Šljiva",
+            "Dunja"
           ],
-          "answer": "TELEFON"
+          "answer": "JABUKA"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Žuta kora",
+            "Dugačak oblik",
+            "Majmun",
+            "Tropska biljka"
+          ],
+          "answer": "BANANA"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Koštica",
+            "Sočan plod",
+            "Zelena ili žuta",
+            "Kruškolik oblik"
+          ],
+          "answer": "KRUŠKA"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Crvena boja",
+            "Sitni plodovi",
+            "Peteljka",
+            "Slatko-kiselkast ukus"
+          ],
+          "answer": "TREŠNJA"
         }
       ],
-      "final_answer": "TELEFON",
-      "mode": "single_column_seed"
+      "final_answer": "VOĆE",
+      "mode": "four_columns_and_final"
     },
     "translations": [
       {
         "locale": "sr",
-        "prompt": "Pronađi zajedničko rešenje na osnovu četiri traga: Mreža, Signal, Poziv, Ekran",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
         "options": [],
         "answer_index": null,
         "extra": {
-          "solution": "TELEFON"
+          "column_answers": [
+            "JABUKA",
+            "BANANA",
+            "KRUŠKA",
+            "TREŠNJA"
+          ],
+          "final_answer": "VOĆE"
         }
       }
     ]
@@ -1947,32 +1984,69 @@
     "id": "aso-sr-000002",
     "round_type": "asocijacije",
     "arena_scope": "global",
-    "category": "asocijacije",
+    "category": "planete",
     "difficulty": 1,
     "active": false,
     "payload": {
       "columns": [
         {
+          "id": "A",
           "clues": [
-            "Korice",
-            "Stranice",
-            "Poglavlje",
-            "Biblioteka"
+            "Plava planeta",
+            "Kontinenti",
+            "Okeani",
+            "Dom ljudi"
           ],
-          "answer": "KNJIGA"
+          "answer": "ZEMLJA"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Crvena planeta",
+            "Četvrta od Sunca",
+            "Roveri",
+            "Rđasta boja"
+          ],
+          "answer": "MARS"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Jutarnja zvezda",
+            "Veoma sjajna",
+            "Gusta atmosfera",
+            "Druga od Sunca"
+          ],
+          "answer": "VENERA"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Najveća planeta",
+            "Gasni džin",
+            "Velika crvena pega",
+            "Mnogo satelita"
+          ],
+          "answer": "JUPITER"
         }
       ],
-      "final_answer": "KNJIGA",
-      "mode": "single_column_seed"
+      "final_answer": "PLANETE",
+      "mode": "four_columns_and_final"
     },
     "translations": [
       {
         "locale": "sr",
-        "prompt": "Pronađi zajedničko rešenje na osnovu četiri traga: Korice, Stranice, Poglavlje, Biblioteka",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
         "options": [],
         "answer_index": null,
         "extra": {
-          "solution": "KNJIGA"
+          "column_answers": [
+            "ZEMLJA",
+            "MARS",
+            "VENERA",
+            "JUPITER"
+          ],
+          "final_answer": "PLANETE"
         }
       }
     ]
@@ -1981,32 +2055,69 @@
     "id": "aso-sr-000003",
     "round_type": "asocijacije",
     "arena_scope": "global",
-    "category": "asocijacije",
+    "category": "muzički instrumenti",
     "difficulty": 1,
     "active": false,
     "payload": {
       "columns": [
         {
+          "id": "A",
           "clues": [
-            "Deblo",
-            "Krošnja",
-            "Koren",
-            "Grane"
+            "Žice",
+            "Trzalica",
+            "Akordi",
+            "Šest žica"
           ],
-          "answer": "DRVO"
+          "answer": "GITARA"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Dirke",
+            "Pedale",
+            "Crno-bele tipke",
+            "Klavirista"
+          ],
+          "answer": "KLAVIR"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Gudalo",
+            "Žice",
+            "Orkestar",
+            "Brada instrumenta"
+          ],
+          "answer": "VIOLINA"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Palice",
+            "Ritam",
+            "Opna",
+            "Udaraljka"
+          ],
+          "answer": "BUBANJ"
         }
       ],
-      "final_answer": "DRVO",
-      "mode": "single_column_seed"
+      "final_answer": "MUZIČKI INSTRUMENTI",
+      "mode": "four_columns_and_final"
     },
     "translations": [
       {
         "locale": "sr",
-        "prompt": "Pronađi zajedničko rešenje na osnovu četiri traga: Deblo, Krošnja, Koren, Grane",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
         "options": [],
         "answer_index": null,
         "extra": {
-          "solution": "DRVO"
+          "column_answers": [
+            "GITARA",
+            "KLAVIR",
+            "VIOLINA",
+            "BUBANJ"
+          ],
+          "final_answer": "MUZIČKI INSTRUMENTI"
         }
       }
     ]
@@ -2015,32 +2126,69 @@
     "id": "aso-sr-000004",
     "round_type": "asocijacije",
     "arena_scope": "global",
-    "category": "asocijacije",
+    "category": "prevozna sredstva",
     "difficulty": 2,
     "active": false,
     "payload": {
       "columns": [
         {
+          "id": "A",
           "clues": [
-            "Oblak",
-            "Kiša",
-            "Grom",
-            "Munja"
+            "Volan",
+            "Točkovi",
+            "Put",
+            "Motor"
           ],
-          "answer": "OLUJA"
+          "answer": "AUTOMOBIL"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Šine",
+            "Vagoni",
+            "Stanica",
+            "Lokomotiva"
+          ],
+          "answer": "VOZ"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Paluba",
+            "Luka",
+            "Kapetan",
+            "Talasi"
+          ],
+          "answer": "BROD"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Krila",
+            "Pilot",
+            "Pista",
+            "Let"
+          ],
+          "answer": "AVION"
         }
       ],
-      "final_answer": "OLUJA",
-      "mode": "single_column_seed"
+      "final_answer": "PREVOZNA SREDSTVA",
+      "mode": "four_columns_and_final"
     },
     "translations": [
       {
         "locale": "sr",
-        "prompt": "Pronađi zajedničko rešenje na osnovu četiri traga: Oblak, Kiša, Grom, Munja",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
         "options": [],
         "answer_index": null,
         "extra": {
-          "solution": "OLUJA"
+          "column_answers": [
+            "AUTOMOBIL",
+            "VOZ",
+            "BROD",
+            "AVION"
+          ],
+          "final_answer": "PREVOZNA SREDSTVA"
         }
       }
     ]
@@ -2049,32 +2197,69 @@
     "id": "aso-sr-000005",
     "round_type": "asocijacije",
     "arena_scope": "global",
-    "category": "asocijacije",
+    "category": "čula",
     "difficulty": 2,
     "active": false,
     "payload": {
       "columns": [
         {
+          "id": "A",
           "clues": [
-            "Šine",
-            "Vagon",
-            "Stanica",
-            "Lokomotiva"
+            "Zenica",
+            "Mrežnjača",
+            "Vid",
+            "Kapci"
           ],
-          "answer": "VOZ"
+          "answer": "OKO"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Ušna školjka",
+            "Bubna opna",
+            "Zvuk",
+            "Sluh"
+          ],
+          "answer": "UVO"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Miris",
+            "Nozdrve",
+            "Aroma",
+            "Disanje"
+          ],
+          "answer": "NOS"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Ukus",
+            "Pupoljci",
+            "Slatko",
+            "Gorko"
+          ],
+          "answer": "JEZIK"
         }
       ],
-      "final_answer": "VOZ",
-      "mode": "single_column_seed"
+      "final_answer": "ČULA",
+      "mode": "four_columns_and_final"
     },
     "translations": [
       {
         "locale": "sr",
-        "prompt": "Pronađi zajedničko rešenje na osnovu četiri traga: Šine, Vagon, Stanica, Lokomotiva",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
         "options": [],
         "answer_index": null,
         "extra": {
-          "solution": "VOZ"
+          "column_answers": [
+            "OKO",
+            "UVO",
+            "NOS",
+            "JEZIK"
+          ],
+          "final_answer": "ČULA"
         }
       }
     ]
@@ -2083,32 +2268,69 @@
     "id": "aso-sr-000006",
     "round_type": "asocijacije",
     "arena_scope": "global",
-    "category": "asocijacije",
+    "category": "vremenske pojave",
     "difficulty": 2,
     "active": false,
     "payload": {
       "columns": [
         {
+          "id": "A",
           "clues": [
-            "Platno",
-            "Boja",
-            "Četkica",
-            "Atelje"
+            "Sivi",
+            "Nebo",
+            "Vodena para",
+            "Oblak"
           ],
-          "answer": "SLIKA"
+          "answer": "OBLAK"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Kapljice",
+            "Pljusak",
+            "Kišobran",
+            "Padavine"
+          ],
+          "answer": "KIŠA"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Strujanje vazduha",
+            "Povetarac",
+            "Oluja",
+            "Vetrenjača"
+          ],
+          "answer": "VETAR"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Pahulje",
+            "Zima",
+            "Beli pokrivač",
+            "Ledeni kristali"
+          ],
+          "answer": "SNEG"
         }
       ],
-      "final_answer": "SLIKA",
-      "mode": "single_column_seed"
+      "final_answer": "VREMENSKE POJAVE",
+      "mode": "four_columns_and_final"
     },
     "translations": [
       {
         "locale": "sr",
-        "prompt": "Pronađi zajedničko rešenje na osnovu četiri traga: Platno, Boja, Četkica, Atelje",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
         "options": [],
         "answer_index": null,
         "extra": {
-          "solution": "SLIKA"
+          "column_answers": [
+            "OBLAK",
+            "KIŠA",
+            "VETAR",
+            "SNEG"
+          ],
+          "final_answer": "VREMENSKE POJAVE"
         }
       }
     ]
@@ -2117,32 +2339,69 @@
     "id": "aso-sr-000007",
     "round_type": "asocijacije",
     "arena_scope": "global",
-    "category": "asocijacije",
+    "category": "školski pribor",
     "difficulty": 2,
     "active": false,
     "payload": {
       "columns": [
         {
+          "id": "A",
           "clues": [
-            "Pista",
-            "Krila",
-            "Pilot",
-            "Hangar"
+            "Grafit",
+            "Šiljilo",
+            "Pisanje",
+            "Gumica"
           ],
-          "answer": "AVION"
+          "answer": "OLOVKA"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Listovi",
+            "Korice",
+            "Beleške",
+            "Sveska"
+          ],
+          "answer": "SVESKA"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Centimetri",
+            "Prava linija",
+            "Geometrija",
+            "Merenje"
+          ],
+          "answer": "LENJIR"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Tabla",
+            "Bela ili obojena",
+            "Pisanje po tabli",
+            "Kreda"
+          ],
+          "answer": "KREDA"
         }
       ],
-      "final_answer": "AVION",
-      "mode": "single_column_seed"
+      "final_answer": "ŠKOLSKI PRIBOR",
+      "mode": "four_columns_and_final"
     },
     "translations": [
       {
         "locale": "sr",
-        "prompt": "Pronađi zajedničko rešenje na osnovu četiri traga: Pista, Krila, Pilot, Hangar",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
         "options": [],
         "answer_index": null,
         "extra": {
-          "solution": "AVION"
+          "column_answers": [
+            "OLOVKA",
+            "SVESKA",
+            "LENJIR",
+            "KREDA"
+          ],
+          "final_answer": "ŠKOLSKI PRIBOR"
         }
       }
     ]
@@ -2151,32 +2410,69 @@
     "id": "aso-sr-000008",
     "round_type": "asocijacije",
     "arena_scope": "global",
-    "category": "asocijacije",
+    "category": "sportovi",
     "difficulty": 3,
     "active": false,
     "payload": {
       "columns": [
         {
+          "id": "A",
           "clues": [
-            "Talasi",
-            "Luka",
-            "Paluba",
-            "Kapetan"
+            "Gol",
+            "Lopta",
+            "Jedanaest igrača",
+            "Stadion"
           ],
-          "answer": "BROD"
+          "answer": "FUDBAL"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Koš",
+            "Lopta",
+            "Pet igrača",
+            "Teren"
+          ],
+          "answer": "KOŠARKA"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Reket",
+            "Mreža",
+            "Servis",
+            "Gem"
+          ],
+          "answer": "TENIS"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Mreža",
+            "Lopta",
+            "Servis",
+            "Šest igrača u polju"
+          ],
+          "answer": "ODBOJKA"
         }
       ],
-      "final_answer": "BROD",
-      "mode": "single_column_seed"
+      "final_answer": "SPORTOVI",
+      "mode": "four_columns_and_final"
     },
     "translations": [
       {
         "locale": "sr",
-        "prompt": "Pronađi zajedničko rešenje na osnovu četiri traga: Talasi, Luka, Paluba, Kapetan",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
         "options": [],
         "answer_index": null,
         "extra": {
-          "solution": "BROD"
+          "column_answers": [
+            "FUDBAL",
+            "KOŠARKA",
+            "TENIS",
+            "ODBOJKA"
+          ],
+          "final_answer": "SPORTOVI"
         }
       }
     ]
@@ -2185,32 +2481,69 @@
     "id": "aso-sr-000009",
     "round_type": "asocijacije",
     "arena_scope": "global",
-    "category": "asocijacije",
+    "category": "nameštaj",
     "difficulty": 3,
     "active": false,
     "payload": {
       "columns": [
         {
+          "id": "A",
           "clues": [
-            "Refren",
-            "Strofa",
-            "Ritam",
-            "Melodija"
+            "Ploča",
+            "Noge",
+            "Obrok",
+            "Trpezarija"
           ],
-          "answer": "PESMA"
+          "answer": "STO"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Naslon",
+            "Sedenje",
+            "Četiri noge",
+            "Udobnost"
+          ],
+          "answer": "STOLICA"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Dušek",
+            "Spavanje",
+            "Jastuk",
+            "Spavaća soba"
+          ],
+          "answer": "KREVET"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Odeća",
+            "Fioke",
+            "Vrata",
+            "Ormar"
+          ],
+          "answer": "ORMAN"
         }
       ],
-      "final_answer": "PESMA",
-      "mode": "single_column_seed"
+      "final_answer": "NAMEŠTAJ",
+      "mode": "four_columns_and_final"
     },
     "translations": [
       {
         "locale": "sr",
-        "prompt": "Pronađi zajedničko rešenje na osnovu četiri traga: Refren, Strofa, Ritam, Melodija",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
         "options": [],
         "answer_index": null,
         "extra": {
-          "solution": "PESMA"
+          "column_answers": [
+            "STO",
+            "STOLICA",
+            "KREVET",
+            "ORMAN"
+          ],
+          "final_answer": "NAMEŠTAJ"
         }
       }
     ]
@@ -2219,32 +2552,69 @@
     "id": "aso-sr-000010",
     "round_type": "asocijacije",
     "arena_scope": "global",
-    "category": "asocijacije",
+    "category": "prirodni predeli",
     "difficulty": 3,
     "active": false,
     "payload": {
       "columns": [
         {
+          "id": "A",
           "clues": [
-            "Semafor",
-            "Trotoar",
-            "Kolovoz",
-            "Pešački prelaz"
+            "Tok",
+            "Obala",
+            "Korito",
+            "Ušće"
           ],
-          "answer": "ULICA"
+          "answer": "REKA"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Vrh",
+            "Padina",
+            "Visina",
+            "Planinarenje"
+          ],
+          "answer": "PLANINA"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Drveće",
+            "Staze",
+            "Divlje životinje",
+            "Šuma"
+          ],
+          "answer": "ŠUMA"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Mirna voda",
+            "Obala",
+            "Slatka voda",
+            "Jezero"
+          ],
+          "answer": "JEZERO"
         }
       ],
-      "final_answer": "ULICA",
-      "mode": "single_column_seed"
+      "final_answer": "PRIRODNI PREDELI",
+      "mode": "four_columns_and_final"
     },
     "translations": [
       {
         "locale": "sr",
-        "prompt": "Pronađi zajedničko rešenje na osnovu četiri traga: Semafor, Trotoar, Kolovoz, Pešački prelaz",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
         "options": [],
         "answer_index": null,
         "extra": {
-          "solution": "ULICA"
+          "column_answers": [
+            "REKA",
+            "PLANINA",
+            "ŠUMA",
+            "JEZERO"
+          ],
+          "final_answer": "PRIRODNI PREDELI"
         }
       }
     ]
