@@ -25,9 +25,9 @@ const val=x=>x?.value||'';
 const sr=(r,p)=>latin(r[p+'SrLatn']||r[p+'Sr']||'');
 const en=(r,p)=>r[p+'En']||'';
 const pick=(xs,seed,n)=>[...xs].sort((a,b)=>hash(seed+a).localeCompare(hash(seed+b))).slice(0,n);
-function queryText(){
- const props=Object.keys(PROPS).map(p=>'wd:'+p).join(' ');
- return 'SELECT ?item ?property ?value ?itemSrLatn ?itemSr ?itemEn ?valueSrLatn ?valueSr ?valueEn WHERE {'+
+export function buildQuery(){
+ const props=Object.keys(PROPS).map(p=>'wdt:'+p).join(' ');
+ return 'PREFIX wdt: <http://www.wikidata.org/prop/direct/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT ?item ?property ?value ?itemSrLatn ?itemSr ?itemEn ?valueSrLatn ?valueSr ?valueEn WHERE {'+
  ' VALUES ?property { '+props+' } ?item ?property ?value . FILTER(isIRI(?value))'+
  ' OPTIONAL { ?item rdfs:label ?itemSrLatn FILTER(LANG(?itemSrLatn)="sr-Latn") }'+
  ' OPTIONAL { ?item rdfs:label ?itemSr FILTER(LANG(?itemSr)="sr") }'+
@@ -41,9 +41,10 @@ async function fetchRows(){
  let last;
  for(const endpoint of ENDPOINTS){
   try{
-   const response=await fetch(endpoint+'?query='+encodeURIComponent(queryText()),{headers:{Accept:'application/sparql-results+json','User-Agent':'RuneClashContentBot/1.0 (https://github.com/sirahalic/runeclash1)'},signal:AbortSignal.timeout(180000)});
+   const response=await fetch(endpoint+'?query='+encodeURIComponent(buildQuery()),{headers:{Accept:'application/sparql-results+json','User-Agent':'RuneClashContentBot/1.0 (https://github.com/sirahalic/runeclash1)'},signal:AbortSignal.timeout(180000)});
    if(!response.ok) throw new Error(endpoint+' HTTP '+response.status+' '+(await response.text()).slice(0,400));
    const data=await response.json();
+   if(!data.results?.bindings?.length) throw new Error(endpoint+' je vratio 0 činjenica; proveri SPARQL upit.');
    return data.results.bindings.map(r=>({item:val(r.item),property:qid(val(r.property)),value:val(r.value),itemSrLatn:val(r.itemSrLatn),itemSr:val(r.itemSr),itemEn:val(r.itemEn),valueSrLatn:val(r.valueSrLatn),valueSr:val(r.valueSr),valueEn:val(r.valueEn)}));
   }catch(e){last=e;}
  }
