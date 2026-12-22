@@ -22,8 +22,8 @@ const CYR={'А':'A','Б':'B','В':'V','Г':'G','Д':'D','Ђ':'Đ','Е':'E','Ж':
 const latin=s=>[...String(s||'')].map(c=>CYR[c]??c).join('');
 const qid=u=>String(u).split('/').pop();
 const val=x=>x?.value||'';
-const sr=(r,p)=>latin(r[p+'SrLatn']||r[p+'Sr']||'');
-const en=(r,p)=>r[p+'En']||'';
+const sr=(r,p)=>latin(r[p+'SrLatn']||r[p+'Sr']||r[p+'En']||'');
+const en=(r,p)=>r[p+'En']||latin(r[p+'SrLatn']||r[p+'Sr']||'');
 const pick=(xs,seed,n)=>[...xs].sort((a,b)=>hash(seed+a).localeCompare(hash(seed+b))).slice(0,n);
 export function buildQuery(onlyProperty){
  const props=onlyProperty?'wdt:'+onlyProperty:Object.keys(PROPS).map(p=>'wdt:'+p).join(' ');
@@ -65,9 +65,9 @@ export function validateRows(rows){
   const itemId=qid(r.item),valueId=qid(r.value),is=sr(r,'item'),vs=sr(r,'value'),ie=en(r,'item'),ve=en(r,'value');
   if(!/^Q\d+$/.test(itemId)||!/^Q\d+$/.test(valueId)){reject('neispravan_ID');continue;}
   const key=itemId+'|'+r.property;
-  if(!groups.has(key))groups.set(key,{itemId,property:r.property,values:new Map(),labels:{is,ie}});
+  if(!groups.has(key))groups.set(key,{itemId,property:r.property,values:new Map(),labels:{is,ie},rows:[]});\n  groups.get(key).rows.push(r);
   const group=groups.get(key);
-  group.values.set(valueId,{valueId,valueSr:vs,valueEn:ve});
+  group.values.set(valueId,{valueId,valueSr:vs,valueEn:ve,valueSrNative:!!(r.valueSrLatn||r.valueSr),valueEnNative:!!r.valueEn});
   if(!group.labels.is)group.labels.is=is;
   if(!group.labels.ie)group.labels.ie=ie;
  }
@@ -80,7 +80,7 @@ export function validateRows(rows){
   const key=group.itemId+'|'+group.property;
   if(seen.has(key)){reject('duplikat_činjenice');continue;}
   seen.add(key);
-  facts.push({itemId:group.itemId,valueId:value.valueId,property:group.property,itemSr:is,itemEn:ie,valueSr:value.valueSr,valueEn:value.valueEn});
+  const fallback=[];\n  if(!group.rows.some(r=>r.itemSrLatn||r.itemSr))fallback.push('subject_sr_from_en');\n  if(!group.rows.some(r=>r.itemEn))fallback.push('subject_en_from_sr');\n  if(![...group.values.values()].some(v=>v.valueSrNative))fallback.push('answer_sr_from_en');\n  if(![...group.values.values()].some(v=>v.valueEnNative))fallback.push('answer_en_from_sr');\n  facts.push({itemId:group.itemId,valueId:value.valueId,property:group.property,itemSr:is,itemEn:ie,valueSr:value.valueSr,valueEn:value.valueEn,localizationFallbacks:fallback});
  }
  const byProp=new Map(), nameOwners=new Map(), ambiguous=new Set(), accepted=[];
  for(const f of facts){
@@ -107,7 +107,7 @@ export function generateFromRows(rows,{target=1000,generatedAt=new Date().toISOS
   if(distractors.length<3){qReject.nedovoljno_distraktora=(qReject.nedovoljno_distraktora||0)+1;continue;}
   const opts=[{id:f.valueId,sr:f.valueSr,en:f.valueEn},...distractors].sort((a,b)=>hash(f.itemId+a.id).localeCompare(hash(f.itemId+b.id)));
   const answer=opts.findIndex(x=>x.id===f.valueId), source='https://www.wikidata.org/wiki/'+f.itemId+'#'+f.property;
-  questions.push({id:'wdq-'+f.itemId.toLowerCase()+'-'+f.property.toLowerCase(),round_type:'pitanja',arena_scope:'global',category:m.category,difficulty:2,active:false,review_status:'pending_review',source_name:'Wikidata (CC0)',source_url:source,verified_at:generatedAt,payload:{type:'multiple_choice',correct_answer_id:f.valueId,property_id:f.property,source_fact:{subject_id:f.itemId,value_id:f.valueId,property_id:f.property},automated_checks:['jedna_vrednost_za_svojstvo','četiri_jedinstvene_opcije','tri_distraktora_iz_istog_svojstva']},translations:[{locale:'sr',prompt:m.qs.replace('{item}',f.itemSr),options:opts.map(x=>x.sr),answer_index:answer,extra:{correct_answer:f.valueSr}},{locale:'en',prompt:m.qe.replace('{item}',f.itemEn),options:opts.map(x=>x.en),answer_index:answer,extra:{correct_answer:f.valueEn}}]});
+  questions.push({id:'wdq-'+f.itemId.toLowerCase()+'-'+f.property.toLowerCase(),round_type:'pitanja',arena_scope:'global',category:m.category,difficulty:2,active:false,review_status:'pending_review',source_name:'Wikidata (CC0)',source_url:source,verified_at:generatedAt,payload:{type:'multiple_choice',correct_answer_id:f.valueId,property_id:f.property,source_fact:{subject_id:f.itemId,value_id:f.valueId,property_id:f.property},needs_localization_review:f.localizationFallbacks.length>0,localization_fallbacks:f.localizationFallbacks,automated_checks:['jedna_vrednost_za_svojstvo','četiri_jedinstvene_opcije','tri_distraktora_iz_istog_svojstva']},translations:[{locale:'sr',prompt:m.qs.replace('{item}',f.itemSr),options:opts.map(x=>x.sr),answer_index:answer,extra:{correct_answer:f.valueSr}},{locale:'en',prompt:m.qe.replace('{item}',f.itemEn),options:opts.map(x=>x.en),answer_index:answer,extra:{correct_answer:f.valueEn}}]});
  }
  const usedFacts=new Set(questions.map(t=>t.payload.source_fact.subject_id+'|'+t.payload.source_fact.property_id));
  const groups=[],usedPairFacts=new Set();
@@ -130,7 +130,7 @@ export function generateFromRows(rows,{target=1000,generatedAt=new Date().toISOS
  const pairs=groups.slice(0,ptarget).map(g=>{
   const m=PROPS[g.property]||{category:'opste',sr:'različite oblasti',en:'mixed topics'},src=g.pairs.map(f=>({subject_id:f.itemId,value_id:f.valueId,property_id:f.property,source_url:'https://www.wikidata.org/wiki/'+f.itemId+'#'+f.property}));
   const id='wdp-'+hash(g.property+'|'+g.pairs.map(f=>f.itemId+'='+f.valueId).join('|')).slice(0,16);
-  return {id,round_type:'spojnice',arena_scope:'global',category:m.category,difficulty:3,active:false,review_status:'pending_review',source_name:'Wikidata (CC0)',source_url:src[0].source_url,verified_at:generatedAt,payload:{type:'matching_pairs',pairs:g.pairs.map(f=>({left_id:f.itemId,right_id:f.valueId,left:f.itemSr,right:f.valueSr})),source_facts:src,automated_checks:['osam_parova','jedinstvene_leve_i_desne_stavke','jedna_vrednost_za_svojstvo']},translations:[{locale:'sr',prompt:'Poveži svih 8 pojmova sa odgovarajućim parovima ('+m.sr+').',options:[],answer_index:null,extra:{pairs:g.pairs.map(f=>({left:f.itemSr,right:f.valueSr}))}},{locale:'en',prompt:'Match all 8 terms with their corresponding pairs ('+m.en+').',options:[],answer_index:null,extra:{pairs:g.pairs.map(f=>({left:f.itemEn,right:f.valueEn}))}}]};
+  return {id,round_type:'spojnice',arena_scope:'global',category:m.category,difficulty:3,active:false,review_status:'pending_review',source_name:'Wikidata (CC0)',source_url:src[0].source_url,verified_at:generatedAt,payload:{type:'matching_pairs',pairs:g.pairs.map(f=>({left_id:f.itemId,right_id:f.valueId,left:f.itemSr,right:f.valueSr})),source_facts:src,needs_localization_review:g.pairs.some(f=>f.localizationFallbacks.length>0),localization_fallbacks:g.pairs.flatMap(f=>f.localizationFallbacks),automated_checks:['osam_parova','jedinstvene_leve_i_desne_stavke','jedna_vrednost_za_svojstvo']},translations:[{locale:'sr',prompt:'Poveži svih 8 pojmova sa odgovarajućim parovima ('+m.sr+').',options:[],answer_index:null,extra:{pairs:g.pairs.map(f=>({left:f.itemSr,right:f.valueSr}))}},{locale:'en',prompt:'Match all 8 terms with their corresponding pairs ('+m.en+').',options:[],answer_index:null,extra:{pairs:g.pairs.map(f=>({left:f.itemEn,right:f.valueEn}))}}]};
  });
  const all=[...questions,...pairs], ids=new Set(), hashes=new Set(), unique=[];
  for(const t of all){
@@ -142,7 +142,7 @@ export function generateFromRows(rows,{target=1000,generatedAt=new Date().toISOS
  const rejected={...checked.rejected};
  for(const [k,v] of Object.entries(qReject))rejected[k]=(rejected[k]||0)+v;
  const shuffled=[...unique].sort(()=>Math.random()-.5).slice(0,50);
- const report={generated_at:generatedAt,source:'Wikidata structured data',license:'CC0',target,targets:{questions:qtarget,spojnice:ptarget},fetched_rows:rows.length,accepted_facts:checked.facts.length,available_pair_boards:groups.length,generated,rejected_by_reason:rejected,rejected_total:Object.values(rejected).reduce((a,b)=>a+b,0),shortfall:Math.max(0,target-unique.length),sample_50:shuffled};
+ const report={generated_at:generatedAt,source:'Wikidata structured data',license:'CC0',target,targets:{questions:qtarget,spojnice:ptarget},fetched_rows:rows.length,accepted_facts:checked.facts.length,available_pair_boards:groups.length,generated,rejected_by_reason:rejected,rejected_total:Object.values(rejected).reduce((a,b)=>a+b,0),tasks_needing_localization:unique.filter(t=>t.payload.needs_localization_review).length,shortfall:Math.max(0,target-unique.length),sample_50:shuffled};
  return {tasks:unique,report};
 }
 function markdown(r){
