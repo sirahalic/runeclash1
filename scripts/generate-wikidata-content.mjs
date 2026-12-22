@@ -17,7 +17,7 @@ const PROPS={
  P740:{category:'istorija',sr:'mesto osnivanja',en:'location of formation',qs:'Gde je osnovana/ustanovljena organizacija „{item}“?',qe:'Where was “{item}” founded?'}
 };
 const hash=s=>createHash('sha256').update(String(s)).digest('hex');
-const norm=s=>String(s??'').normalize('NFKC').toLocaleLowerCase('sr').replace(/[^\\p{L}\\p{N}]+/gu,' ').trim();
+const norm=s=>String(s??'').normalize('NFKC').toLocaleLowerCase('sr').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const CYR={'А':'A','Б':'B','В':'V','Г':'G','Д':'D','Ђ':'Đ','Е':'E','Ж':'Ž','З':'Z','И':'I','Ј':'J','К':'K','Л':'L','Љ':'Lj','М':'M','Н':'N','Њ':'Nj','О':'O','П':'P','Р':'R','С':'S','Т':'T','Ћ':'Ć','У':'U','Ф':'F','Х':'H','Ц':'C','Ч':'Č','Џ':'Dž','Ш':'Š','а':'a','б':'b','в':'v','г':'g','д':'d','ђ':'đ','е':'e','ж':'ž','з':'z','и':'i','ј':'j','к':'k','л':'l','љ':'lj','м':'m','н':'n','њ':'nj','о':'o','п':'p','р':'r','с':'s','т':'t','ћ':'ć','у':'u','ф':'f','х':'h','ц':'c','ч':'č','џ':'dž','ш':'š'};
 const latin=s=>[...String(s||'')].map(c=>CYR[c]??c).join('');
 const qid=u=>String(u).split('/').pop();
@@ -74,9 +74,19 @@ export function validateRows(rows){
   seen.add(key);
   facts.push({itemId:group.itemId,valueId:value.valueId,property:group.property,itemSr:is,itemEn:ie,valueSr:value.valueSr,valueEn:value.valueEn});
  }
- const byProp=new Map();
- for(const f of facts){if(!byProp.has(f.property))byProp.set(f.property,[]);byProp.get(f.property).push(f);}
- return {facts,byProp,rejected};
+ const byProp=new Map(), nameOwners=new Map(), ambiguous=new Set(), accepted=[];
+ for(const f of facts){
+  const key=f.property+'|'+norm(f.itemSr)+'|'+norm(f.itemEn);
+  if(nameOwners.has(key)&&nameOwners.get(key)!==f.itemId)ambiguous.add(key);
+  else nameOwners.set(key,f.itemId);
+ }
+ for(const f of facts){
+  const key=f.property+'|'+norm(f.itemSr)+'|'+norm(f.itemEn);
+  if(ambiguous.has(key)){reject('dvosmislen_naziv_stavke');continue;}
+  if(!byProp.has(f.property))byProp.set(f.property,[]);
+  byProp.get(f.property).push(f);accepted.push(f);
+ }
+ return {facts:accepted,byProp,rejected};
 }
 export function generateFromRows(rows,{target=1000,generatedAt=new Date().toISOString()}={}){
  const checked=validateRows(rows), qtarget=Math.floor(target/2), ptarget=target-qtarget;
@@ -84,16 +94,17 @@ export function generateFromRows(rows,{target=1000,generatedAt=new Date().toISOS
  const ordered=[...checked.facts].sort((a,b)=>hash(a.itemId+a.property).localeCompare(hash(b.itemId+b.property)));
  for(const f of ordered){
   if(questions.length>=qtarget)break;
-  const m=PROPS[f.property], pool=[...new Map((checked.byProp.get(f.property)||[]).filter(x=>x.valueId!==f.valueId).map(x=>[x.valueId,{id:x.valueId,sr:x.valueSr,en:x.valueEn}])).values()];
+  const m=PROPS[f.property], pool=[...new Map((checked.byProp.get(f.property)||[]).filter(x=>x.valueId!==f.valueId).map(x=>[norm(x.valueSr)+'|'+norm(x.valueEn),{id:x.valueId,sr:x.valueSr,en:x.valueEn}])).values()];
   const distractors=pick(pool.filter(x=>norm(x.sr)!==norm(f.valueSr)&&norm(x.en)!==norm(f.valueEn)),f.itemId+f.property,3);
   if(distractors.length<3){qReject.nedovoljno_distraktora=(qReject.nedovoljno_distraktora||0)+1;continue;}
   const opts=[{id:f.valueId,sr:f.valueSr,en:f.valueEn},...distractors].sort((a,b)=>hash(f.itemId+a.id).localeCompare(hash(f.itemId+b.id)));
   const answer=opts.findIndex(x=>x.id===f.valueId), source='https://www.wikidata.org/wiki/'+f.itemId+'#'+f.property;
   questions.push({id:'wdq-'+f.itemId.toLowerCase()+'-'+f.property.toLowerCase(),round_type:'pitanja',arena_scope:'global',category:m.category,difficulty:2,active:false,review_status:'pending_review',source_name:'Wikidata (CC0)',source_url:source,verified_at:generatedAt,payload:{type:'multiple_choice',correct_answer_id:f.valueId,property_id:f.property,source_fact:{subject_id:f.itemId,value_id:f.valueId,property_id:f.property},automated_checks:['jedna_vrednost_za_svojstvo','četiri_jedinstvene_opcije','tri_distraktora_iz_istog_svojstva']},translations:[{locale:'sr',prompt:m.qs.replace('{item}',f.itemSr),options:opts.map(x=>x.sr),answer_index:answer,extra:{correct_answer:f.valueSr}},{locale:'en',prompt:m.qe.replace('{item}',f.itemEn),options:opts.map(x=>x.en),answer_index:answer,extra:{correct_answer:f.valueEn}}]});
  }
+ const usedFacts=new Set(questions.map(t=>t.payload.source_fact.subject_id+'|'+t.payload.source_fact.property_id));
  const groups=[];
  for(const [property,fs] of checked.byProp){
-  const sorted=[...fs].sort((a,b)=>hash(property+a.itemId).localeCompare(hash(property+b.itemId)));
+  const sorted=fs.filter(f=>!usedFacts.has(f.itemId+'|'+f.property)).sort((a,b)=>hash(property+a.itemId).localeCompare(hash(property+b.itemId)));
   let chunk=[];
   for(const f of sorted){
    if(chunk.some(x=>[x.itemSr,x.valueSr,x.itemEn,x.valueEn].some((v,i)=>norm(v)===norm([f.itemSr,f.valueSr,f.itemEn,f.valueEn][i]))))continue;
