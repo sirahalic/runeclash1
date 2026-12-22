@@ -85,7 +85,7 @@ function quizGame(){
   document.querySelectorAll('[data-answer]').forEach(btn=>btn.onclick=()=>{
    if(answered||btn.disabled)return;
    if(+btn.dataset.answer===q[2])settle('you','Tačno! Ti si prvi odgovorio — +3 boda.');
-   else {userPoints-=3;btn.disabled=true;btn.classList.add('wrong');$('#quizYou').textContent=userPoints;$('#quizStatus').textContent='Netačno! −3 boda. Možeš ponovo da pokušaš dok traje vreme.'}
+   else {userPoints-=3;document.querySelectorAll('[data-answer]').forEach(x=>{x.disabled=true;if(+x.dataset.answer===q[2])x.classList.add('correct')});btn.classList.add('wrong');$('#quizYou').textContent=userPoints;$('#quizStatus').textContent='Netačno! −3 boda. Odgovor je zaključan — ne možeš ponovo da biraš. Čeka se RuneBot ili istek vremena.'}
   });
   botTimer=setTimeout(()=>settle('bot','RuneBot je prvi tačno odgovorio — njemu +3 boda.'),botDelay);
   questionTimer=setInterval(()=>{left--;const clock=$('#quizClock');if(clock)clock.textContent=left+' s';if(left<=0)settle('none','Vreme je isteklo. Nema dodatnih bodova.')},1000);
