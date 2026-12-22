@@ -22,13 +22,18 @@ const CYR={'А':'A','Б':'B','В':'V','Г':'G','Д':'D','Ђ':'Đ','Е':'E','Ж':
 const latin=s=>[...String(s||'')].map(c=>CYR[c]??c).join('');
 const qid=u=>String(u).split('/').pop();
 const val=x=>x?.value||'';
-const sr=(r,p)=>latin(r[p+'SrLatn']||r[p+'Sr']||r[p+'En']||'');
-const en=(r,p)=>r[p+'En']||latin(r[p+'SrLatn']||r[p+'Sr']||'');
+const sr=(r,p)=>latin(r[p+'SrLatn']||r[p+'Sr']||'');
+const en=(r,p)=>r[p+'En']||'';
 const pick=(xs,seed,n)=>[...xs].sort((a,b)=>hash(seed+a).localeCompare(hash(seed+b))).slice(0,n);
 export function buildQuery(onlyProperty){
  const props=onlyProperty?'wdt:'+onlyProperty:Object.keys(PROPS).map(p=>'wdt:'+p).join(' ');
  return 'PREFIX wdt: <http://www.wikidata.org/prop/direct/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT ?item ?property ?value ?itemSrLatn ?itemSr ?itemEn ?valueSrLatn ?valueSr ?valueEn WHERE {'+
  ' VALUES ?property { '+props+' } ?item ?property ?value . FILTER(isIRI(?value))'+
+ ' FILTER(?property != wdt:P36 || EXISTS { ?item wdt:P31/wdt:P279* wd:Q6256 })'+
+ ' FILTER(?property != wdt:P159 || EXISTS { ?item wdt:P31/wdt:P279* wd:Q43229 })'+
+ ' FILTER(?property != wdt:P19 || EXISTS { ?item wdt:P31/wdt:P279* wd:Q5 })'+
+ ' FILTER(?property != wdt:P178 || EXISTS { ?item wdt:P31/wdt:P279* wd:Q7397 })'+
+ ' FILTER(?property != wdt:P30 || ?value IN (wd:Q2,wd:Q15,wd:Q18,wd:Q46,wd:Q48,wd:Q49,wd:Q51))'+
  ' OPTIONAL { ?item rdfs:label ?itemSrLatn FILTER(LANG(?itemSrLatn)="sr-Latn") }'+
  ' OPTIONAL { ?item rdfs:label ?itemSr FILTER(LANG(?itemSr)="sr") }'+
  ' OPTIONAL { ?item rdfs:label ?itemEn FILTER(LANG(?itemEn)="en") }'+
@@ -76,16 +81,14 @@ export function validateRows(rows){
  for(const group of groups.values()){
   if(group.values.size!==1){reject('više_vrednosti_za_isto_svojstvo');continue;}
   const value=[...group.values.values()][0], is=group.labels.is,ie=group.labels.ie;
-  if(!is||!ie||!value.valueSr||!value.valueEn){reject('nedostaje_dvojezični_naziv');continue;}
+  if(!is||!ie||!value.valueSr||!value.valueEn){reject('nedostaje_prirodan_naziv_na_srpskom_i_engleskom');continue;}
+  if([is,ie,value.valueSr,value.valueEn].some(x=>x.length>90||/[\\uFFFD\\u200B-\\u200F]/u.test(x)||/^Q\\d+$/u.test(x))){reject('neispravan_ili_predug_naziv');continue;}
+  if([is,ie,value.valueSr,value.valueEn].some(x=>/^(unknown|unnamed|no name|nepoznato|bez naziva)$/iu.test(x))){reject('generički_naziv');continue;}
   if(norm(is)===norm(value.valueSr)||norm(ie)===norm(value.valueEn)){reject('naziv_stavke_isti_kao_odgovor');continue;}
   const key=group.itemId+'|'+group.property;
   if(seen.has(key)){reject('duplikat_činjenice');continue;}
   seen.add(key);
   const fallback=[];
-  if(!group.rows.some(r=>r.itemSrLatn||r.itemSr))fallback.push('subject_sr_from_en');
-  if(!group.rows.some(r=>r.itemEn))fallback.push('subject_en_from_sr');
-  if(![...group.values.values()].some(v=>v.valueSrNative))fallback.push('answer_sr_from_en');
-  if(![...group.values.values()].some(v=>v.valueEnNative))fallback.push('answer_en_from_sr');
   facts.push({itemId:group.itemId,valueId:value.valueId,property:group.property,itemSr:is,itemEn:ie,valueSr:value.valueSr,valueEn:value.valueEn,localizationFallbacks:fallback});
  }
  const byProp=new Map(), nameOwners=new Map(), ambiguous=new Set(), accepted=[];
@@ -108,7 +111,7 @@ export function generateFromRows(rows,{target=1000,generatedAt=new Date().toISOS
  const ordered=[...checked.facts].sort((a,b)=>hash(a.itemId+a.property).localeCompare(hash(b.itemId+b.property)));
  for(const f of ordered){
   if(questions.length>=qtarget)break;
-  const m=PROPS[f.property], pool=[...new Map((checked.byProp.get(f.property)||[]).filter(x=>x.valueId!==f.valueId).map(x=>[norm(x.valueSr)+'|'+norm(x.valueEn),{id:x.valueId,sr:x.valueSr,en:x.valueEn}])).values()];
+  const m=PROPS[f.property], pool=[...new Map((checked.byProp.get(f.property)||[]).filter(x=>x.valueId!==f.valueId&&!/^Q\\d+$/u.test(x.valueSr)&&!/^(unknown|unnamed|no name)$/iu.test(x.valueSr)).map(x=>[norm(x.valueSr)+'|'+norm(x.valueEn),{id:x.valueId,sr:x.valueSr,en:x.valueEn}])).values()];
   const distractors=pick(pool.filter(x=>norm(x.sr)!==norm(f.valueSr)&&norm(x.en)!==norm(f.valueEn)),f.itemId+f.property,3);
   if(distractors.length<3){qReject.nedovoljno_distraktora=(qReject.nedovoljno_distraktora||0)+1;continue;}
   const opts=[{id:f.valueId,sr:f.valueSr,en:f.valueEn},...distractors].sort((a,b)=>hash(f.itemId+a.id).localeCompare(hash(f.itemId+b.id)));
