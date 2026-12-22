@@ -1,0 +1,26 @@
+[
+  {
+    "id": "pitanja-sr-000001",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "geografija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Naziv pouzdanog izvora",
+    "source_url": "https://primer.rs/izvor",
+    "verified_at": "2026-12-23T00:00:00Z",
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Kanbera"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je glavni grad Australije?",
+        "options": ["Sidnej", "Melburn", "Kanbera", "Pert"],
+        "answer_index": 2,
+        "extra": {}
+      }
+    ]
+  }
+]
