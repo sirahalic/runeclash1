@@ -98,11 +98,12 @@ function quizGame(){
  show();
 }
 function associationGame(){
- state.assoc={done:[],revealed:assoc.map(()=>[]),points:0,active:null,finalSolved:false};
+ const board=assoc.map(col=>({...col,clues:shuffle(col.clues)}));
+ state.assoc={done:[],revealed:board.map(()=>[]),points:0,active:null,finalSolved:false};
  const letters=['A','B','C','D'];
  const draw=()=>{
   const s=state.assoc;
-  $('#assocBoard').innerHTML=assoc.map((col,i)=>{
+  $('#assocBoard').innerHTML=board.map((col,i)=>{
    const opened=s.revealed[i],solved=s.done.includes(i);
    return '<section class="assoccol" style="padding:11px"><div class="row"><b style="font-size:17px;color:var(--gold)">KOLONA '+letters[i]+'</b><span class="badge">'+(solved?'REŠENO':opened.length+'/4 OTKRIVENO')+'</span></div>'+
     col.clues.map((cl,j)=>'<button class="wide choice" style="margin-top:7px;min-height:43px;text-align:left;background:'+(opened.includes(j)?'#29475a':'#192d3b')+';border-color:'+(opened.includes(j)?'var(--cyan)':'var(--line)')+'" data-reveal="'+i+'-'+j+'" '+(solved||opened.includes(j)?'disabled':'')+'>'+(opened.includes(j)?(j+1)+'. '+cl:(j+1)+'.  ▰ ▰ ▰ ▰')+'</button>').join('')+
@@ -114,7 +115,7 @@ function associationGame(){
   });
   document.querySelectorAll('[data-solve]').forEach(btn=>btn.onclick=()=>{
    const i=+btn.dataset.solve;if(s.done.includes(i))return;
-   const col=assoc[i];s.active=i;
+   const col=board[i];s.active=i;
    $('#assocPick').innerHTML='<div class="divider"></div><h3>Rešenje kolone '+letters[i]+'</h3><p class="muted tiny">Izaberi odgovor. Što manje tragova otkriješ, više poena osvajaš.</p><div class="answergrid">'+shuffle(col.opts).map(v=>'<button class="answer" data-col-answer="'+v+'">'+v+'</button>').join('')+'</div>';
    document.querySelectorAll('[data-col-answer]').forEach(x=>x.onclick=()=>{
     if(x.dataset.colAnswer===col.answer){
