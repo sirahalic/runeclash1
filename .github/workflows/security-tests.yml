@@ -1,0 +1,25 @@
+name: Security tests
+
+on:
+  push:
+    branches: [main, "security/**"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  security-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm run test:security
+        env:
+          SUPABASE_URL: ${{ secrets.RC_TEST_SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.RC_TEST_SUPABASE_ANON_KEY }}
+          RC_TEST_PLAYER_A_JWT: ${{ secrets.RC_TEST_PLAYER_A_JWT }}
+          RC_TEST_OUTSIDER_JWT: ${{ secrets.RC_TEST_OUTSIDER_JWT }}
+          RC_TEST_MATCH_ID: ${{ secrets.RC_TEST_MATCH_ID }}
+          RC_TEST_ROUND_ID: ${{ secrets.RC_TEST_ROUND_ID }}
+          RC_TEST_SECRET_ANSWER: ${{ secrets.RC_TEST_SECRET_ANSWER }}
