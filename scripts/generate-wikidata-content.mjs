@@ -28,7 +28,7 @@ const pick=(xs,seed,n)=>[...xs].sort((a,b)=>hash(seed+a).localeCompare(hash(seed
 function queryText(){
  const props=Object.keys(PROPS).map(p=>'wd:'+p).join(' ');
  return 'SELECT ?item ?property ?value ?itemSrLatn ?itemSr ?itemEn ?valueSrLatn ?valueSr ?valueEn WHERE {'+
- ' { SELECT ?item ?property (SAMPLE(?candidate) AS ?value) WHERE { VALUES ?property { '+props+' } ?item ?property ?candidate . FILTER(isIRI(?candidate)) } GROUP BY ?item ?property HAVING(COUNT(DISTINCT ?candidate)=1) }'+
+ ' VALUES ?property { '+props+' } ?item ?property ?value . FILTER(isIRI(?value))'+
  ' OPTIONAL { ?item rdfs:label ?itemSrLatn FILTER(LANG(?itemSrLatn)="sr-Latn") }'+
  ' OPTIONAL { ?item rdfs:label ?itemSr FILTER(LANG(?itemSr)="sr") }'+
  ' OPTIONAL { ?item rdfs:label ?itemEn FILTER(LANG(?itemEn)="en") }'+
@@ -50,21 +50,33 @@ async function fetchRows(){
  throw last||new Error('Wikidata endpoint nije dostupan');
 }
 export function validateRows(rows){
- const rejected={}, facts=new Map();
+ const rejected={}, groups=new Map();
  const reject=k=>rejected[k]=(rejected[k]||0)+1;
  for(const r of rows){
   if(!PROPS[r.property]){reject('nepodržano_svojstvo');continue;}
   const itemId=qid(r.item),valueId=qid(r.value),is=sr(r,'item'),vs=sr(r,'value'),ie=en(r,'item'),ve=en(r,'value');
   if(!/^Q\\d+$/.test(itemId)||!/^Q\\d+$/.test(valueId)){reject('neispravan_ID');continue;}
-  if(!is||!ie||!vs||!ve){reject('nedostaje_dvojezični_naziv');continue;}
-  if(norm(is)===norm(vs)||norm(ie)===norm(ve)){reject('naziv_stavke_isti_kao_odgovor');continue;}
-  const key=itemId+'|'+r.property, old=facts.get(key);
-  if(old&&old.valueId!==valueId){facts.delete(key);reject('više_vrednosti_za_isto_svojstvo');continue;}
-  if(!old)facts.set(key,{itemId,valueId,property:r.property,itemSr:is,itemEn:ie,valueSr:vs,valueEn:ve});
+  const key=itemId+'|'+r.property;
+  if(!groups.has(key))groups.set(key,{itemId,property:r.property,values:new Map(),labels:{is,ie}});
+  const group=groups.get(key);
+  group.values.set(valueId,{valueId,valueSr:vs,valueEn:ve});
+  if(!group.labels.is)group.labels.is=is;
+  if(!group.labels.ie)group.labels.ie=ie;
  }
- const list=[...facts.values()], byProp=new Map();
- for(const f of list){if(!byProp.has(f.property))byProp.set(f.property,[]);byProp.get(f.property).push(f);}
- return {facts:list,byProp,rejected};
+ const facts=[],seen=new Set();
+ for(const group of groups.values()){
+  if(group.values.size!==1){reject('više_vrednosti_za_isto_svojstvo');continue;}
+  const value=[...group.values.values()][0], is=group.labels.is,ie=group.labels.ie;
+  if(!is||!ie||!value.valueSr||!value.valueEn){reject('nedostaje_dvojezični_naziv');continue;}
+  if(norm(is)===norm(value.valueSr)||norm(ie)===norm(value.valueEn)){reject('naziv_stavke_isti_kao_odgovor');continue;}
+  const key=group.itemId+'|'+group.property;
+  if(seen.has(key)){reject('duplikat_činjenice');continue;}
+  seen.add(key);
+  facts.push({itemId:group.itemId,valueId:value.valueId,property:group.property,itemSr:is,itemEn:ie,valueSr:value.valueSr,valueEn:value.valueEn});
+ }
+ const byProp=new Map();
+ for(const f of facts){if(!byProp.has(f.property))byProp.set(f.property,[]);byProp.get(f.property).push(f);}
+ return {facts,byProp,rejected};
 }
 export function generateFromRows(rows,{target=1000,generatedAt=new Date().toISOString()}={}){
  const checked=validateRows(rows), qtarget=Math.floor(target/2), ptarget=target-qtarget;
