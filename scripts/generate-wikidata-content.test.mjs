@@ -37,3 +37,17 @@ test('SPARQL query koristi direktne Wikidata property URI-jeve',()=>{
  assert.match(q,/wdt:P36/);
  assert.ok(q.includes('FILTER(isIRI(?value))'));
 });
+
+test('ne prevodi engleski naziv kao da je srpski',()=>{
+ const r=generateFromRows([row('Q980','P17','Q981','','City','', 'Country')],{target:2});
+ assert.equal(r.tasks.length,0);
+ assert.equal(r.report.rejected_by_reason['nedostaje_prirodan_naziv_na_srpskom_i_engleskom'],1);
+});
+test('ne koristi široko administrativno svojstvo P131 i ograničava tipove entiteta',()=>{
+ const q=buildQuery();
+ assert.doesNotMatch(q,/wdt:P131/);
+ assert.match(q,/wd:Q6256/);
+ assert.match(q,/wd:Q43229/);
+ assert.match(q,/wd:Q5/);
+ assert.match(q,/wd:Q7397/);
+});
