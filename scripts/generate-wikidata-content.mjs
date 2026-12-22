@@ -65,7 +65,8 @@ export function validateRows(rows){
   const itemId=qid(r.item),valueId=qid(r.value),is=sr(r,'item'),vs=sr(r,'value'),ie=en(r,'item'),ve=en(r,'value');
   if(!/^Q\d+$/.test(itemId)||!/^Q\d+$/.test(valueId)){reject('neispravan_ID');continue;}
   const key=itemId+'|'+r.property;
-  if(!groups.has(key))groups.set(key,{itemId,property:r.property,values:new Map(),labels:{is,ie},rows:[]});\n  groups.get(key).rows.push(r);
+  if(!groups.has(key))groups.set(key,{itemId,property:r.property,values:new Map(),labels:{is,ie},rows:[]});
+  groups.get(key).rows.push(r);
   const group=groups.get(key);
   group.values.set(valueId,{valueId,valueSr:vs,valueEn:ve,valueSrNative:!!(r.valueSrLatn||r.valueSr),valueEnNative:!!r.valueEn});
   if(!group.labels.is)group.labels.is=is;
@@ -80,7 +81,12 @@ export function validateRows(rows){
   const key=group.itemId+'|'+group.property;
   if(seen.has(key)){reject('duplikat_činjenice');continue;}
   seen.add(key);
-  const fallback=[];\n  if(!group.rows.some(r=>r.itemSrLatn||r.itemSr))fallback.push('subject_sr_from_en');\n  if(!group.rows.some(r=>r.itemEn))fallback.push('subject_en_from_sr');\n  if(![...group.values.values()].some(v=>v.valueSrNative))fallback.push('answer_sr_from_en');\n  if(![...group.values.values()].some(v=>v.valueEnNative))fallback.push('answer_en_from_sr');\n  facts.push({itemId:group.itemId,valueId:value.valueId,property:group.property,itemSr:is,itemEn:ie,valueSr:value.valueSr,valueEn:value.valueEn,localizationFallbacks:fallback});
+  const fallback=[];
+  if(!group.rows.some(r=>r.itemSrLatn||r.itemSr))fallback.push('subject_sr_from_en');
+  if(!group.rows.some(r=>r.itemEn))fallback.push('subject_en_from_sr');
+  if(![...group.values.values()].some(v=>v.valueSrNative))fallback.push('answer_sr_from_en');
+  if(![...group.values.values()].some(v=>v.valueEnNative))fallback.push('answer_en_from_sr');
+  facts.push({itemId:group.itemId,valueId:value.valueId,property:group.property,itemSr:is,itemEn:ie,valueSr:value.valueSr,valueEn:value.valueEn,localizationFallbacks:fallback});
  }
  const byProp=new Map(), nameOwners=new Map(), ambiguous=new Set(), accepted=[];
  for(const f of facts){
