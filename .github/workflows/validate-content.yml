@@ -1,0 +1,26 @@
+name: Validate content bank
+
+on:
+  push:
+    paths:
+      - 'supabase/seeds/**.json'
+      - 'scripts/validate-content.mjs'
+      - 'package.json'
+      - '.github/workflows/validate-content.yml'
+  pull_request:
+    paths:
+      - 'supabase/seeds/**.json'
+      - 'scripts/validate-content.mjs'
+      - 'package.json'
+      - '.github/workflows/validate-content.yml'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate all seed batches
+        run: npm run validate:content -- $(find supabase/seeds -maxdepth 1 -name 'batch-*.json' -type f | sort)
