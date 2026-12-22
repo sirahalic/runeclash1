@@ -25,8 +25,8 @@ const val=x=>x?.value||'';
 const sr=(r,p)=>latin(r[p+'SrLatn']||r[p+'Sr']||'');
 const en=(r,p)=>r[p+'En']||'';
 const pick=(xs,seed,n)=>[...xs].sort((a,b)=>hash(seed+a).localeCompare(hash(seed+b))).slice(0,n);
-export function buildQuery(){
- const props=Object.keys(PROPS).map(p=>'wdt:'+p).join(' ');
+export function buildQuery(onlyProperty){
+ const props=onlyProperty?'wdt:'+onlyProperty:Object.keys(PROPS).map(p=>'wdt:'+p).join(' ');
  return 'PREFIX wdt: <http://www.wikidata.org/prop/direct/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT ?item ?property ?value ?itemSrLatn ?itemSr ?itemEn ?valueSrLatn ?valueSr ?valueEn WHERE {'+
  ' VALUES ?property { '+props+' } ?item ?property ?value . FILTER(isIRI(?value))'+
  ' OPTIONAL { ?item rdfs:label ?itemSrLatn FILTER(LANG(?itemSrLatn)="sr-Latn") }'+
@@ -35,20 +35,27 @@ export function buildQuery(){
  ' OPTIONAL { ?value rdfs:label ?valueSrLatn FILTER(LANG(?valueSrLatn)="sr-Latn") }'+
  ' OPTIONAL { ?value rdfs:label ?valueSr FILTER(LANG(?valueSr)="sr") }'+
  ' OPTIONAL { ?value rdfs:label ?valueEn FILTER(LANG(?valueEn)="en") }'+
- ' } LIMIT 30000';
+ ' } LIMIT 6000';
 }
 async function fetchRows(){
- let last;
- for(const endpoint of ENDPOINTS){
-  try{
-   const response=await fetch(endpoint+'?query='+encodeURIComponent(buildQuery()),{headers:{Accept:'application/sparql-results+json','User-Agent':'RuneClashContentBot/1.0 (https://github.com/sirahalic/runeclash1)'},signal:AbortSignal.timeout(180000)});
-   if(!response.ok) throw new Error(endpoint+' HTTP '+response.status+' '+(await response.text()).slice(0,400));
-   const data=await response.json();
-   if(!data.results?.bindings?.length) throw new Error(endpoint+' je vratio 0 činjenica; proveri SPARQL upit.');
-   return data.results.bindings.map(r=>({item:val(r.item),property:qid(val(r.property)),value:val(r.value),itemSrLatn:val(r.itemSrLatn),itemSr:val(r.itemSr),itemEn:val(r.itemEn),valueSrLatn:val(r.valueSrLatn),valueSr:val(r.valueSr),valueEn:val(r.valueEn)}));
-  }catch(e){last=e;}
+ const all=[];
+ for(const property of Object.keys(PROPS)){
+  let rows=null,last;
+  for(const endpoint of ENDPOINTS){
+   try{
+    const response=await fetch(endpoint+'?query='+encodeURIComponent(buildQuery(property)),{headers:{Accept:'application/sparql-results+json','User-Agent':'RuneClashContentBot/1.0 (https://github.com/sirahalic/runeclash1)'},signal:AbortSignal.timeout(180000)});
+    if(!response.ok)throw new Error(endpoint+' HTTP '+response.status+' '+(await response.text()).slice(0,300));
+    const data=await response.json();
+    rows=(data.results?.bindings||[]).map(r=>({item:val(r.item),property:qid(val(r.property)),value:val(r.value),itemSrLatn:val(r.itemSrLatn),itemSr:val(r.itemSr),itemEn:val(r.itemEn),valueSrLatn:val(r.valueSrLatn),valueSr:val(r.valueSr),valueEn:val(r.valueEn)}));
+    break;
+   }catch(e){last=e;}
+  }
+  if(rows)all.push(...rows);
+  else console.error('PROPERTY_QUERY_FAILED',property,String(last));
+  await new Promise(resolve=>setTimeout(resolve,700));
  }
- throw last||new Error('Wikidata endpoint nije dostupan');
+ if(!all.length)throw new Error('Wikidata endpoint nije vratio nijednu činjenicu.');
+ return all;
 }
 export function validateRows(rows){
  const rejected={}, groups=new Map();
@@ -103,19 +110,25 @@ export function generateFromRows(rows,{target=1000,generatedAt=new Date().toISOS
   questions.push({id:'wdq-'+f.itemId.toLowerCase()+'-'+f.property.toLowerCase(),round_type:'pitanja',arena_scope:'global',category:m.category,difficulty:2,active:false,review_status:'pending_review',source_name:'Wikidata (CC0)',source_url:source,verified_at:generatedAt,payload:{type:'multiple_choice',correct_answer_id:f.valueId,property_id:f.property,source_fact:{subject_id:f.itemId,value_id:f.valueId,property_id:f.property},automated_checks:['jedna_vrednost_za_svojstvo','četiri_jedinstvene_opcije','tri_distraktora_iz_istog_svojstva']},translations:[{locale:'sr',prompt:m.qs.replace('{item}',f.itemSr),options:opts.map(x=>x.sr),answer_index:answer,extra:{correct_answer:f.valueSr}},{locale:'en',prompt:m.qe.replace('{item}',f.itemEn),options:opts.map(x=>x.en),answer_index:answer,extra:{correct_answer:f.valueEn}}]});
  }
  const usedFacts=new Set(questions.map(t=>t.payload.source_fact.subject_id+'|'+t.payload.source_fact.property_id));
- const groups=[];
- for(const [property,fs] of checked.byProp){
-  const sorted=fs.filter(f=>!usedFacts.has(f.itemId+'|'+f.property)).sort((a,b)=>hash(property+a.itemId).localeCompare(hash(property+b.itemId)));
+ const groups=[],usedPairFacts=new Set();
+ const appendGroups=(property,fs)=>{
+  const sorted=[...fs].sort((a,b)=>hash(property+a.itemId).localeCompare(hash(property+b.itemId)));
   let chunk=[];
   for(const f of sorted){
+   if(usedFacts.has(f.itemId+'|'+f.property)||usedPairFacts.has(f.itemId+'|'+f.property))continue;
    if(chunk.some(x=>[x.itemSr,x.valueSr,x.itemEn,x.valueEn].some((v,i)=>norm(v)===norm([f.itemSr,f.valueSr,f.itemEn,f.valueEn][i]))))continue;
    chunk.push(f);
-   if(chunk.length===8){groups.push({property,pairs:chunk});chunk=[];}
+   if(chunk.length===8){groups.push({property,pairs:chunk});for(const item of chunk)usedPairFacts.add(item.itemId+'|'+item.property);chunk=[];}
   }
+ };
+ for(const [property,fs] of checked.byProp)appendGroups(property,fs);
+ if(groups.length<ptarget){
+  const remaining=checked.facts.filter(f=>!usedFacts.has(f.itemId+'|'+f.property)&&!usedPairFacts.has(f.itemId+'|'+f.property));
+  appendGroups('mixed',remaining);
  }
  groups.sort((a,b)=>hash(a.property+a.pairs.map(x=>x.itemId).join(',')).localeCompare(hash(b.property+b.pairs.map(x=>x.itemId).join(','))));
  const pairs=groups.slice(0,ptarget).map(g=>{
-  const m=PROPS[g.property],src=g.pairs.map(f=>({subject_id:f.itemId,value_id:f.valueId,property_id:f.property,source_url:'https://www.wikidata.org/wiki/'+f.itemId+'#'+f.property}));
+  const m=PROPS[g.property]||{category:'opste',sr:'različite oblasti',en:'mixed topics'},src=g.pairs.map(f=>({subject_id:f.itemId,value_id:f.valueId,property_id:f.property,source_url:'https://www.wikidata.org/wiki/'+f.itemId+'#'+f.property}));
   const id='wdp-'+hash(g.property+'|'+g.pairs.map(f=>f.itemId+'='+f.valueId).join('|')).slice(0,16);
   return {id,round_type:'spojnice',arena_scope:'global',category:m.category,difficulty:3,active:false,review_status:'pending_review',source_name:'Wikidata (CC0)',source_url:src[0].source_url,verified_at:generatedAt,payload:{type:'matching_pairs',pairs:g.pairs.map(f=>({left_id:f.itemId,right_id:f.valueId,left:f.itemSr,right:f.valueSr})),source_facts:src,automated_checks:['osam_parova','jedinstvene_leve_i_desne_stavke','jedna_vrednost_za_svojstvo']},translations:[{locale:'sr',prompt:'Poveži svih 8 pojmova sa odgovarajućim parovima ('+m.sr+').',options:[],answer_index:null,extra:{pairs:g.pairs.map(f=>({left:f.itemSr,right:f.valueSr}))}},{locale:'en',prompt:'Match all 8 terms with their corresponding pairs ('+m.en+').',options:[],answer_index:null,extra:{pairs:g.pairs.map(f=>({left:f.itemEn,right:f.valueEn}))}}]};
  });
