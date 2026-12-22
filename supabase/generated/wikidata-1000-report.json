@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-22T23:38:14.312Z",
+  "source": "Wikidata structured data",
+  "license": "CC0",
+  "target": 1000,
+  "targets": {
+    "questions": 500,
+    "spojnice": 500
+  },
+  "fetched_rows": 0,
+  "accepted_facts": 0,
+  "available_pair_boards": 0,
+  "generated": {
+    "questions": 0,
+    "spojnice": 0,
+    "total": 0
+  },
+  "rejected_by_reason": {},
+  "rejected_total": 0,
+  "shortfall": 1000,
+  "sample_50": []
+}
