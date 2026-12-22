@@ -12,11 +12,12 @@ const words=['PLANETAR','KOMPJUTER','SLAGALICA','AVANTURA','PRIJATELJ','GEOGRAFI
 const quiz=[['Koji je glavni grad Australije?',['Sidnej','Melburn','Kanbera','Pert'],2],['Koja reka protiče kroz Beograd?',['Dunav i Sava','Morava','Drina','Tisa'],0],['Koliko igrača ima fudbalski tim na terenu?',['9','10','11','12'],2],['Ko je napisao „Na Drini ćuprija“?',['Miloš Crnjanski','Ivo Andrić','Meša Selimović','Branislav Nušić'],1],['Koja planeta je poznata kao Crvena planeta?',['Venera','Mars','Saturn','Merkur'],1],['Koliko je 12 × 8?',['86','96','108','116'],1],['Koji je hemijski simbol za zlato?',['Ag','Fe','Au','Go'],2],['U kom gradu se nalazi Koloseum?',['Atina','Rim','Madrid','Pariz'],1],['Koji je najveći okean na Zemlji?',['Atlantski','Indijski','Tihi','Arktički'],2],['Koliko strana ima šestougao?',['5','6','7','8'],1],['Koji gas biljke upijaju tokom fotosinteze?',['Kiseonik','Azot','Ugljen-dioksid','Vodonik'],2]];
 const links=[['Srbija','Beograd'],['Francuska','Pariz'],['Japan','Tokio'],['Italija','Rim'],['Egipat','Kairo'],['Grčka','Atina']];
 const assoc=[
- {clues:['Zima','Skije','Sneg','Planina'],opts:['Zimski sport','More','Pustinja','Muzika'],correct:0},
- {clues:['Mreža','Gol','Teren','Tim'],opts:['Košarka','Fudbal','Tenis','Šah'],correct:1},
- {clues:['Kod','Ekran','Tastatura','Miš'],opts:['Programiranje','Kuvanje','Slikanje','Plivanje'],correct:0},
- {clues:['Mesec','Zvezde','Raketa','Orbita'],opts:['Okean','Svemir','Šuma','Grad'],correct:1}
+ {clues:['Krila','Pilot','Pista','Let'],answer:'AVION',opts:['AVION','HELIKOPTER','AERODROM','JEDRILICA']},
+ {clues:['Šine','Lokomotiva','Stanica','Vagoni'],answer:'VOZ',opts:['AUTOBUS','VOZ','TRAMVAJ','METRO']},
+ {clues:['Talasi','Luka','Kapetan','Paluba'],answer:'BROD',opts:['BROD','ČAMAC','MORNAR','OKEAN']},
+ {clues:['Volan','Točkovi','Motor','Put'],answer:'AUTOMOBIL',opts:['MOTOR','AUTOMOBIL','KAMION','BICIKL']}
 ];
+const assocFinal={answer:'PREVOZNA SREDSTVA',opts:['VREMENSKE POJAVE','PREVOZNA SREDSTVA','SPORTOVI','VRSTE GORIVA']};
 function toast(t){let n=document.createElement('div');n.className='toast';n.textContent=t;document.body.append(n);setTimeout(()=>n.remove(),1900)}
 function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
 function stop(){if(timer){clearInterval(timer);timer=null}if(roundTimer){clearInterval(roundTimer);roundTimer=null}if(transitionTimer){clearTimeout(transitionTimer);transitionTimer=null}}
@@ -92,10 +93,51 @@ function quizGame(){
  };
  show();
 }
-function associationGame(){state.assoc={done:[],points:0};frame('💡 Asocijacije','Reši četiri kolone na osnovu tragova, pa pronađi konačnu vezu.','<div class="association" id="assocGrid">'+assoc.map((a,i)=>'<div class="assoccol"><b>Kolona '+String.fromCharCode(65+i)+'</b>'+a.clues.map((c,j)=>'<div class="associtem">'+(j+1)+'. '+c+'</div>').join('')+'<button class="wide" style="margin-top:7px" data-col="'+i+'">Reši kolonu</button></div>').join('')+'</div><div id="assocPick"></div>');document.querySelectorAll('[data-col]').forEach(b=>b.onclick=()=>{let i=+b.dataset.col,a=assoc[i];if(state.assoc.done.includes(i))return;$('#assocPick').innerHTML='<div class="divider"></div><b>Kolona '+String.fromCharCode(65+i)+'</b><div class="answergrid">'+a.opts.map((o,j)=>'<button class="answer" data-assoc="'+j+'">'+o+'</button>').join('')+'</div>';document.querySelectorAll('[data-assoc]').forEach(x=>x.onclick=()=>{if(+x.dataset.assoc===a.correct){state.assoc.done.push(i);state.assoc.points+=5;toast('Tačno!')}else toast('Netačno — kolona ostaje otvorena.');$('#assocPick').innerHTML='';if(state.assoc.done.length===4)finalAssoc();else associationGameRefresh()})})}
-function associationGameRefresh(){document.querySelectorAll('[data-col]').forEach(b=>{if(state.assoc.done.includes(+b.dataset.col)){b.disabled=true;b.textContent='✓ Rešeno'}})}
-function finalAssoc(){let opts=['Četiri godišnja doba','Zimski olimpijski sport','Glavni gradovi','Digitalni uređaji'];$('#assocPick').innerHTML='<div class="divider"></div><h3>Konačno rešenje</h3><div class="answergrid">'+opts.map((x,i)=>'<button data-final="'+i+'">'+x+'</button>').join('')+'</div>';document.querySelectorAll('[data-final]').forEach(b=>b.onclick=()=>finishRound(state.assoc.points+(+b.dataset.final===2?10:0)))}
-function result(){stop();let won=state.score>=state.bot;app.innerHTML='<section class="panel hero"><div style="font-size:55px">'+(won?'🏆':'🎖️')+'</div><h1>'+(won?'Pobeda!':'Dobar pokušaj!')+'</h1><p class="muted">Završio si svih šest disciplina.</p><div class="stats"><div class="stat"><span class="muted tiny">TI</span><strong>'+state.score+'</strong></div><div class="stat"><span class="muted tiny">RuneBot</span><strong>'+state.bot+'</strong></div></div><p class="badge">'+(won?'Pobednički niz +1':'Iskustvo +1')+'</p><button id="again" class="primary wide">Igraj ponovo</button><button id="home" class="wide" style="margin-top:8px">Glavni meni</button></section>';$('#again').onclick=()=>start('bot');$('#home').onclick=lobby}
+function associationGame(){
+ state.assoc={done:[],revealed:assoc.map(()=>[]),points:0,active:null,finalSolved:false};
+ const letters=['A','B','C','D'];
+ const draw=()=>{
+  const s=state.assoc;
+  $('#assocBoard').innerHTML=assoc.map((col,i)=>{
+   const opened=s.revealed[i],solved=s.done.includes(i);
+   return '<section class="assoccol" style="padding:11px"><div class="row"><b style="font-size:17px;color:var(--gold)">KOLONA '+letters[i]+'</b><span class="badge">'+(solved?'REŠENO':opened.length+'/4 OTKRIVENO')+'</span></div>'+
+    col.clues.map((cl,j)=>'<button class="wide choice" style="margin-top:7px;min-height:43px;text-align:left;background:'+(opened.includes(j)?'#29475a':'#192d3b')+';border-color:'+(opened.includes(j)?'var(--cyan)':'var(--line)')+'" data-reveal="'+i+'-'+j+'" '+(solved||opened.includes(j)?'disabled':'')+'>'+(opened.includes(j)?(j+1)+'. '+cl:(j+1)+'.  ▰ ▰ ▰ ▰')+'</button>').join('')+
+    '<button class="gold wide" style="margin-top:9px" data-solve="'+i+'" '+(solved?'disabled':'')+'>'+(solved?'✓ '+col.answer:'Pogodi kolonu')+'</button></section>';
+  }).join('');
+  document.querySelectorAll('[data-reveal]').forEach(btn=>btn.onclick=()=>{
+   const [i,j]=btn.dataset.reveal.split('-').map(Number);
+   if(!s.revealed[i].includes(j)&&!s.done.includes(i)){s.revealed[i].push(j);draw()}
+  });
+  document.querySelectorAll('[data-solve]').forEach(btn=>btn.onclick=()=>{
+   const i=+btn.dataset.solve;if(s.done.includes(i))return;
+   const col=assoc[i];s.active=i;
+   $('#assocPick').innerHTML='<div class="divider"></div><h3>Rešenje kolone '+letters[i]+'</h3><p class="muted tiny">Izaberi odgovor. Što manje tragova otkriješ, više poena osvajaš.</p><div class="answergrid">'+shuffle(col.opts).map(v=>'<button class="answer" data-col-answer="'+v+'">'+v+'</button>').join('')+'</div>';
+   document.querySelectorAll('[data-col-answer]').forEach(x=>x.onclick=()=>{
+    if(x.dataset.colAnswer===col.answer){
+     const count=s.revealed[i].length;s.points+=Math.max(2,10-count*2);s.done.push(i);toast('Tačno! Kolona '+letters[i]+' je rešena.');
+    }else{
+     s.points=Math.max(0,s.points-2);s.revealed[i]=[0,1,2,3];toast('Netačno — otkriveni su svi tragovi. −2 poena.');
+    }
+    s.active=null;$('#assocPick').innerHTML='';draw();if(s.done.length===4)finalAssoc();
+   });
+  });
+ };
+ frame('💡 Asocijacije','Otvori tragove u četiri kolone, pogodi rešenja i zatim pronađi zajedničku vezu.','<div class="row"><span class="badge">ČETIRI KOLONE · KONAČNO REŠENJE</span><span class="timer" id="clock">75 s</span></div><div class="association" id="assocBoard"></div><div id="assocPick"></div><div class="divider"></div><div class="row"><span class="muted tiny">OSVOJENI POENI</span><b id="assocPoints">0</b></div>');
+ const originalDraw=draw;draw();
+ const updatePoints=()=>{const el=$('#assocPoints');if(el)el.textContent=state.assoc.points};
+ const observer=setInterval(()=>{if(!state||state.round!==5||state.roundFinished){clearInterval(observer);return}updatePoints()},200);
+}
+function finalAssoc(){
+ const s=state.assoc;
+ $('#assocPick').innerHTML='<div class="divider"></div><div class="panel hero" style="margin:0;padding:15px"><span class="badge">SVE ČETIRI KOLONE SU REŠENE</span><h2>🏆 Konačno rešenje</h2><p class="muted tiny">Šta je zajedničko rešenjima: AVION, VOZ, BROD i AUTOMOBIL?</p><div class="answergrid">'+shuffle(assocFinal.opts).map(v=>'<button class="answer" data-final="'+v+'">'+v+'</button>').join('')+'</div></div>';
+ document.querySelectorAll('[data-final]').forEach(btn=>btn.onclick=()=>{
+  if(s.finalSolved)return;s.finalSolved=true;
+  const correct=btn.dataset.final===assocFinal.answer;
+  if(correct){s.points+=15;toast('Odlično! Konačno rešenje je tačno. +15 poena.')}
+  else toast('Konačno rešenje nije tačno.');
+  finishRound(s.points,'Asocijacije završene'+(correct?' · konačno rešenje pogođeno':' · kolone rešene'));
+ });
+}function result(){stop();let won=state.score>=state.bot;app.innerHTML='<section class="panel hero"><div style="font-size:55px">'+(won?'🏆':'🎖️')+'</div><h1>'+(won?'Pobeda!':'Dobar pokušaj!')+'</h1><p class="muted">Završio si svih šest disciplina.</p><div class="stats"><div class="stat"><span class="muted tiny">TI</span><strong>'+state.score+'</strong></div><div class="stat"><span class="muted tiny">RuneBot</span><strong>'+state.bot+'</strong></div></div><p class="badge">'+(won?'Pobednički niz +1':'Iskustvo +1')+'</p><button id="again" class="primary wide">Igraj ponovo</button><button id="home" class="wide" style="margin-top:8px">Glavni meni</button></section>';$('#again').onclick=()=>start('bot');$('#home').onclick=lobby}
 $('#lang').onchange=e=>{lang=e.target.value;toast(lang==='sr'?'Jezik: srpski':'English UI is coming soon.')};lobby();
 })();
 </script></body></html>
