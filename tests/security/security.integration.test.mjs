@@ -119,3 +119,12 @@ test("a non-participant cannot read another match", async (t) => {
   assert.ok([401, 403, 404].includes(result.status),
     `expected access denial, received HTTP ${result.status}: ${JSON.stringify(result.body)}`);
 });
+
+test("an unauthenticated caller cannot read a match", async (t) => {
+  if (!requireReady(t)) return;
+  const result = await invoke("get-match-state", "not-a-valid-jwt", {
+    matchId: config.matchId
+  });
+  assert.equal(result.status, 401,
+    `expected HTTP 401, received ${result.status}: ${JSON.stringify(result.body)}`);
+});
