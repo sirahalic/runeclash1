@@ -44,6 +44,7 @@ for (const [i, task] of batch.entries()) {
       throw new Error(at + ': answer_index mora biti od 0 do 3.');
     }
   }
+  if (task.review_status && task.review_status !== 'pending_review') throw new Error(at + ': importer prima samo sadržaj na proveri.');
   if (task.round_type === 'pitanja' && (!task.source_url || !task.source_name || !task.verified_at)) {
     throw new Error(at + ': činjenično pitanje mora imati source_name, source_url i verified_at.');
   }
@@ -84,7 +85,7 @@ for (let i = 0; i < batch.length; i += 100) {
   const uniqueChunk = chunk.filter(t => !t._duplicate_hash);
   skippedTasks += chunk.length - uniqueChunk.length;
   const taskRows = uniqueChunk.map(t => ({
-    id:t.id, round_type:t.round_type, arena_scope:t.arena_scope ?? 'global',
+    id:t.id, round_type:t.round_type, review_status:'pending_review', arena_scope:t.arena_scope ?? 'global',
     country_code:t.country_code ?? null, payload:t.payload, active:t.active ?? false,
     category:t.category ?? 'opste', difficulty:t.difficulty,
     source_name:t.source_name ?? null, source_url:t.source_url ?? null,
