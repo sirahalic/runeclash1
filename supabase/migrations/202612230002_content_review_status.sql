@@ -4,3 +4,6 @@ alter table public.tasks add constraint tasks_review_status_check check (review_
 update public.tasks set active=false where review_status<>'approved';
 create index if not exists tasks_review_status_idx on public.tasks(review_status,active,round_type);
 comment on column public.tasks.review_status is 'Editorial gate: pending_review content must never be served; only approved content may be active.';
+
+alter table public.tasks drop constraint if exists tasks_active_requires_approval_check;
+alter table public.tasks add constraint tasks_active_requires_approval_check check (active = false or review_status = 'approved');
