@@ -55,7 +55,7 @@ export function validateRows(rows){
  for(const r of rows){
   if(!PROPS[r.property]){reject('nepodržano_svojstvo');continue;}
   const itemId=qid(r.item),valueId=qid(r.value),is=sr(r,'item'),vs=sr(r,'value'),ie=en(r,'item'),ve=en(r,'value');
-  if(!/^Q\\d+$/.test(itemId)||!/^Q\\d+$/.test(valueId)){reject('neispravan_ID');continue;}
+  if(!/^Q\d+$/.test(itemId)||!/^Q\d+$/.test(valueId)){reject('neispravan_ID');continue;}
   const key=itemId+'|'+r.property;
   if(!groups.has(key))groups.set(key,{itemId,property:r.property,values:new Map(),labels:{is,ie}});
   const group=groups.get(key);
