@@ -81,7 +81,7 @@ export function validateRows(rows){
   if(group.values.size!==1){reject('više_vrednosti_za_isto_svojstvo');continue;}
   const value=[...group.values.values()][0], is=group.labels.is,ie=group.labels.ie;
   if(!is||!ie||!value.valueSr||!value.valueEn){reject('nedostaje_prirodan_naziv_na_srpskom_i_engleskom');continue;}
-  if([is,ie,value.valueSr,value.valueEn].some(x=>x.length>90||/[\\uFFFD\\u200B-\\u200F]/u.test(x)||/^Q\\d+$/u.test(x))){reject('neispravan_ili_predug_naziv');continue;}
+  if([is,ie,value.valueSr,value.valueEn].some(x=>x.length>90||/[\uFFFD\u200B-\u200F]/u.test(x)||/^Q\d+$/u.test(x))){reject('neispravan_ili_predug_naziv');continue;}
   if([is,ie,value.valueSr,value.valueEn].some(x=>/^(unknown|unnamed|no name|nepoznato|bez naziva)$/iu.test(x))){reject('generički_naziv');continue;}
   if(norm(is)===norm(value.valueSr)||norm(ie)===norm(value.valueEn)){reject('naziv_stavke_isti_kao_odgovor');continue;}
   const key=group.itemId+'|'+group.property;
@@ -110,7 +110,7 @@ export function generateFromRows(rows,{target=1000,generatedAt=new Date().toISOS
  const ordered=[...checked.facts].sort((a,b)=>hash(a.itemId+a.property).localeCompare(hash(b.itemId+b.property)));
  for(const f of ordered){
   if(questions.length>=qtarget)break;
-  const m=PROPS[f.property], pool=[...new Map((checked.byProp.get(f.property)||[]).filter(x=>x.valueId!==f.valueId&&!/^Q\\d+$/u.test(x.valueSr)&&!/^(unknown|unnamed|no name)$/iu.test(x.valueSr)).map(x=>[norm(x.valueSr)+'|'+norm(x.valueEn),{id:x.valueId,sr:x.valueSr,en:x.valueEn}])).values()];
+  const m=PROPS[f.property], pool=[...new Map((checked.byProp.get(f.property)||[]).filter(x=>x.valueId!==f.valueId&&!/^Q\d+$/u.test(x.valueSr)&&!/^(unknown|unnamed|no name)$/iu.test(x.valueSr)).map(x=>[norm(x.valueSr)+'|'+norm(x.valueEn),{id:x.valueId,sr:x.valueSr,en:x.valueEn}])).values()];
   const distractors=pick(pool.filter(x=>norm(x.sr)!==norm(f.valueSr)&&norm(x.en)!==norm(f.valueEn)),f.itemId+f.property,3);
   if(distractors.length<3){qReject.nedovoljno_distraktora=(qReject.nedovoljno_distraktora||0)+1;continue;}
   const opts=[{id:f.valueId,sr:f.valueSr,en:f.valueEn},...distractors].sort((a,b)=>hash(f.itemId+a.id).localeCompare(hash(f.itemId+b.id)));
