@@ -6,7 +6,8 @@
     "start": "vite --host 0.0.0.0",
     "build": "vite build",
     "preview": "vite preview",
-    "import:content": "node scripts/import-content.mjs"
+    "import:content": "node scripts/import-content.mjs",
+    "validate:content": "node scripts/validate-content.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",
