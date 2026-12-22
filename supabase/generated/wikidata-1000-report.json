@@ -1,0 +1,3029 @@
+{
+  "generated_at": "2026-12-22T23:44:59.641Z",
+  "source": "Wikidata structured data",
+  "license": "CC0",
+  "target": 1000,
+  "targets": {
+    "questions": 500,
+    "spojnice": 500
+  },
+  "fetched_rows": 42465,
+  "accepted_facts": 647,
+  "available_pair_boards": 12,
+  "generated": {
+    "questions": 500,
+    "spojnice": 12,
+    "total": 512
+  },
+  "rejected_by_reason": {
+    "neispravan_ID": 6121,
+    "nedostaje_prirodan_naziv_na_srpskom_i_engleskom": 34034,
+    "više_vrednosti_za_isto_svojstvo": 715,
+    "naziv_stavke_isti_kao_odgovor": 19
+  },
+  "rejected_total": 40889,
+  "tasks_needing_localization": 0,
+  "shortfall": 488,
+  "sample_50": [
+    {
+      "id": "wdq-q1020-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1020#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q15",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1020",
+          "value_id": "Q15",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Malavi“?",
+          "options": [
+            "Afrika",
+            "Azija",
+            "Evropa",
+            "Južna Amerika"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Afrika"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Malawi” located?",
+          "options": [
+            "Africa",
+            "Asia",
+            "Europe",
+            "South America"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Africa"
+          }
+        }
+      ],
+      "content_hash": "7e9537f63e4e8e5a0fc974841f2cc285b9aea37bc31aa1cf29d3c8d60dcf2e8c"
+    },
+    {
+      "id": "wdq-q183-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q183#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q64",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q183",
+          "value_id": "Q64",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Nemačka“?",
+          "options": [
+            "Belfast",
+            "Torshavn",
+            "Berlin",
+            "Kardif"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Berlin"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Germany”?",
+          "options": [
+            "Belfast",
+            "Tórshavn",
+            "Berlin",
+            "Cardiff"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Berlin"
+          }
+        }
+      ],
+      "content_hash": "062a8822ef42581b4a38d42fb04bdfe93a71834b10c9600504137a6f037fcc2a"
+    },
+    {
+      "id": "wdq-q1021294-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1021294#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q46",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1021294",
+          "value_id": "Q46",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Kšiž Vjelkopolski“?",
+          "options": [
+            "Južna Amerika",
+            "Azija",
+            "Afrika",
+            "Evropa"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Evropa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Krzyż Wielkopolski” located?",
+          "options": [
+            "South America",
+            "Asia",
+            "Africa",
+            "Europe"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Europe"
+          }
+        }
+      ],
+      "content_hash": "4b5cad3fe90b833a22dcb74064579a0c9b1b5d37f17274e3883f2236b5fc97f5"
+    },
+    {
+      "id": "wdq-q1049930-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1049930#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q15",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1049930",
+          "value_id": "Q15",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Klima Afrike“?",
+          "options": [
+            "Evropa",
+            "Afrika",
+            "Azija",
+            "Južna Amerika"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Afrika"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “climate of Africa” located?",
+          "options": [
+            "Europe",
+            "Africa",
+            "Asia",
+            "South America"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Africa"
+          }
+        }
+      ],
+      "content_hash": "618ef102152e54fb2a229f8670028e701acf579183e242992b40066be5cc0b31"
+    },
+    {
+      "id": "wdq-q399-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q399#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q1953",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q399",
+          "value_id": "Q1953",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Jermenija“?",
+          "options": [
+            "Kardif",
+            "Belfast",
+            "Jerevan",
+            "Torshavn"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Jerevan"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Armenia”?",
+          "options": [
+            "Cardiff",
+            "Belfast",
+            "Yerevan",
+            "Tórshavn"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Yerevan"
+          }
+        }
+      ],
+      "content_hash": "61a3f8d65fae9224daead5128bd183d909e7d499e92a132d4a88383517dfabec"
+    },
+    {
+      "id": "wdq-q986-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q986#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q3642",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q986",
+          "value_id": "Q3642",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Eritreja“?",
+          "options": [
+            "Belfast",
+            "Kardif",
+            "Asmara",
+            "Torshavn"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Asmara"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Eritrea”?",
+          "options": [
+            "Belfast",
+            "Cardiff",
+            "Asmara",
+            "Tórshavn"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Asmara"
+          }
+        }
+      ],
+      "content_hash": "d586438a98418d19116cdeae68d79ada5e272098b5321fcb6501f51bbdb86cbf"
+    },
+    {
+      "id": "wdq-q37-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q37#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q216",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q37",
+          "value_id": "Q216",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Litvanija“?",
+          "options": [
+            "Vilnjus",
+            "Kardif",
+            "Torshavn",
+            "Belfast"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Vilnjus"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Lithuania”?",
+          "options": [
+            "Vilnius",
+            "Cardiff",
+            "Tórshavn",
+            "Belfast"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Vilnius"
+          }
+        }
+      ],
+      "content_hash": "a5e81973702e1eb3b8cd6c279c02b0ed7a2cb1d5076a926d632227317600c2ca"
+    },
+    {
+      "id": "wdq-q683-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q683#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q36260",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q683",
+          "value_id": "Q36260",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Samoa“?",
+          "options": [
+            "Torshavn",
+            "Belfast",
+            "Apija",
+            "Kardif"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Apija"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Samoa”?",
+          "options": [
+            "Tórshavn",
+            "Belfast",
+            "Apia",
+            "Cardiff"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Apia"
+          }
+        }
+      ],
+      "content_hash": "2afbf393432006c7012dcc2e9d67a99d2cb115eaa9f05c2a8bca133d89b74ff7"
+    },
+    {
+      "id": "wdq-q1165-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1165#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q80484",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q1165",
+          "value_id": "Q80484",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Bihar“?",
+          "options": [
+            "Belfast",
+            "Torshavn",
+            "Patna",
+            "Kardif"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Patna"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Bihar”?",
+          "options": [
+            "Belfast",
+            "Tórshavn",
+            "Patna",
+            "Cardiff"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Patna"
+          }
+        }
+      ],
+      "content_hash": "e9143842de23e3f26d948e370b7635c97947e4554d242630607229275b8f8e04"
+    },
+    {
+      "id": "wdq-q958-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q958#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q1947",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q958",
+          "value_id": "Q1947",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Južni Sudan“?",
+          "options": [
+            "Kardif",
+            "Džuba",
+            "Torshavn",
+            "Belfast"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Džuba"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “South Sudan”?",
+          "options": [
+            "Cardiff",
+            "Juba",
+            "Tórshavn",
+            "Belfast"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Juba"
+          }
+        }
+      ],
+      "content_hash": "e3cfe2a33994be5f9c22d0acd44c4447c5074f7562f0af391c6aa1d48c840142"
+    },
+    {
+      "id": "wdq-q1021223-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1021223#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q46",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1021223",
+          "value_id": "Q46",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Kamjenj Krajenjski“?",
+          "options": [
+            "Južna Amerika",
+            "Azija",
+            "Evropa",
+            "Afrika"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Evropa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Kamień Krajeński” located?",
+          "options": [
+            "South America",
+            "Asia",
+            "Europe",
+            "Africa"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Europe"
+          }
+        }
+      ],
+      "content_hash": "94f305284f5a8a892854a6d7ee9bdc0b7945a835d8b56314ae256bdde5517e1a"
+    },
+    {
+      "id": "wdq-q100227876-p19",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "biografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q100227876#P19",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q8673",
+        "property_id": "P19",
+        "source_fact": {
+          "subject_id": "Q100227876",
+          "value_id": "Q8673",
+          "property_id": "P19"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koje mesto rođenja se navodi za osobu „James Johnson“?",
+          "options": [
+            "Lagos",
+            "Šartr",
+            "Zaječar",
+            "Ujpešt (istorijsko naselje)"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Lagos"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What place of birth is recorded for “James Johnson”?",
+          "options": [
+            "Lagos",
+            "Chartres",
+            "Zaječar",
+            "Újpest"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Lagos"
+          }
+        }
+      ],
+      "content_hash": "d583f71b34ae2fc9076cebba9d892fa468cbb43bd5bf65b69d0fe0236b93570e"
+    },
+    {
+      "id": "wdq-q954-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q954#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q3921",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q954",
+          "value_id": "Q3921",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Zimbabve“?",
+          "options": [
+            "Torshavn",
+            "Harare",
+            "Belfast",
+            "Kardif"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Harare"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Zimbabwe”?",
+          "options": [
+            "Tórshavn",
+            "Harare",
+            "Belfast",
+            "Cardiff"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Harare"
+          }
+        }
+      ],
+      "content_hash": "dd2c697231d86c908093278f4e4a32f56306d6f4c48c56f67bc0ed4f46896497"
+    },
+    {
+      "id": "wdq-q1056163-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1056163#P740",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q72248",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q1056163",
+          "value_id": "Q72248",
+          "property_id": "P740"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Cerrone“?",
+          "options": [
+            "Boston",
+            "Vitri sir Sen",
+            "Njuport",
+            "Celje"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Vitri sir Sen"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “Cerrone” founded?",
+          "options": [
+            "Boston",
+            "Vitry-sur-Seine",
+            "Newport",
+            "Celje"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Vitry-sur-Seine"
+          }
+        }
+      ],
+      "content_hash": "8d5aae6e6f7c11a54b65281f60f6c47446753bd92ef82442a0458fb6ec832740"
+    },
+    {
+      "id": "wdq-q10708-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q10708#P740",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q65",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q10708",
+          "value_id": "Q65",
+          "property_id": "P740"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Red hot čili pepers“?",
+          "options": [
+            "Boston",
+            "Los Anđeles",
+            "Celje",
+            "Njuport"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Los Anđeles"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “Red Hot Chili Peppers” founded?",
+          "options": [
+            "Boston",
+            "Los Angeles",
+            "Celje",
+            "Newport"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Los Angeles"
+          }
+        }
+      ],
+      "content_hash": "b895aacd57c408f5919f21c1671a7940e6c99d21a518506abb8891aff933f0ba"
+    },
+    {
+      "id": "wdq-q1010514-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1010514#P740",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q90",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q1010514",
+          "value_id": "Q90",
+          "property_id": "P740"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Međunarodni biro za izložbe“?",
+          "options": [
+            "Pariz",
+            "Celje",
+            "Njuport",
+            "Boston"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Pariz"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “Bureau of International Expositions” founded?",
+          "options": [
+            "Paris",
+            "Celje",
+            "Newport",
+            "Boston"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Paris"
+          }
+        }
+      ],
+      "content_hash": "3ccd775bab81dc2c0c9c6af601e95a7f055c53c9c2567d15274e8e7909330e3d"
+    },
+    {
+      "id": "wdq-q103550-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q103550#P740",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q60",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q103550",
+          "value_id": "Q60",
+          "property_id": "P740"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „The Velvet Underground“?",
+          "options": [
+            "Njuport",
+            "Celje",
+            "Boston",
+            "Njujork"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Njujork"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “The Velvet Underground” founded?",
+          "options": [
+            "Newport",
+            "Celje",
+            "Boston",
+            "New York City"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "New York City"
+          }
+        }
+      ],
+      "content_hash": "8f6b287540a0314911aad655689ea1e63a889a624b66420f80f72b6c45c8ec6c"
+    },
+    {
+      "id": "wdq-q1016-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1016#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q15",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1016",
+          "value_id": "Q15",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Libija“?",
+          "options": [
+            "Afrika",
+            "Evropa",
+            "Azija",
+            "Južna Amerika"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Afrika"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Libya” located?",
+          "options": [
+            "Africa",
+            "Europe",
+            "Asia",
+            "South America"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Africa"
+          }
+        }
+      ],
+      "content_hash": "86f959624787dae443175456643cf64fd3b63cfaa137a2b9fcdc7ce0b9dc29e1"
+    },
+    {
+      "id": "wdq-q1033-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1033#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q3787",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q1033",
+          "value_id": "Q3787",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Nigerija“?",
+          "options": [
+            "Torshavn",
+            "Kardif",
+            "Abudža",
+            "Belfast"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Abudža"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Nigeria”?",
+          "options": [
+            "Tórshavn",
+            "Cardiff",
+            "Abuja",
+            "Belfast"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Abuja"
+          }
+        }
+      ],
+      "content_hash": "e5fbfe25356bd62f48162635d9446862388b509aea5b1ff09b5992c9ac78c4cf"
+    },
+    {
+      "id": "wdq-q105048-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q105048#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q46",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q105048",
+          "value_id": "Q46",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Slupsk“?",
+          "options": [
+            "Južna Amerika",
+            "Azija",
+            "Afrika",
+            "Evropa"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Evropa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Słupsk” located?",
+          "options": [
+            "South America",
+            "Asia",
+            "Africa",
+            "Europe"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Europe"
+          }
+        }
+      ],
+      "content_hash": "54788c9adad87923a3c22b3006a6278a3c435a2bda50212572d0a11d4cf78e05"
+    },
+    {
+      "id": "wdq-q105839522-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q105839522#P740",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q237655",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q105839522",
+          "value_id": "Q237655",
+          "property_id": "P740"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Galasi ZMesta“?",
+          "options": [
+            "Baranaviči",
+            "Boston",
+            "Celje",
+            "Njuport"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Baranaviči"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “Galasy ZMesta” founded?",
+          "options": [
+            "Baranavichy",
+            "Boston",
+            "Celje",
+            "Newport"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Baranavichy"
+          }
+        }
+      ],
+      "content_hash": "1f97d221b4afc0eaa25909d4dfd1b827164e51c6d07cf4dbc9fe1784470c3a96"
+    },
+    {
+      "id": "wdq-q1144536-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1144536#P740",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q33",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q1144536",
+          "value_id": "Q33",
+          "property_id": "P740"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Valdos pipl“?",
+          "options": [
+            "Finska",
+            "Celje",
+            "Boston",
+            "Njuport"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Finska"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “Waldo's People” founded?",
+          "options": [
+            "Finland",
+            "Celje",
+            "Boston",
+            "Newport"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Finland"
+          }
+        }
+      ],
+      "content_hash": "f1472a1bafd9dac7cd52e1f61545157ccc41957603eeddfb42c99126a9ec1314"
+    },
+    {
+      "id": "wdq-q1001307-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1001307#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q46",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1001307",
+          "value_id": "Q46",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Gogolin“?",
+          "options": [
+            "Azija",
+            "Evropa",
+            "Južna Amerika",
+            "Afrika"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Evropa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Gogolin” located?",
+          "options": [
+            "Asia",
+            "Europe",
+            "South America",
+            "Africa"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Europe"
+          }
+        }
+      ],
+      "content_hash": "05e729c8e0b5e3fbe68aadd0907cc693214caee6a424d6391954f8c6049a7d6e"
+    },
+    {
+      "id": "wdq-q104991768-p178",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "tehnika",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q104991768#P178",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q14428",
+        "property_id": "P178",
+        "source_fact": {
+          "subject_id": "Q104991768",
+          "value_id": "Q14428",
+          "property_id": "P178"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Ko je razvio „Resident Evil Re:Verse“?",
+          "options": [
+            "GSC Game World",
+            "Capcom",
+            "Adobi",
+            "Astrotale Games"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Capcom"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Who developed “Resident Evil Re:Verse”?",
+          "options": [
+            "GSC Game World",
+            "Capcom",
+            "Adobe",
+            "Astrotale Games"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Capcom"
+          }
+        }
+      ],
+      "content_hash": "8c06b20c6bfb78bcfee980f60ded8eb02319de16d4740272b7ddb2c0bec1cb55"
+    },
+    {
+      "id": "wdq-q881-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q881#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q1858",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q881",
+          "value_id": "Q1858",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Vijetnam“?",
+          "options": [
+            "Belfast",
+            "Kardif",
+            "Hanoj",
+            "Torshavn"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Hanoj"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Vietnam”?",
+          "options": [
+            "Belfast",
+            "Cardiff",
+            "Hanoi",
+            "Tórshavn"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Hanoi"
+          }
+        }
+      ],
+      "content_hash": "1cb7b8dbef1be916b794fd8ac5c4c967447e7e5671db5e59b5dc25978ac0592d"
+    },
+    {
+      "id": "wdq-q105098-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q105098#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q46",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q105098",
+          "value_id": "Q46",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Austrazija“?",
+          "options": [
+            "Evropa",
+            "Azija",
+            "Afrika",
+            "Južna Amerika"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Evropa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Austrasia” located?",
+          "options": [
+            "Europe",
+            "Asia",
+            "Africa",
+            "South America"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Europe"
+          }
+        }
+      ],
+      "content_hash": "bca61ce20c10e762966e5e9385f91d0834bb66b4084fc0525c489d12bb6e5e52"
+    },
+    {
+      "id": "wdq-q1008489-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1008489#P740",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q36036",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q1008489",
+          "value_id": "Q36036",
+          "property_id": "P740"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Okean Eljzi“?",
+          "options": [
+            "Njuport",
+            "Boston",
+            "Celje",
+            "Lavov"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Lavov"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “Okean Elzy” founded?",
+          "options": [
+            "Newport",
+            "Boston",
+            "Celje",
+            "Lviv"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Lviv"
+          }
+        }
+      ],
+      "content_hash": "9153db5986994aecceec16705b1c6ef7972668a02af39cf343b54e92ad1273be"
+    },
+    {
+      "id": "wdq-q1041-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1041#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q3718",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q1041",
+          "value_id": "Q3718",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Senegal“?",
+          "options": [
+            "Kardif",
+            "Belfast",
+            "Torshavn",
+            "Dakar"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Dakar"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Senegal”?",
+          "options": [
+            "Cardiff",
+            "Belfast",
+            "Tórshavn",
+            "Dakar"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Dakar"
+          }
+        }
+      ],
+      "content_hash": "1ecbba34a15cda4a1027bdf803af2a52d13642ecb469301306f50d89e6f5833f"
+    },
+    {
+      "id": "wdq-q148-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q148#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q956",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q148",
+          "value_id": "Q956",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Kina“?",
+          "options": [
+            "Torshavn",
+            "Belfast",
+            "Peking",
+            "Kardif"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Peking"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “People's Republic of China”?",
+          "options": [
+            "Tórshavn",
+            "Belfast",
+            "Beijing",
+            "Cardiff"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Beijing"
+          }
+        }
+      ],
+      "content_hash": "a8d9c74b95528d78af111f996c7f5806ae9bf3295a2a55022f8e5b24c8677665"
+    },
+    {
+      "id": "wdq-q1025309-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1025309#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q46",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1025309",
+          "value_id": "Q46",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Glogov Malopolski“?",
+          "options": [
+            "Afrika",
+            "Azija",
+            "Južna Amerika",
+            "Evropa"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Evropa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Głogów Małopolski” located?",
+          "options": [
+            "Africa",
+            "Asia",
+            "South America",
+            "Europe"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Europe"
+          }
+        }
+      ],
+      "content_hash": "328205cf1c069a03563cefb427f384ee3a88362136d38f67624d23228ac33048"
+    },
+    {
+      "id": "wdq-q1003016-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1003016#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q46",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1003016",
+          "value_id": "Q46",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Lesnjica“?",
+          "options": [
+            "Evropa",
+            "Azija",
+            "Afrika",
+            "Južna Amerika"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Evropa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Leśnica” located?",
+          "options": [
+            "Europe",
+            "Asia",
+            "Africa",
+            "South America"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Europe"
+          }
+        }
+      ],
+      "content_hash": "980121110f9efe5e94f0ac39ba5d190b68c67ebbc923891e472cd1a5d1417cf9"
+    },
+    {
+      "id": "wdq-q96-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q96#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q1489",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q96",
+          "value_id": "Q1489",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Meksiko“?",
+          "options": [
+            "Torshavn",
+            "Kardif",
+            "Belfast",
+            "Meksiko Siti"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Meksiko Siti"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Mexico”?",
+          "options": [
+            "Tórshavn",
+            "Cardiff",
+            "Belfast",
+            "Mexico City"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Mexico City"
+          }
+        }
+      ],
+      "content_hash": "f98618e71816d500c775db0723fc473953b5238e3eeba07a426094f932d716b4"
+    },
+    {
+      "id": "wdq-q222-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q222#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q19689",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q222",
+          "value_id": "Q19689",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Albanija“?",
+          "options": [
+            "Belfast",
+            "Torshavn",
+            "Tirana",
+            "Kardif"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Tirana"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Albania”?",
+          "options": [
+            "Belfast",
+            "Tórshavn",
+            "Tirana",
+            "Cardiff"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Tirana"
+          }
+        }
+      ],
+      "content_hash": "b2671c6fa3cf111eefbbc4ebf7d9abc766a11815395844b9dff52cb308e7d0d3"
+    },
+    {
+      "id": "wdq-q878-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q878#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q1519",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q878",
+          "value_id": "Q1519",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Ujedinjeni Arapski Emirati“?",
+          "options": [
+            "Abu Dabi",
+            "Belfast",
+            "Kardif",
+            "Torshavn"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Abu Dabi"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “United Arab Emirates”?",
+          "options": [
+            "Abu Dhabi",
+            "Belfast",
+            "Cardiff",
+            "Tórshavn"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Abu Dhabi"
+          }
+        }
+      ],
+      "content_hash": "2f5103568708bfbcea8c9ff32bc34d3839d5e5cf0c811def718eff069c2d27ea"
+    },
+    {
+      "id": "wdq-q1002490-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1002490#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q49",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1002490",
+          "value_id": "Q49",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Nju Bern“?",
+          "options": [
+            "Afrika",
+            "Severna Amerika",
+            "Evropa",
+            "Južna Amerika"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Severna Amerika"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “New Bern” located?",
+          "options": [
+            "Africa",
+            "North America",
+            "Europe",
+            "South America"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "North America"
+          }
+        }
+      ],
+      "content_hash": "8fb0f2ac7b6fd7f131c4d839f3ff4cdaf7c9cee801c2eb29995e2ae6ebb86284"
+    },
+    {
+      "id": "wdq-q1014-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1014#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q15",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1014",
+          "value_id": "Q15",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Liberija“?",
+          "options": [
+            "Južna Amerika",
+            "Afrika",
+            "Azija",
+            "Evropa"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Afrika"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Liberia” located?",
+          "options": [
+            "South America",
+            "Africa",
+            "Asia",
+            "Europe"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Africa"
+          }
+        }
+      ],
+      "content_hash": "06055aa389b27a5abcae94dcf608918d99692feb2112e9b7a8610a789e683cd4"
+    },
+    {
+      "id": "wdq-q1015152-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1015152#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q46",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q1015152",
+          "value_id": "Q46",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Đalošin“?",
+          "options": [
+            "Azija",
+            "Južna Amerika",
+            "Evropa",
+            "Afrika"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Evropa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Działoszyn” located?",
+          "options": [
+            "Asia",
+            "South America",
+            "Europe",
+            "Africa"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Europe"
+          }
+        }
+      ],
+      "content_hash": "490feacb1137acd2e8da10c8b63c783e92df60da88a3e25e546d6e101b898fcb"
+    },
+    {
+      "id": "wdq-q1002523-p19",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "biografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1002523#P19",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q184392",
+        "property_id": "P19",
+        "source_fact": {
+          "subject_id": "Q1002523",
+          "value_id": "Q184392",
+          "property_id": "P19"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koje mesto rođenja se navodi za osobu „Margareta od Foa Kandala“?",
+          "options": [
+            "Šartr",
+            "Ujpešt (istorijsko naselje)",
+            "Foa",
+            "Zaječar"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Foa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What place of birth is recorded for “Margaret of Foix-Candale”?",
+          "options": [
+            "Chartres",
+            "Újpest",
+            "Foix",
+            "Zaječar"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Foix"
+          }
+        }
+      ],
+      "content_hash": "ae77000d361693fc22ec580163329b91fc6b486dcdd28a8670a3607090fb54a5"
+    },
+    {
+      "id": "wdq-q102634-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q102634#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q46",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q102634",
+          "value_id": "Q46",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Monsummano Terme“?",
+          "options": [
+            "Afrika",
+            "Južna Amerika",
+            "Evropa",
+            "Azija"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Evropa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Monsummano Terme” located?",
+          "options": [
+            "Africa",
+            "South America",
+            "Europe",
+            "Asia"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Europe"
+          }
+        }
+      ],
+      "content_hash": "a532d684b8d42dba3f1afbc09618439ad878bb33fb200d02dd01d0bb8cf9fdb6"
+    },
+    {
+      "id": "wdq-q173761-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q173761#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q216",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q173761",
+          "value_id": "Q216",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Litvanska Sovjetska Socijalistička Republika“?",
+          "options": [
+            "Vilnjus",
+            "Kardif",
+            "Belfast",
+            "Torshavn"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Vilnjus"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Lithuanian Soviet Socialist Republic”?",
+          "options": [
+            "Vilnius",
+            "Cardiff",
+            "Belfast",
+            "Tórshavn"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Vilnius"
+          }
+        }
+      ],
+      "content_hash": "38c4011943bd4cd7eee5c61f436573d4bf96e137e9be816c6ef2d18f1984aa21"
+    },
+    {
+      "id": "wdq-q414-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q414#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q1486",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q414",
+          "value_id": "Q1486",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Argentina“?",
+          "options": [
+            "Torshavn",
+            "Belfast",
+            "Buenos Ajres",
+            "Kardif"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Buenos Ajres"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Argentina”?",
+          "options": [
+            "Tórshavn",
+            "Belfast",
+            "Buenos Aires",
+            "Cardiff"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Buenos Aires"
+          }
+        }
+      ],
+      "content_hash": "f6ae70ffd3c45ca5454b3e6a40e4cf9754f51b59bab48b170ced5ff40a2de205"
+    },
+    {
+      "id": "wdq-q794-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q794#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q3616",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q794",
+          "value_id": "Q3616",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Iran“?",
+          "options": [
+            "Belfast",
+            "Kardif",
+            "Teheran",
+            "Torshavn"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Teheran"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Iran”?",
+          "options": [
+            "Belfast",
+            "Cardiff",
+            "Tehran",
+            "Tórshavn"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Tehran"
+          }
+        }
+      ],
+      "content_hash": "a9d75675c06c200dff8b96f90696059f2497e43dbb38fc5b16d8f8fa1129e2eb"
+    },
+    {
+      "id": "wdq-q116060835-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q116060835#P740",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q201442",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q116060835",
+          "value_id": "Q201442",
+          "property_id": "P740"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „ZAA“?",
+          "options": [
+            "Njuport",
+            "Celje",
+            "Boston",
+            "Kruševac"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Kruševac"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “ZAA” founded?",
+          "options": [
+            "Newport",
+            "Celje",
+            "Boston",
+            "Kruševac"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Kruševac"
+          }
+        }
+      ],
+      "content_hash": "0591c56ed6ea90d8ee8022358855fdbf0d43eb8ca89e3ae5181df454cceb0f0d"
+    },
+    {
+      "id": "wdq-q10372207-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q10372207#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q51",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q10372207",
+          "value_id": "Q51",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Područje Ugovora o Antarktiku“?",
+          "options": [
+            "Afrika",
+            "Antarktik",
+            "Evropa",
+            "Južna Amerika"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Antarktik"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Antarctic Treaty area” located?",
+          "options": [
+            "Africa",
+            "Antarctica",
+            "Europe",
+            "South America"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Antarctica"
+          }
+        }
+      ],
+      "content_hash": "314aac61e377564c8c8e979a349145b0220912bec1b93fdfe6c3f6e96305e768"
+    },
+    {
+      "id": "wdq-q38-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q38#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q220",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q38",
+          "value_id": "Q220",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Italija“?",
+          "options": [
+            "Belfast",
+            "Kardif",
+            "Rim",
+            "Torshavn"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Rim"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Italy”?",
+          "options": [
+            "Belfast",
+            "Cardiff",
+            "Rome",
+            "Tórshavn"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Rome"
+          }
+        }
+      ],
+      "content_hash": "f929f0e418d7b17cf8486874797f6126138e3785f474a9b293cb9e4941731faf"
+    },
+    {
+      "id": "wdq-q1117001-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1117001#P740",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q58584",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q1117001",
+          "value_id": "Q58584",
+          "property_id": "P740"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Grejt Vol motors“?",
+          "options": [
+            "Celje",
+            "Njuport",
+            "Boston",
+            "Baoding"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Baoding"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “Great Wall Motor” founded?",
+          "options": [
+            "Celje",
+            "Newport",
+            "Boston",
+            "Baoding"
+          ],
+          "answer_index": 3,
+          "extra": {
+            "correct_answer": "Baoding"
+          }
+        }
+      ],
+      "content_hash": "27566c66690f7faf0059ef0792f47a13f1c327c10697cf22e1300e493445a64d"
+    },
+    {
+      "id": "wdq-q41-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q41#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q1524",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q41",
+          "value_id": "Q1524",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Grčka“?",
+          "options": [
+            "Kardif",
+            "Atina",
+            "Belfast",
+            "Torshavn"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Atina"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Greece”?",
+          "options": [
+            "Cardiff",
+            "Athens",
+            "Belfast",
+            "Tórshavn"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Athens"
+          }
+        }
+      ],
+      "content_hash": "ed96b7fc397ab5144f92fbcdbfc5c2b42c94f6951826a8759c8874f79a92c38c"
+    },
+    {
+      "id": "wdq-q1048495-p740",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "istorija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1048495#P740",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q612",
+        "property_id": "P740",
+        "source_fact": {
+          "subject_id": "Q1048495",
+          "value_id": "Q612",
+          "property_id": "P740"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Gde je osnovana/ustanovljena organizacija „Flajdubai“?",
+          "options": [
+            "Dubai",
+            "Boston",
+            "Celje",
+            "Njuport"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Dubai"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "Where was “flydubai” founded?",
+          "options": [
+            "Dubai",
+            "Boston",
+            "Celje",
+            "Newport"
+          ],
+          "answer_index": 0,
+          "extra": {
+            "correct_answer": "Dubai"
+          }
+        }
+      ],
+      "content_hash": "1c6107c35d742780689de653619d29ec2b7dd57975678ce61621789f7967ed61"
+    },
+    {
+      "id": "wdq-q1000-p36",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q1000#P36",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q3825",
+        "property_id": "P36",
+        "source_fact": {
+          "subject_id": "Q1000",
+          "value_id": "Q3825",
+          "property_id": "P36"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Koji je glavni grad države/oblasti „Gabon“?",
+          "options": [
+            "Belfast",
+            "Kardif",
+            "Librvil",
+            "Torshavn"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Librvil"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "What is the capital of “Gabon”?",
+          "options": [
+            "Belfast",
+            "Cardiff",
+            "Libreville",
+            "Tórshavn"
+          ],
+          "answer_index": 2,
+          "extra": {
+            "correct_answer": "Libreville"
+          }
+        }
+      ],
+      "content_hash": "177131c17d956865fc3f03d9e26aeaae0116b013916ce62ff03bb51e2438a9e0"
+    },
+    {
+      "id": "wdq-q104285-p30",
+      "round_type": "pitanja",
+      "arena_scope": "global",
+      "category": "geografija",
+      "difficulty": 2,
+      "active": false,
+      "review_status": "pending_review",
+      "source_name": "Wikidata (CC0)",
+      "source_url": "https://www.wikidata.org/wiki/Q104285#P30",
+      "verified_at": "2026-12-22T23:44:59.641Z",
+      "payload": {
+        "type": "multiple_choice",
+        "correct_answer_id": "Q46",
+        "property_id": "P30",
+        "source_fact": {
+          "subject_id": "Q104285",
+          "value_id": "Q46",
+          "property_id": "P30"
+        },
+        "needs_localization_review": false,
+        "localization_fallbacks": [],
+        "automated_checks": [
+          "jedna_vrednost_za_svojstvo",
+          "četiri_jedinstvene_opcije",
+          "tri_distraktora_iz_istog_svojstva"
+        ]
+      },
+      "translations": [
+        {
+          "locale": "sr",
+          "prompt": "Na kom kontinentu se nalazi „Oksitanija“?",
+          "options": [
+            "Afrika",
+            "Evropa",
+            "Južna Amerika",
+            "Azija"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Evropa"
+          }
+        },
+        {
+          "locale": "en",
+          "prompt": "On which continent is “Occitania” located?",
+          "options": [
+            "Africa",
+            "Europe",
+            "South America",
+            "Asia"
+          ],
+          "answer_index": 1,
+          "extra": {
+            "correct_answer": "Europe"
+          }
+        }
+      ],
+      "content_hash": "ee7963c4f8c79614f7848c5392d91b92be865e24623dd098eee29430026bfaf4"
+    }
+  ]
+}
