@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {generateFromRows} from './generate-wikidata-content.mjs';
+const row=(a,p,b,as,ae,bs,be)=>({item:'https://www.wikidata.org/entity/'+a,property:p,value:'https://www.wikidata.org/entity/'+b,itemSrLatn:as,itemEn:ae,valueSrLatn:bs,valueEn:be});
+const rows=[];
+for(let i=1;i<=40;i++)rows.push(row('Q'+i,'P17','Q'+(100+i),'Grad '+i,'City '+i,'Država '+(i%10),'Country '+(i%10)));
+for(let i=1;i<=40;i++)rows.push(row('Q'+(200+i),'P36','Q'+(300+i),'Oblast '+i,'Region '+i,'Glavni grad '+i,'Capital '+i));
+test('pitanja imaju četiri različite opcije, spojnice osam različitih parova i sve je na proveri',()=>{
+ const r=generateFromRows(rows,{target:10,generatedAt:'2026-12-23T00:00:00.000Z'});
+ const q=r.tasks.filter(x=>x.round_type==='pitanja'),p=r.tasks.filter(x=>x.round_type==='spojnice');
+ assert.equal(q.length,5);assert.equal(p.length,5);
+ for(const t of q){assert.equal(t.translations[0].options.length,4);assert.equal(new Set(t.translations[0].options).size,4);assert.equal(t.active,false);assert.equal(t.review_status,'pending_review');}
+ for(const t of p){assert.equal(t.payload.pairs.length,8);assert.equal(new Set(t.payload.pairs.map(x=>x.left)).size,8);assert.equal(new Set(t.payload.pairs.map(x=>x.right)).size,8);assert.equal(t.active,false);}
+});
+test('ne pravi pitanje kada nema tri različita distraktora',()=>{
+ const r=generateFromRows([row('Q1','P17','Q2','Grad','City','Država','Country')],{target:2});
+ assert.equal(r.tasks.length,0);assert.equal(r.report.shortfall,2);
+});
