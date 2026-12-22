@@ -1,0 +1,2610 @@
+[
+  {
+    "id": "slg-sr-000011",
+    "round_type": "slagalica",
+    "arena_scope": "global",
+    "category": "PRIRODA",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "letters": [
+        "V",
+        "U",
+        "L",
+        "K",
+        "A",
+        "N"
+      ],
+      "accepted_answers": [
+        "VULKAN"
+      ],
+      "min_word_length": 4,
+      "language": "sr"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Sastavi reč od ponuđenih slova: V · U · L · K · A · N",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "solution": "VULKAN"
+        }
+      }
+    ]
+  },
+  {
+    "id": "slg-sr-000012",
+    "round_type": "slagalica",
+    "arena_scope": "global",
+    "category": "GEOGRAFIJA",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "letters": [
+        "O",
+        "C",
+        "E",
+        "A",
+        "N"
+      ],
+      "accepted_answers": [
+        "OCEAN"
+      ],
+      "min_word_length": 4,
+      "language": "sr"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Sastavi reč od ponuđenih slova: O · C · E · A · N",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "solution": "OCEAN"
+        }
+      }
+    ]
+  },
+  {
+    "id": "slg-sr-000013",
+    "round_type": "slagalica",
+    "arena_scope": "global",
+    "category": "ARHITEKTURA",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "letters": [
+        "M",
+        "O",
+        "S",
+        "T"
+      ],
+      "accepted_answers": [
+        "MOST"
+      ],
+      "min_word_length": 4,
+      "language": "sr"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Sastavi reč od ponuđenih slova: M · O · S · T",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "solution": "MOST"
+        }
+      }
+    ]
+  },
+  {
+    "id": "slg-sr-000014",
+    "round_type": "slagalica",
+    "arena_scope": "global",
+    "category": "GEOGRAFIJA",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "letters": [
+        "P",
+        "L",
+        "A",
+        "N",
+        "I",
+        "N",
+        "A"
+      ],
+      "accepted_answers": [
+        "PLANINA"
+      ],
+      "min_word_length": 4,
+      "language": "sr"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Sastavi reč od ponuđenih slova: P · L · A · N · I · N · A",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "solution": "PLANINA"
+        }
+      }
+    ]
+  },
+  {
+    "id": "slg-sr-000015",
+    "round_type": "slagalica",
+    "arena_scope": "global",
+    "category": "ASTRONOMIJA",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "letters": [
+        "T",
+        "E",
+        "L",
+        "E",
+        "S",
+        "K",
+        "O",
+        "P"
+      ],
+      "accepted_answers": [
+        "TELESKOP"
+      ],
+      "min_word_length": 4,
+      "language": "sr"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Sastavi reč od ponuđenih slova: T · E · L · E · S · K · O · P",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "solution": "TELESKOP"
+        }
+      }
+    ]
+  },
+  {
+    "id": "slg-sr-000016",
+    "round_type": "slagalica",
+    "arena_scope": "global",
+    "category": "SVAKODNEVICA",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "letters": [
+        "K",
+        "A",
+        "L",
+        "E",
+        "N",
+        "D",
+        "A",
+        "R"
+      ],
+      "accepted_answers": [
+        "KALENDAR"
+      ],
+      "min_word_length": 4,
+      "language": "sr"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Sastavi reč od ponuđenih slova: K · A · L · E · N · D · A · R",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "solution": "KALENDAR"
+        }
+      }
+    ]
+  },
+  {
+    "id": "slg-sr-000017",
+    "round_type": "slagalica",
+    "arena_scope": "global",
+    "category": "KULTURA",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "letters": [
+        "M",
+        "U",
+        "Z",
+        "E",
+        "J"
+      ],
+      "accepted_answers": [
+        "MUZEJ"
+      ],
+      "min_word_length": 4,
+      "language": "sr"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Sastavi reč od ponuđenih slova: M · U · Z · E · J",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "solution": "MUZEJ"
+        }
+      }
+    ]
+  },
+  {
+    "id": "slg-sr-000018",
+    "round_type": "slagalica",
+    "arena_scope": "global",
+    "category": "PRIRODA",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "letters": [
+        "L",
+        "E",
+        "P",
+        "T",
+        "I",
+        "R"
+      ],
+      "accepted_answers": [
+        "LEPTIR"
+      ],
+      "min_word_length": 4,
+      "language": "sr"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Sastavi reč od ponuđenih slova: L · E · P · T · I · R",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "solution": "LEPTIR"
+        }
+      }
+    ]
+  },
+  {
+    "id": "slg-sr-000019",
+    "round_type": "slagalica",
+    "arena_scope": "global",
+    "category": "NAUKA",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "letters": [
+        "E",
+        "N",
+        "E",
+        "R",
+        "G",
+        "I",
+        "J",
+        "A"
+      ],
+      "accepted_answers": [
+        "ENERGIJA"
+      ],
+      "min_word_length": 4,
+      "language": "sr"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Sastavi reč od ponuđenih slova: E · N · E · R · G · I · J · A",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "solution": "ENERGIJA"
+        }
+      }
+    ]
+  },
+  {
+    "id": "slg-sr-000020",
+    "round_type": "slagalica",
+    "arena_scope": "global",
+    "category": "DRUŠTVO",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "letters": [
+        "D",
+        "E",
+        "M",
+        "O",
+        "K",
+        "R",
+        "A",
+        "T",
+        "I",
+        "J",
+        "A"
+      ],
+      "accepted_answers": [
+        "DEMOKRATIJA"
+      ],
+      "min_word_length": 4,
+      "language": "sr"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Sastavi reč od ponuđenih slova: D · E · M · O · K · R · A · T · I · J · A",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "solution": "DEMOKRATIJA"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mem-sr-000011",
+    "round_type": "memorystrike",
+    "arena_scope": "global",
+    "category": "priroda",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "sequence": [
+        "🌋",
+        "🌊",
+        "🌪️",
+        "❄️",
+        "🌈"
+      ],
+      "sequence_length": 5,
+      "recall_mode": "order",
+      "question_type": "repeat_sequence"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Zapamti redosled simbola, a zatim ih ponovi istim redom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "sequence": [
+            "🌋",
+            "🌊",
+            "🌪️",
+            "❄️",
+            "🌈"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "mem-sr-000012",
+    "round_type": "memorystrike",
+    "arena_scope": "global",
+    "category": "životinje",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "sequence": [
+        "🐝",
+        "🦋",
+        "🐞",
+        "🕷️",
+        "🐜",
+        "🪲"
+      ],
+      "sequence_length": 6,
+      "recall_mode": "order",
+      "question_type": "repeat_sequence"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Zapamti redosled simbola, a zatim ih ponovi istim redom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "sequence": [
+            "🐝",
+            "🦋",
+            "🐞",
+            "🕷️",
+            "🐜",
+            "🪲"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "mem-sr-000013",
+    "round_type": "memorystrike",
+    "arena_scope": "global",
+    "category": "umetnost",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "sequence": [
+        "🎭",
+        "🎨",
+        "🎬",
+        "🎼",
+        "📚",
+        "🖼️"
+      ],
+      "sequence_length": 6,
+      "recall_mode": "order",
+      "question_type": "repeat_sequence"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Zapamti redosled simbola, a zatim ih ponovi istim redom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "sequence": [
+            "🎭",
+            "🎨",
+            "🎬",
+            "🎼",
+            "📚",
+            "🖼️"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "mem-sr-000014",
+    "round_type": "memorystrike",
+    "arena_scope": "global",
+    "category": "prevoz",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "sequence": [
+        "🚲",
+        "🚗",
+        "🚌",
+        "🚆",
+        "✈️",
+        "🚢"
+      ],
+      "sequence_length": 6,
+      "recall_mode": "order",
+      "question_type": "repeat_sequence"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Zapamti redosled simbola, a zatim ih ponovi istim redom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "sequence": [
+            "🚲",
+            "🚗",
+            "🚌",
+            "🚆",
+            "✈️",
+            "🚢"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "mem-sr-000015",
+    "round_type": "memorystrike",
+    "arena_scope": "global",
+    "category": "hrana",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "sequence": [
+        "🍞",
+        "🧀",
+        "🍇",
+        "🥕",
+        "🍯",
+        "🥛",
+        "🍋"
+      ],
+      "sequence_length": 7,
+      "recall_mode": "order",
+      "question_type": "repeat_sequence"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Zapamti redosled simbola, a zatim ih ponovi istim redom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "sequence": [
+            "🍞",
+            "🧀",
+            "🍇",
+            "🥕",
+            "🍯",
+            "🥛",
+            "🍋"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "mem-sr-000016",
+    "round_type": "memorystrike",
+    "arena_scope": "global",
+    "category": "nauka",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "sequence": [
+        "🧪",
+        "🔬",
+        "🧬",
+        "⚗️",
+        "🧫",
+        "🔭",
+        "📡"
+      ],
+      "sequence_length": 7,
+      "recall_mode": "order",
+      "question_type": "repeat_sequence"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Zapamti redosled simbola, a zatim ih ponovi istim redom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "sequence": [
+            "🧪",
+            "🔬",
+            "🧬",
+            "⚗️",
+            "🧫",
+            "🔭",
+            "📡"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "mem-sr-000017",
+    "round_type": "memorystrike",
+    "arena_scope": "global",
+    "category": "istorija",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "sequence": [
+        "🏰",
+        "🗝️",
+        "🛡️",
+        "⚔️",
+        "👑",
+        "📯",
+        "🏹",
+        "🪙"
+      ],
+      "sequence_length": 8,
+      "recall_mode": "order",
+      "question_type": "repeat_sequence"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Zapamti redosled simbola, a zatim ih ponovi istim redom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "sequence": [
+            "🏰",
+            "🗝️",
+            "🛡️",
+            "⚔️",
+            "👑",
+            "📯",
+            "🏹",
+            "🪙"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "mem-sr-000018",
+    "round_type": "memorystrike",
+    "arena_scope": "global",
+    "category": "biljke",
+    "difficulty": 4,
+    "active": false,
+    "payload": {
+      "sequence": [
+        "🌲",
+        "🌳",
+        "🍁",
+        "🌵",
+        "🌴",
+        "🌾",
+        "🌻",
+        "🍄"
+      ],
+      "sequence_length": 8,
+      "recall_mode": "order",
+      "question_type": "repeat_sequence"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Zapamti redosled simbola, a zatim ih ponovi istim redom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "sequence": [
+            "🌲",
+            "🌳",
+            "🍁",
+            "🌵",
+            "🌴",
+            "🌾",
+            "🌻",
+            "🍄"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "mem-sr-000019",
+    "round_type": "memorystrike",
+    "arena_scope": "global",
+    "category": "emocije",
+    "difficulty": 4,
+    "active": false,
+    "payload": {
+      "sequence": [
+        "😀",
+        "🤔",
+        "😎",
+        "🥳",
+        "😴",
+        "😭",
+        "😡",
+        "😇"
+      ],
+      "sequence_length": 8,
+      "recall_mode": "order",
+      "question_type": "repeat_sequence"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Zapamti redosled simbola, a zatim ih ponovi istim redom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "sequence": [
+            "😀",
+            "🤔",
+            "😎",
+            "🥳",
+            "😴",
+            "😭",
+            "😡",
+            "😇"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "mem-sr-000020",
+    "round_type": "memorystrike",
+    "arena_scope": "global",
+    "category": "ekologija",
+    "difficulty": 4,
+    "active": false,
+    "payload": {
+      "sequence": [
+        "♻️",
+        "🌍",
+        "💧",
+        "🌱",
+        "☀️",
+        "🌬️",
+        "🌳",
+        "🐝",
+        "🌻"
+      ],
+      "sequence_length": 9,
+      "recall_mode": "order",
+      "question_type": "repeat_sequence"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Zapamti redosled simbola, a zatim ih ponovi istim redom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "sequence": [
+            "♻️",
+            "🌍",
+            "💧",
+            "🌱",
+            "☀️",
+            "🌬️",
+            "🌳",
+            "🐝",
+            "🌻"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "kmb-sr-000011",
+    "round_type": "kombinacije",
+    "arena_scope": "global",
+    "category": "logika",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "symbols": [
+        "🔴",
+        "🔵",
+        "🟢",
+        "🟡"
+      ],
+      "secret_indices": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "length": 4,
+      "allow_repeated": false,
+      "max_attempts": 6
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Otkrij skrivenu kombinaciju od četiri simbola. Koristi tragove nakon svakog pokušaja.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "feedback": "exact_and_misplaced"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kmb-sr-000012",
+    "round_type": "kombinacije",
+    "arena_scope": "global",
+    "category": "logika",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "symbols": [
+        "🌙",
+        "☀️",
+        "⭐",
+        "⚡"
+      ],
+      "secret_indices": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "length": 4,
+      "allow_repeated": false,
+      "max_attempts": 6
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Otkrij skrivenu kombinaciju od četiri simbola. Koristi tragove nakon svakog pokušaja.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "feedback": "exact_and_misplaced"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kmb-sr-000013",
+    "round_type": "kombinacije",
+    "arena_scope": "global",
+    "category": "logika",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "symbols": [
+        "🍎",
+        "🍐",
+        "🍊",
+        "🍋"
+      ],
+      "secret_indices": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "length": 4,
+      "allow_repeated": false,
+      "max_attempts": 6
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Otkrij skrivenu kombinaciju od četiri simbola. Koristi tragove nakon svakog pokušaja.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "feedback": "exact_and_misplaced"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kmb-sr-000014",
+    "round_type": "kombinacije",
+    "arena_scope": "global",
+    "category": "logika",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "symbols": [
+        "♠️",
+        "♥️",
+        "♦️",
+        "♣️"
+      ],
+      "secret_indices": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "length": 4,
+      "allow_repeated": false,
+      "max_attempts": 6
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Otkrij skrivenu kombinaciju od četiri simbola. Koristi tragove nakon svakog pokušaja.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "feedback": "exact_and_misplaced"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kmb-sr-000015",
+    "round_type": "kombinacije",
+    "arena_scope": "global",
+    "category": "logika",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "symbols": [
+        "🐉",
+        "🦉",
+        "🦊",
+        "🐺"
+      ],
+      "secret_indices": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "length": 4,
+      "allow_repeated": false,
+      "max_attempts": 6
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Otkrij skrivenu kombinaciju od četiri simbola. Koristi tragove nakon svakog pokušaja.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "feedback": "exact_and_misplaced"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kmb-sr-000016",
+    "round_type": "kombinacije",
+    "arena_scope": "global",
+    "category": "logika",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "symbols": [
+        "⚽",
+        "🏀",
+        "🎾",
+        "🏐"
+      ],
+      "secret_indices": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "length": 4,
+      "allow_repeated": false,
+      "max_attempts": 6
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Otkrij skrivenu kombinaciju od četiri simbola. Koristi tragove nakon svakog pokušaja.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "feedback": "exact_and_misplaced"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kmb-sr-000017",
+    "round_type": "kombinacije",
+    "arena_scope": "global",
+    "category": "logika",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "symbols": [
+        "🚗",
+        "🚲",
+        "🚂",
+        "✈️"
+      ],
+      "secret_indices": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "length": 4,
+      "allow_repeated": false,
+      "max_attempts": 6
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Otkrij skrivenu kombinaciju od četiri simbola. Koristi tragove nakon svakog pokušaja.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "feedback": "exact_and_misplaced"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kmb-sr-000018",
+    "round_type": "kombinacije",
+    "arena_scope": "global",
+    "category": "logika",
+    "difficulty": 4,
+    "active": false,
+    "payload": {
+      "symbols": [
+        "🔥",
+        "💧",
+        "🌿",
+        "🌪️"
+      ],
+      "secret_indices": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 4,
+      "allow_repeated": false,
+      "max_attempts": 6
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Otkrij skrivenu kombinaciju od četiri simbola. Koristi tragove nakon svakog pokušaja.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "feedback": "exact_and_misplaced"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kmb-sr-000019",
+    "round_type": "kombinacije",
+    "arena_scope": "global",
+    "category": "logika",
+    "difficulty": 4,
+    "active": false,
+    "payload": {
+      "symbols": [
+        "♜",
+        "♞",
+        "♝",
+        "♛"
+      ],
+      "secret_indices": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "length": 4,
+      "allow_repeated": false,
+      "max_attempts": 6
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Otkrij skrivenu kombinaciju od četiri simbola. Koristi tragove nakon svakog pokušaja.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "feedback": "exact_and_misplaced"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kmb-sr-000020",
+    "round_type": "kombinacije",
+    "arena_scope": "global",
+    "category": "logika",
+    "difficulty": 4,
+    "active": false,
+    "payload": {
+      "symbols": [
+        "🧭",
+        "🔑",
+        "🪙",
+        "👑"
+      ],
+      "secret_indices": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "length": 4,
+      "allow_repeated": false,
+      "max_attempts": 6
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Otkrij skrivenu kombinaciju od četiri simbola. Koristi tragove nakon svakog pokušaja.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "feedback": "exact_and_misplaced"
+        }
+      }
+    ]
+  },
+  {
+    "id": "spj-sr-000011",
+    "round_type": "spojnice",
+    "arena_scope": "global",
+    "category": "geografija",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "kontinent",
+          "right": "Afrika"
+        },
+        {
+          "id": "p2",
+          "left": "okean",
+          "right": "Tihi okean"
+        },
+        {
+          "id": "p3",
+          "left": "pustinja",
+          "right": "Sahara"
+        },
+        {
+          "id": "p4",
+          "left": "planina",
+          "right": "Alpi"
+        }
+      ],
+      "pair_count": 4,
+      "match_rule": "one_to_one"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Poveži svaki pojam sa odgovarajućim parom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "instruction": "Svaki odgovor može se upotrebiti samo jednom."
+        }
+      }
+    ]
+  },
+  {
+    "id": "spj-sr-000012",
+    "round_type": "spojnice",
+    "arena_scope": "global",
+    "category": "umetnost",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "pisac",
+          "right": "književnost"
+        },
+        {
+          "id": "p2",
+          "left": "glumac",
+          "right": "film"
+        },
+        {
+          "id": "p3",
+          "left": "režiser",
+          "right": "režija"
+        },
+        {
+          "id": "p4",
+          "left": "pesnik",
+          "right": "poezija"
+        }
+      ],
+      "pair_count": 4,
+      "match_rule": "one_to_one"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Poveži svaki pojam sa odgovarajućim parom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "instruction": "Svaki odgovor može se upotrebiti samo jednom."
+        }
+      }
+    ]
+  },
+  {
+    "id": "spj-sr-000013",
+    "round_type": "spojnice",
+    "arena_scope": "global",
+    "category": "biologija",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "pčela",
+          "right": "oprašivanje"
+        },
+        {
+          "id": "p2",
+          "left": "hrast",
+          "right": "žir"
+        },
+        {
+          "id": "p3",
+          "left": "gljiva",
+          "right": "spore"
+        },
+        {
+          "id": "p4",
+          "left": "paprat",
+          "right": "spore"
+        }
+      ],
+      "pair_count": 4,
+      "match_rule": "one_to_one"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Poveži svaki pojam sa odgovarajućim parom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "instruction": "Svaki odgovor može se upotrebiti samo jednom."
+        }
+      }
+    ]
+  },
+  {
+    "id": "spj-sr-000014",
+    "round_type": "spojnice",
+    "arena_scope": "global",
+    "category": "merni instrumenti",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "termometar",
+          "right": "temperatura"
+        },
+        {
+          "id": "p2",
+          "left": "barometar",
+          "right": "pritisak"
+        },
+        {
+          "id": "p3",
+          "left": "higrometar",
+          "right": "vlažnost"
+        },
+        {
+          "id": "p4",
+          "left": "anemometar",
+          "right": "brzina vetra"
+        }
+      ],
+      "pair_count": 4,
+      "match_rule": "one_to_one"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Poveži svaki pojam sa odgovarajućim parom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "instruction": "Svaki odgovor može se upotrebiti samo jednom."
+        }
+      }
+    ]
+  },
+  {
+    "id": "spj-sr-000015",
+    "round_type": "spojnice",
+    "arena_scope": "global",
+    "category": "muzika",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Mocart",
+          "right": "Austrija"
+        },
+        {
+          "id": "p2",
+          "left": "Šopen",
+          "right": "Poljska"
+        },
+        {
+          "id": "p3",
+          "left": "Betoven",
+          "right": "Nemačka"
+        },
+        {
+          "id": "p4",
+          "left": "Čajkovski",
+          "right": "Rusija"
+        }
+      ],
+      "pair_count": 4,
+      "match_rule": "one_to_one"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Poveži svaki pojam sa odgovarajućim parom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "instruction": "Svaki odgovor može se upotrebiti samo jednom."
+        }
+      }
+    ]
+  },
+  {
+    "id": "spj-sr-000016",
+    "round_type": "spojnice",
+    "arena_scope": "global",
+    "category": "hidrografija",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Dunav",
+          "right": "Crno more"
+        },
+        {
+          "id": "p2",
+          "left": "Sava",
+          "right": "Dunav"
+        },
+        {
+          "id": "p3",
+          "left": "Tisa",
+          "right": "Dunav"
+        },
+        {
+          "id": "p4",
+          "left": "Drina",
+          "right": "Sava"
+        }
+      ],
+      "pair_count": 4,
+      "match_rule": "one_to_one"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Poveži svaki pojam sa odgovarajućim parom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "instruction": "Svaki odgovor može se upotrebiti samo jednom."
+        }
+      }
+    ]
+  },
+  {
+    "id": "spj-sr-000017",
+    "round_type": "spojnice",
+    "arena_scope": "global",
+    "category": "hemija",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "H₂O",
+          "right": "voda"
+        },
+        {
+          "id": "p2",
+          "left": "O₂",
+          "right": "kiseonik"
+        },
+        {
+          "id": "p3",
+          "left": "CO₂",
+          "right": "ugljen-dioksid"
+        },
+        {
+          "id": "p4",
+          "left": "NaCl",
+          "right": "kuhinjska so"
+        }
+      ],
+      "pair_count": 4,
+      "match_rule": "one_to_one"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Poveži svaki pojam sa odgovarajućim parom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "instruction": "Svaki odgovor može se upotrebiti samo jednom."
+        }
+      }
+    ]
+  },
+  {
+    "id": "spj-sr-000018",
+    "round_type": "spojnice",
+    "arena_scope": "global",
+    "category": "čula",
+    "difficulty": 4,
+    "active": false,
+    "payload": {
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "oko",
+          "right": "vid"
+        },
+        {
+          "id": "p2",
+          "left": "uvo",
+          "right": "sluh"
+        },
+        {
+          "id": "p3",
+          "left": "nos",
+          "right": "miris"
+        },
+        {
+          "id": "p4",
+          "left": "jezik",
+          "right": "ukus"
+        }
+      ],
+      "pair_count": 4,
+      "match_rule": "one_to_one"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Poveži svaki pojam sa odgovarajućim parom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "instruction": "Svaki odgovor može se upotrebiti samo jednom."
+        }
+      }
+    ]
+  },
+  {
+    "id": "spj-sr-000019",
+    "round_type": "spojnice",
+    "arena_scope": "global",
+    "category": "godišnja doba",
+    "difficulty": 4,
+    "active": false,
+    "payload": {
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "proleće",
+          "right": "cvetanje"
+        },
+        {
+          "id": "p2",
+          "left": "leto",
+          "right": "dugi dani"
+        },
+        {
+          "id": "p3",
+          "left": "jesen",
+          "right": "opadanje lišća"
+        },
+        {
+          "id": "p4",
+          "left": "zima",
+          "right": "mraz"
+        }
+      ],
+      "pair_count": 4,
+      "match_rule": "one_to_one"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Poveži svaki pojam sa odgovarajućim parom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "instruction": "Svaki odgovor može se upotrebiti samo jednom."
+        }
+      }
+    ]
+  },
+  {
+    "id": "spj-sr-000020",
+    "round_type": "spojnice",
+    "arena_scope": "global",
+    "category": "instrumenti",
+    "difficulty": 4,
+    "active": false,
+    "payload": {
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "gitara",
+          "right": "žice"
+        },
+        {
+          "id": "p2",
+          "left": "truba",
+          "right": "usnik"
+        },
+        {
+          "id": "p3",
+          "left": "bubanj",
+          "right": "membrana"
+        },
+        {
+          "id": "p4",
+          "left": "flauta",
+          "right": "duvanje"
+        }
+      ],
+      "pair_count": 4,
+      "match_rule": "one_to_one"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Poveži svaki pojam sa odgovarajućim parom.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "instruction": "Svaki odgovor može se upotrebiti samo jednom."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pyt-sr-000011",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "astronomija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "NASA",
+    "source_url": "https://science.nasa.gov/sun/",
+    "verified_at": "2026-12-23T00:00:00Z",
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Sunce",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/sun/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je zvezda najbliža Zemlji?",
+        "options": [
+          "Sirijus",
+          "Sunce",
+          "Vega",
+          "Polaris"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "explanation": "Sunce"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pyt-sr-000012",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "biologija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "NASA",
+    "source_url": "https://climatekids.nasa.gov/",
+    "verified_at": "2026-12-23T00:00:00Z",
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Ugljen-dioksid",
+      "source_name": "NASA",
+      "source_url": "https://climatekids.nasa.gov/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji gas biljke uglavnom koriste u fotosintezi?",
+        "options": [
+          "Kiseonik",
+          "Azot",
+          "Ugljen-dioksid",
+          "Helijum"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "explanation": "Ugljen-dioksid"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pyt-sr-000013",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "astronomija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "NASA",
+    "source_url": "https://science.nasa.gov/moon/",
+    "verified_at": "2026-12-23T00:00:00Z",
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Mesec",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/moon/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je prirodni satelit Zemlje?",
+        "options": [
+          "Fobos",
+          "Mesec",
+          "Evropa",
+          "Titan"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "explanation": "Mesec"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pyt-sr-000014",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "astronomija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "NASA",
+    "source_url": "https://science.nasa.gov/saturn/",
+    "verified_at": "2026-12-23T00:00:00Z",
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Saturn",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/saturn/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja planeta ima najizraženiji sistem prstenova?",
+        "options": [
+          "Mars",
+          "Venera",
+          "Saturn",
+          "Merkur"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "explanation": "Saturn"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pyt-sr-000015",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "geografija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "NOAA",
+    "source_url": "https://oceanservice.noaa.gov/facts/ocean.html",
+    "verified_at": "2026-12-23T00:00:00Z",
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Tihi okean",
+      "source_name": "NOAA",
+      "source_url": "https://oceanservice.noaa.gov/facts/ocean.html"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je najveći okean na Zemlji?",
+        "options": [
+          "Atlantski",
+          "Indijski",
+          "Arktički",
+          "Tihi"
+        ],
+        "answer_index": 3,
+        "extra": {
+          "explanation": "Tihi okean"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pyt-sr-000016",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "geografija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "National Geographic",
+    "source_url": "https://education.nationalgeographic.org/resource/sahara-desert/",
+    "verified_at": "2026-12-23T00:00:00Z",
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Afrika",
+      "source_name": "National Geographic",
+      "source_url": "https://education.nationalgeographic.org/resource/sahara-desert/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Na kom kontinentu se nalazi pustinja Sahara?",
+        "options": [
+          "Azija",
+          "Afrika",
+          "Australija",
+          "Južna Amerika"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "explanation": "Afrika"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pyt-sr-000017",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "kultura",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "UNESCO",
+    "source_url": "https://www.unesco.org/en",
+    "verified_at": "2026-12-23T00:00:00Z",
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Pariz",
+      "source_name": "UNESCO",
+      "source_url": "https://www.unesco.org/en"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji grad je domaćin sedišta UNESCO-a?",
+        "options": [
+          "Ženeva",
+          "Rim",
+          "Pariz",
+          "Beč"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "explanation": "Pariz"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pyt-sr-000018",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "geografija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "National Geographic",
+    "source_url": "https://education.nationalgeographic.org/resource/mount-everest/",
+    "verified_at": "2026-12-23T00:00:00Z",
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Mont Everest",
+      "source_name": "National Geographic",
+      "source_url": "https://education.nationalgeographic.org/resource/mount-everest/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove najviši vrh sveta iznad nivoa mora?",
+        "options": [
+          "K2",
+          "Mont Everest",
+          "Kilimandžaro",
+          "Mont Blan"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "explanation": "Mont Everest"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pyt-sr-000019",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "biologija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "MedlinePlus",
+    "source_url": "https://medlineplus.gov/ency/article/000468.htm",
+    "verified_at": "2026-12-23T00:00:00Z",
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Srce",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/ency/article/000468.htm"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji organ pumpa krv kroz ljudsko telo?",
+        "options": [
+          "Pluća",
+          "Jetra",
+          "Srce",
+          "Bubreg"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "explanation": "Srce"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pyt-sr-000020",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "hemija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Royal Society of Chemistry",
+    "source_url": "https://www.rsc.org/periodic-table/element/79/gold",
+    "verified_at": "2026-12-23T00:00:00Z",
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Au",
+      "source_name": "Royal Society of Chemistry",
+      "source_url": "https://www.rsc.org/periodic-table/element/79/gold"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je hemijska oznaka za zlato?",
+        "options": [
+          "Ag",
+          "Fe",
+          "Au",
+          "Cu"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "explanation": "Au"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aso-sr-000011",
+    "round_type": "asocijacije",
+    "arena_scope": "global",
+    "category": "hemijski elementi",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "columns": [
+        {
+          "id": "A",
+          "clues": [
+            "Vodonik",
+            "Najlakši element",
+            "H",
+            "Gorivo u zvezdama"
+          ],
+          "answer": "VODONIK"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Plemeniti gas",
+            "Svetleći natpisi",
+            "He",
+            "Drugi element"
+          ],
+          "answer": "HELIJUM"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Rđa",
+            "Fe",
+            "Metal",
+            "Krv sadrži ga"
+          ],
+          "answer": "GVOŽĐE"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Cu",
+            "Električni provodnik",
+            "Crvenkast metal",
+            "Žica"
+          ],
+          "answer": "BAKAR"
+        }
+      ],
+      "final_answer": "HEMIJSKI ELEMENTI",
+      "mode": "four_columns_and_final"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "column_answers": [
+            "VODONIK",
+            "HELIJUM",
+            "GVOŽĐE",
+            "BAKAR"
+          ],
+          "final_answer": "HEMIJSKI ELEMENTI"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aso-sr-000012",
+    "round_type": "asocijacije",
+    "arena_scope": "global",
+    "category": "evropske prestonice",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "columns": [
+        {
+          "id": "A",
+          "clues": [
+            "Ajfelov toranj",
+            "Sena",
+            "Luvr",
+            "Francuska"
+          ],
+          "answer": "PARIZ"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Koloseum",
+            "Tibar",
+            "Italija",
+            "Vatikan u blizini"
+          ],
+          "answer": "RIM"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Temza",
+            "Big Ben",
+            "Ujedinjeno Kraljevstvo",
+            "Vestminster"
+          ],
+          "answer": "LONDON"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Dunav",
+            "Parlament",
+            "Mađarska",
+            "Budim"
+          ],
+          "answer": "BUDIMPEŠTA"
+        }
+      ],
+      "final_answer": "EVROPSKE PRESTONICE",
+      "mode": "four_columns_and_final"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "column_answers": [
+            "PARIZ",
+            "RIM",
+            "LONDON",
+            "BUDIMPEŠTA"
+          ],
+          "final_answer": "EVROPSKE PRESTONICE"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aso-sr-000013",
+    "round_type": "asocijacije",
+    "arena_scope": "global",
+    "category": "književni žanrovi",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "columns": [
+        {
+          "id": "A",
+          "clues": [
+            "Stihovi",
+            "Rima",
+            "Lirsko",
+            "Pesma"
+          ],
+          "answer": "POEZIJA"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Radnja",
+            "Likovi",
+            "Poglavlja",
+            "Proza"
+          ],
+          "answer": "ROMAN"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Scena",
+            "Dijalog",
+            "Činovi",
+            "Publika"
+          ],
+          "answer": "DRAMA"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Zagonetka",
+            "Tragovi",
+            "Istraga",
+            "Detektiv"
+          ],
+          "answer": "KRIMIĆ"
+        }
+      ],
+      "final_answer": "KNJIŽEVNI ŽANROVI",
+      "mode": "four_columns_and_final"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "column_answers": [
+            "POEZIJA",
+            "ROMAN",
+            "DRAMA",
+            "KRIMIĆ"
+          ],
+          "final_answer": "KNJIŽEVNI ŽANROVI"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aso-sr-000014",
+    "round_type": "asocijacije",
+    "arena_scope": "global",
+    "category": "vremenske jedinice",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "columns": [
+        {
+          "id": "A",
+          "clues": [
+            "60 sekundi",
+            "Kazaljka",
+            "Sat",
+            "Trajanje"
+          ],
+          "answer": "MINUT"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "60 minuta",
+            "Brojčanik",
+            "Dan ima 24",
+            "Vreme"
+          ],
+          "answer": "SAT"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "7 dana",
+            "Ponedeljak",
+            "Nedelja",
+            "Kalendar"
+          ],
+          "answer": "SEDMICA"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "12 meseci",
+            "Januar",
+            "Decembar",
+            "Godina"
+          ],
+          "answer": "GODINA"
+        }
+      ],
+      "final_answer": "VREMENSKE JEDINICE",
+      "mode": "four_columns_and_final"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "column_answers": [
+            "MINUT",
+            "SAT",
+            "SEDMICA",
+            "GODINA"
+          ],
+          "final_answer": "VREMENSKE JEDINICE"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aso-sr-000015",
+    "round_type": "asocijacije",
+    "arena_scope": "global",
+    "category": "delovi biljke",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "columns": [
+        {
+          "id": "A",
+          "clues": [
+            "Upija vodu",
+            "U zemlji",
+            "Korenov sistem",
+            "Koreni"
+          ],
+          "answer": "KOREN"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Fotosinteza",
+            "Zeleni pigment",
+            "Listovi",
+            "Sunčeva svetlost"
+          ],
+          "answer": "LIST"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Nosi listove",
+            "Stablo",
+            "Drvenast",
+            "Grane"
+          ],
+          "answer": "STABLO"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Razmnožavanje",
+            "Latice",
+            "Prašnici",
+            "Oprašivanje"
+          ],
+          "answer": "CVET"
+        }
+      ],
+      "final_answer": "DELOVI BILJKE",
+      "mode": "four_columns_and_final"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "column_answers": [
+            "KOREN",
+            "LIST",
+            "STABLO",
+            "CVET"
+          ],
+          "final_answer": "DELOVI BILJKE"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aso-sr-000016",
+    "round_type": "asocijacije",
+    "arena_scope": "global",
+    "category": "sportovi",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "columns": [
+        {
+          "id": "A",
+          "clues": [
+            "Mreža",
+            "Servis",
+            "Set",
+            "Reket"
+          ],
+          "answer": "TENIS"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Bazен",
+            "Stilovi",
+            "Staze",
+            "Plivač"
+          ],
+          "answer": "PLIVANJE"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Tatami",
+            "Kimono",
+            "Bacanja",
+            "Džudo"
+          ],
+          "answer": "DŽUDO"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Staza",
+            "Pedale",
+            "Bicikl",
+            "Trka"
+          ],
+          "answer": "BICIKLIZAM"
+        }
+      ],
+      "final_answer": "SPORTOVI",
+      "mode": "four_columns_and_final"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "column_answers": [
+            "TENIS",
+            "PLIVANJE",
+            "DŽUDO",
+            "BICIKLIZAM"
+          ],
+          "final_answer": "SPORTOVI"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aso-sr-000017",
+    "round_type": "asocijacije",
+    "arena_scope": "global",
+    "category": "muzika",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "columns": [
+        {
+          "id": "A",
+          "clues": [
+            "Dirigent",
+            "Gudala",
+            "Simfonija",
+            "Orkestar"
+          ],
+          "answer": "KLASIČNA MUZIKA"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Gramofon",
+            "Vinil",
+            "Ploča",
+            "Igla"
+          ],
+          "answer": "GRAMOFON"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Takt",
+            "Tempo",
+            "Ritam",
+            "Metronom"
+          ],
+          "answer": "RITAM"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Refren",
+            "Strofa",
+            "Tekst",
+            "Melodija"
+          ],
+          "answer": "PESMA"
+        }
+      ],
+      "final_answer": "MUZIKA",
+      "mode": "four_columns_and_final"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "column_answers": [
+            "KLASIČNA MUZIKA",
+            "GRAMOFON",
+            "RITAM",
+            "PESMA"
+          ],
+          "final_answer": "MUZIKA"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aso-sr-000018",
+    "round_type": "asocijacije",
+    "arena_scope": "global",
+    "category": "geometrija",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "columns": [
+        {
+          "id": "A",
+          "clues": [
+            "Tri stranice",
+            "Tri ugla",
+            "Temena",
+            "Trougao"
+          ],
+          "answer": "TROUGAO"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Četiri jednake stranice",
+            "Pravi uglovi",
+            "Dijagonale",
+            "Geometrija"
+          ],
+          "answer": "KVADRAT"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Poluprečnik",
+            "Prečnik",
+            "Obim",
+            "Krug"
+          ],
+          "answer": "KRUG"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Pet stranica",
+            "Pet uglova",
+            "Mnogougao",
+            "Geometrija"
+          ],
+          "answer": "PETOUGAO"
+        }
+      ],
+      "final_answer": "GEOMETRIJSKI OBLICI",
+      "mode": "four_columns_and_final"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "column_answers": [
+            "TROUGAO",
+            "KVADRAT",
+            "KRUG",
+            "PETOUGAO"
+          ],
+          "final_answer": "GEOMETRIJSKI OBLICI"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aso-sr-000019",
+    "round_type": "asocijacije",
+    "arena_scope": "global",
+    "category": "ekologija",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "columns": [
+        {
+          "id": "A",
+          "clues": [
+            "Ponovna upotreba",
+            "Otpad",
+            "Materijali",
+            "Kanta"
+          ],
+          "answer": "RECIKLAŽA"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Staklo",
+            "Papir",
+            "Metal",
+            "Plastika"
+          ],
+          "answer": "AMBALAŽA"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Šuma",
+            "Ugljenik",
+            "Kiseonik",
+            "Drveće"
+          ],
+          "answer": "DRVEĆE"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Obnovljivi izvor",
+            "Paneli",
+            "Svetlost",
+            "Dan"
+          ],
+          "answer": "SUNČEVA ENERGIJA"
+        }
+      ],
+      "final_answer": "EKOLOGIJA",
+      "mode": "four_columns_and_final"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "column_answers": [
+            "RECIKLAŽA",
+            "AMBALAŽA",
+            "DRVEĆE",
+            "SUNČEVA ENERGIJA"
+          ],
+          "final_answer": "EKOLOGIJA"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aso-sr-000020",
+    "round_type": "asocijacije",
+    "arena_scope": "global",
+    "category": "svakodnevni život",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "columns": [
+        {
+          "id": "A",
+          "clues": [
+            "Recept",
+            "Sastojci",
+            "Rerna",
+            "Kuvanje"
+          ],
+          "answer": "KUHINJA"
+        },
+        {
+          "id": "B",
+          "clues": [
+            "Jastuk",
+            "Dušek",
+            "Spavanje",
+            "Noć"
+          ],
+          "answer": "SPAVAĆA SOBA"
+        },
+        {
+          "id": "C",
+          "clues": [
+            "Polica",
+            "Knjige",
+            "Čitanje",
+            "Tišina"
+          ],
+          "answer": "BIBLIOTEKA"
+        },
+        {
+          "id": "D",
+          "clues": [
+            "Kasa",
+            "Korpa",
+            "Kupovina",
+            "Rafovi"
+          ],
+          "answer": "PRODAVNICA"
+        }
+      ],
+      "final_answer": "SVAKODNEVNI ŽIVOT",
+      "mode": "four_columns_and_final"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Reši četiri kolone i pronađi zajedničko konačno rešenje.",
+        "options": [],
+        "answer_index": null,
+        "extra": {
+          "column_answers": [
+            "KUHINJA",
+            "SPAVAĆA SOBA",
+            "BIBLIOTEKA",
+            "PRODAVNICA"
+          ],
+          "final_answer": "SVAKODNEVNI ŽIVOT"
+        }
+      }
+    ]
+  }
+]
