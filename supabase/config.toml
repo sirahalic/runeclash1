@@ -1,0 +1,4 @@
+project_id = "runeclash"
+
+[functions.get-match-state]
+verify_jwt = true
