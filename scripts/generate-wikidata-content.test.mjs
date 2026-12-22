@@ -34,5 +34,5 @@ test('SPARQL query koristi direktne Wikidata property URI-jeve',()=>{
  const q=buildQuery();
  assert.match(q,/wdt:P36/);
  assert.match(q,/wdt:P17/);
- assert.match(q,/FILTER\\(isIRI\\(\\?value\\)\\)/);
+ assert.ok(q.includes('FILTER(isIRI(?value))'));
 });
