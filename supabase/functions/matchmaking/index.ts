@@ -59,10 +59,17 @@ Deno.serve(async (request: Request) => {
       ? await admin.rpc("leave_matchmaking_queue", {
           p_player_id: authData.user.id
         })
-      : await admin.rpc("advance_match_round", {
-          p_match_id: body.matchId,
-          p_player_id: authData.user.id
-        });
+      : await (async () => {
+          const heartbeat = await admin.rpc("match_heartbeat", {
+            p_match_id: body.matchId,
+            p_player_id: authData.user.id
+          });
+          if (heartbeat.error) return heartbeat;
+          return await admin.rpc("advance_match_round", {
+            p_match_id: body.matchId,
+            p_player_id: authData.user.id
+          });
+        })();
 
   if (rpc.error) {
     const message = rpc.error.message ?? "";
@@ -78,6 +85,13 @@ Deno.serve(async (request: Request) => {
     const activation = await admin.rpc("activate_match_if_ready", { p_match_id: result.matchId });
     if (activation.error) return json(500, { error: "match_activation_unavailable" });
     const state = activation.data as Record<string, unknown>;
+    if (state.status === "active") {
+      const presence = await admin.rpc("ensure_match_presence", {
+        p_match_id: result.matchId,
+        p_player_id: authData.user.id
+      });
+      if (presence.error) return json(500, { error: "match_presence_unavailable" });
+    }
     return json(200, {
       ...result,
       matchStatus: state.status,
