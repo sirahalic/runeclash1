@@ -1,0 +1,4738 @@
+[
+  {
+    "id": "151",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Madrid"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je glavni grad Španije?",
+        "options": [
+          "Barselona",
+          "Valensija",
+          "Madrid",
+          "Sevilja"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 151,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "152",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Južnoj Americi"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Na kom kontinentu se nalazi reka Amazon?",
+        "options": [
+          "Africi",
+          "Aziji",
+          "Južnoj Americi",
+          "Severnoj Americi"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 152,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "153",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Mont Everest"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je najviši planinski vrh na svetu?",
+        "options": [
+          "K2",
+          "Mont Everest",
+          "Kilimandžaro",
+          "Mon Blan"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 153,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "154",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Italija"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja država ima oblik čizme?",
+        "options": [
+          "Grčka",
+          "Španija",
+          "Italija",
+          "Portugalija"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 154,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "155",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Kairo"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je glavni grad Egipta?",
+        "options": [
+          "Aleksandrija",
+          "Kairo",
+          "Giza",
+          "Luksor"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 155,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "156",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Sava"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja reka protiče kroz Beograd i uliva se u Dunav?",
+        "options": [
+          "Tisa",
+          "Morava",
+          "Sava",
+          "Drina"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 156,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "157",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Azija"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je najveći kontinent na Zemlji po površini?",
+        "options": [
+          "Afrika",
+          "Severna Amerika",
+          "Azija",
+          "Evropa"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 157,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "158",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Tokio"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je glavni grad Japana?",
+        "options": [
+          "Kjoto",
+          "Osaka",
+          "Tokio",
+          "Hirošima"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 158,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "159",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Suecki"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji kanal povezuje Sredozemno i Crveno more?",
+        "options": [
+          "Panamski",
+          "Suecki",
+          "Kilski",
+          "Korintski"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 159,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "160",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Bolivija i Paragvaj"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje dve države u Južnoj Americi nemaju izlaz na more?",
+        "options": [
+          "Čile i Peru",
+          "Bolivija i Paragvaj",
+          "Urugvaj i Paragvaj",
+          "Ekvador i Bolivija"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 160,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "161",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Antananarivo"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je glavni grad Madagaskara?",
+        "options": [
+          "Maputo",
+          "Najrobi",
+          "Antananarivo",
+          "Lusaka"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 161,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "162",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Etna"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji vulkan na Siciliji je najaktivniji u Evropi?",
+        "options": [
+          "Vezuv",
+          "Stromboli",
+          "Etna",
+          "Vulkano"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 162,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "163",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Jadransko"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje more razdvaja Italiju i Balkansko poluostrvo?",
+        "options": [
+          "Tirensko",
+          "Jonsko",
+          "Jadransko",
+          "Egejsko"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 163,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "164",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Rejkjavik"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je najseverniji glavni grad suverene države na svetu?",
+        "options": [
+          "Oslo",
+          "Helsinki",
+          "Rejkjavik",
+          "Stokholm"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 164,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "165",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Kalahari"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kroz koju pustinju protiče reka Okavango?",
+        "options": [
+          "Saharu",
+          "Namib",
+          "Kalahari",
+          "Gobi"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 165,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "166",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Pirineji"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji planinski venac razdvaja Francusku i Španiju?",
+        "options": [
+          "Alpi",
+          "Pirineji",
+          "Apenini",
+          "Karpati"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 166,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "167",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Volga"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je najduža reka koja se uliva u Kaspijsko jezero?",
+        "options": [
+          "Ural",
+          "Volga",
+          "Kura",
+          "Terek"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 167,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "168",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Malajski prolaz"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove moreuz između Sumatre i Malezijskog poluostrva?",
+        "options": [
+          "Sunda prolaz",
+          "Malajski prolaz",
+          "Lombok prolaz",
+          "Makasarski prolaz"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 168,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "169",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Šri Džajavardenepura Kote"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je administrativni glavni grad Šri Lanke?",
+        "options": [
+          "Kolombo",
+          "Kandi",
+          "Šri Džajavardenepura Kote",
+          "Gale"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 169,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "170",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Dunav"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja reka nastaje spajanjem reka Brigah i Breg u Švarcvaldu?",
+        "options": [
+          "Rajna",
+          "Majna",
+          "Dunav",
+          "Elba"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 170,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "171",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Čile"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je najjužnija suverena država na svetu po geografskoj širini?",
+        "options": [
+          "Novi Zeland",
+          "Argentina",
+          "Čile",
+          "Južnoafrička Republika"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 171,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "172",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Botnički zaliv"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove zaliv koji razdvaja Švedsku i Finska?",
+        "options": [
+          "Finski zaliv",
+          "Riški zaliv",
+          "Botnički zaliv",
+          "Gdanjski zaliv"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 172,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "173",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Havajska ostrva"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji arhipelag u Pacifiku je nekada nosio naziv Sendvička ostrva?",
+        "options": [
+          "Fidži",
+          "Samoa",
+          "Havajska ostrva",
+          "Tonga"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 173,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "174",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Gambija"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je najmanja država na afričkom kopnu?",
+        "options": [
+          "Džibuti",
+          "Gambija",
+          "Esvatini",
+          "Lesoto"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 174,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "175",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Mongoliji"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "U kojoj državi se nalazi pustinja Gobi (pored Kine)?",
+        "options": [
+          "Kazahstanu",
+          "Mongoliji",
+          "Uzbekistanu",
+          "Turkmenistanu"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 175,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "176",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "1939."
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje godine je počeo Drugi svetski rat?",
+        "options": [
+          "1937.",
+          "1939.",
+          "1941.",
+          "1945."
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 176,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "177",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Džordž Vašington"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je bio prvi predsednik Sjedinjenih Američkih Država?",
+        "options": [
+          "Tomas Džeferson",
+          "Abraham Linkoln",
+          "Džordž Vašington",
+          "Džon Adams"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 177,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "178",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Egiptu"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "U kojoj zemlji su izgrađene čuvene piramide u Gizi?",
+        "options": [
+          "Iraku",
+          "Meksiku",
+          "Egiptu",
+          "Peruu"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 178,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "179",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Stefan Dušan"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji srpski srednjovekovni vladar je krunisan za cara 1346. godine?",
+        "options": [
+          "Stefan Nemanja",
+          "Kralj Milutin",
+          "Stefan Dušan",
+          "Knez Lazar"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 179,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "180",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Miloš Obrenović"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je bio vođa Drugog srpskog ustanka 1815. godine?",
+        "options": [
+          "Karađorđe",
+          "Miloš Obrenović",
+          "Vuk Karadžić",
+          "Ilija Garašanin"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 180,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "181",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Titanik"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zvao čuveni putnički brod koji je potonuo 1912. godine?",
+        "options": [
+          "Luzitanija",
+          "Titanik",
+          "Britanik",
+          "Olimpik"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 181,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "182",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Stari Grci"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja drevna civilizacija je organizovala prve Olimpijske igre?",
+        "options": [
+          "Rimljani",
+          "Egipćani",
+          "Stari Grci",
+          "Persijanci"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 182,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "183",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "1969."
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje godine je čovek prvi put sleteo na Mesec?",
+        "options": [
+          "1965.",
+          "1969.",
+          "1971.",
+          "1975."
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 183,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "184",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Hanibal"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je bio vođa kartaginske vojske koji je prešao Alpe sa slonovima?",
+        "options": [
+          "Hamilkar",
+          "Hasdrubal",
+          "Hanibal",
+          "Scipion"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 184,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "185",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "1878."
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje godine je održan Berlinski kongres na kom je priznata nezavisnost Srbije?",
+        "options": [
+          "1856.",
+          "1878.",
+          "1908.",
+          "1912."
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 185,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "186",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Kleopatra VII"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je bila poslednja aktivna vladarka drevnog Egipta iz dinastije Ptolemejida?",
+        "options": [
+          "Nefertiti",
+          "Hatšepsut",
+          "Kleopatra VII",
+          "Berenika"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 186,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "187",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "1917."
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje godine je izvršena Oktobarska revolucija u Rusiji?",
+        "options": [
+          "1905.",
+          "1914.",
+          "1917.",
+          "1922."
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 187,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "188",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Staljingradska bitka"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja bitka iz 1942–1943. predstavlja prekretnicu na Istočnom frontu?",
+        "options": [
+          "Kurska bitka",
+          "Staljingradska bitka",
+          "Bitka za Moskvu",
+          "Bitka za Berlin"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 188,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "189",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Džingis-kan"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je osnovao Mongolsko carstvo početkom XIII veka?",
+        "options": [
+          "Kublaj-kan",
+          "Džingis-kan",
+          "Tamerlan",
+          "Ogedej-kan"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 189,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "190",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "1949."
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje godine je osnovan vojni savez NATO?",
+        "options": [
+          "1945.",
+          "1949.",
+          "1955.",
+          "1961."
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 190,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "191",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Stefan Nemanja"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je bio otac Svetog Save (Rastka Nemanjića)?",
+        "options": [
+          "Stefan Prvovenčani",
+          "Stefan Nemanja",
+          "Vukan Nemanjić",
+          "Uroš I"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 191,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "192",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Justinijan I"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji rimski car je kodifikovao rimsko pravo u 'Corpus Iuris Civilis'?",
+        "options": [
+          "Konstantin",
+          "Teodosije",
+          "Justinijan I",
+          "Marko Aurelije"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 192,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "193",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Konstancu"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "U kom gradu je 1415. godine spaljen češki reformator Jan Hus?",
+        "options": [
+          "Pragu",
+          "Beču",
+          "Konstancu",
+          "Nirnbergu"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 193,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "194",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Jeromonah Makarije"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je bio štampar prve srpske ćirilične knjige 'Oktoih prvoglasnik' 1494.?",
+        "options": [
+          "Vuk Karadžić",
+          "Jeromonah Makarije",
+          "Božidar Vuković",
+          "Sava Mrkalj"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 194,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "195",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "1805."
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje godine je održana Bitka kod Austerlica (Bitka tri cara)?",
+        "options": [
+          "1800.",
+          "1805.",
+          "1812.",
+          "1815."
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 195,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "196",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Vostok 1"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zvao sovjetski svemirski brod u kom je leteo Jurij Gagarin?",
+        "options": [
+          "Sojuz 1",
+          "Sputnjik 2",
+          "Vostok 1",
+          "Voshod 1"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 196,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "197",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Maje"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja civilizacija je izgradila grad Čičen Ica na Jukatanu?",
+        "options": [
+          "Asteci",
+          "Inke",
+          "Maje",
+          "Tolteci"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 197,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "198",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Maršalov plan"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zvao američki program ekonomske obnove Evrope posle Drugog svetskog rata?",
+        "options": [
+          "Trumanova doktrina",
+          "Maršalov plan",
+          "Nju dil",
+          "Kejnsov plan"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 198,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "199",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Sumeri"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja civilizacija je prva izumela klinasto pismo u Mesopotamiji?",
+        "options": [
+          "Asirci",
+          "Vavilonci",
+          "Sumeri",
+          "Akađani"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 199,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "200",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Dimitrije Davidović"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je bio pisac Sretenjskog ustava iz 1835. godine?",
+        "options": [
+          "Ilija Garašanin",
+          "Dimitrije Davidović",
+          "Jovan Sterija Popović",
+          "Avram Petronijević"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 200,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "201",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "H2O"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je hemijska formula vode?",
+        "options": [
+          "CO2",
+          "H2O",
+          "O2",
+          "NaCl"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 201,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "202",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "8"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko planeta ima u Sunčevom sistemu?",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 202,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "203",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Srce"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji organ pumpa krv kroz ljudsko telo?",
+        "options": [
+          "Pluća",
+          "Jetra",
+          "Srce",
+          "Bubrezi"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 203,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "204",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Sunce"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je najbliža zvezda Zemlji?",
+        "options": [
+          "Proksima Kentauri",
+          "Sirijus",
+          "Sunce",
+          "Severnjača"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 204,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "205",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Gvožđe"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji hemijski element ima simbol Fe?",
+        "options": [
+          "Fluor",
+          "Fosfor",
+          "Gvožđe",
+          "Francijum"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 205,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "206",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Plavi kit"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja životinja je najveći sisar na svetu?",
+        "options": [
+          "Afrički slon",
+          "Plavi kit",
+          "Beli medved",
+          "Žirafa"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 206,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "207",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "100 °C"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Na koliko stepeni Celzijusa ključa čista voda na normalnom pritisku?",
+        "options": [
+          "90 °C",
+          "95 °C",
+          "100 °C",
+          "110 °C"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 207,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "208",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Natrijum-hlorid"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je hemijski naziv za kuhinjsku so?",
+        "options": [
+          "Kalcijum-karbonat",
+          "Natrijum-hlorid",
+          "Kalijum-hlorid",
+          "Natrijum-bikarbonat"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 208,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "209",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Butna kost"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je najduža i najjača kost u ljudskom telu?",
+        "options": [
+          "Goljenična kost",
+          "Nadlaktica",
+          "Butna kost",
+          "Karlica"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 209,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "210",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Albert Ajnštajn"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji naučnik je postavio teoriju opšte relativnosti 1915. godine?",
+        "options": [
+          "Isak Njutn",
+          "Nils Bor",
+          "Albert Ajnštajn",
+          "Maks Plank"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 210,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "211",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "12"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko pari rebara ima prosečan odrastao čovek?",
+        "options": [
+          "10",
+          "11",
+          "12",
+          "14"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 211,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "212",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Bronza"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja legura nastaje mešanjem bakra i kalaja?",
+        "options": [
+          "Mesing",
+          "Čelik",
+          "Bronza",
+          "Duraluminijum"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 212,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "213",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Helijum"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji gas se koristi kao nezapaljiva zamena za vodonik u balonima?",
+        "options": [
+          "Azot",
+          "Argon",
+          "Helijum",
+          "Neon"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 213,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "214",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Jupiter"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja planeta Sunčevog sistema ima najkraći dan (najbrže rotira)?",
+        "options": [
+          "Merkur",
+          "Mars",
+          "Jupiter",
+          "Saturn"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 214,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "215",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Neutron"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja čestica u atomskom jezgru nema električni naboj?",
+        "options": [
+          "Proton",
+          "Elektron",
+          "Neutron",
+          "Pozitron"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 215,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "216",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Decibel"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove jedinica za merenje jačine zvuka?",
+        "options": [
+          "Herc",
+          "Decibel",
+          "Paskal",
+          "Lumen"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 216,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "217",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Čepići"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji deo ljudskog oka je zadužen za prepoznavanje boja?",
+        "options": [
+          "Štapići",
+          "Čepići",
+          "Rožnjača",
+          "Zenica"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 217,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "218",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Majkl Faradej"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je otkrio zakon elektromagnetne indukcije 1831. godine?",
+        "options": [
+          "Džejms Maksvel",
+          "Majkl Faradej",
+          "Andre-Mari Amper",
+          "Alesandro Volta"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 218,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "219",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Anri Bekerel"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji naučnik je otkrio radioaktivnost uranijuma 1896. godine?",
+        "options": [
+          "Pjer Kiri",
+          "Anri Bekerel",
+          "Vilhelm Rendgen",
+          "Ernest Raderford"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 219,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "220",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Hlorovodonična"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja kiselina se nalazi u ljudskom želucu?",
+        "options": [
+          "Sumporna",
+          "Azotna",
+          "Hlorovodonična",
+          "Sirćetna"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 220,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "221",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Johanes Kepler"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je formulisao tri zakona planetarnog kretanja?",
+        "options": [
+          "Nikola Kopernik",
+          "Galileo Galilej",
+          "Johanes Kepler",
+          "Tiho Brahe"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 221,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "222",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Mali mozak"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji deo mozga prvenstveno kontroliše ravnotežu i koordinaciju?",
+        "options": [
+          "Veliki mozak",
+          "Mali mozak",
+          "Produžena moždina",
+          "Hipotalamus"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 222,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "223",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Edvard Džener"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je razvio prvu uspešnu vakcinu protiv velikih boginja 1796. godine?",
+        "options": [
+          "Luj Paster",
+          "Edvard Džener",
+          "Robert Koh",
+          "Jonas Salk"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 223,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "224",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Refrakcija"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se naziva fenomen prelamanja svetlosti pri prelasku iz jedne sredine u drugu?",
+        "options": [
+          "Difrakcija",
+          "Refleksija",
+          "Refrakcija",
+          "Disperzija"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 224,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "226",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Hans Kristijan Andersen"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je napisao bajku 'Ružno pače'?",
+        "options": [
+          "Braća Grim",
+          "Hans Kristijan Andersen",
+          "Šarl Pero",
+          "Oskar Vajld"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 226,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "227",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Homer"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je napisao ep 'Ilijada' i 'Odiseja'?",
+        "options": [
+          "Sofokle",
+          "Euripid",
+          "Homer",
+          "Vergilije"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 227,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "228",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Vilijam Šekspir"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je autor tragedije 'Romeo i Julija'?",
+        "options": [
+          "Kristofer Marlou",
+          "Vilijam Šekspir",
+          "Džon Milton",
+          "Ben Džonson"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 228,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "229",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Ivo Andrić"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji srpski pisac je napisao 'Prokletu avliju'?",
+        "options": [
+          "Miloš Crnjanski",
+          "Ivo Andrić",
+          "Branko Ćopić",
+          "Danilo Kiš"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 229,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "230",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Antoan de Sent Egziperi"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je napisao roman 'Mali princ'?",
+        "options": [
+          "Žil Vern",
+          "Antoan de Sent Egziperi",
+          "Viktor Igo",
+          "Aleksandar Dima"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 230,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "231",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Ludvig van Betoven"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji kompozitor je napisao 'Devetu simfoniju' i 'Odu radosti'?",
+        "options": [
+          "Mocart",
+          "Ludvig van Betoven",
+          "Franc Šubert",
+          "Johanes Brams"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 231,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "232",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Lav Nikolajevič Tolstoj"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je napisao roman 'Ana Karenjina'?",
+        "options": [
+          "Fjodor Dostojevski",
+          "Lav Nikolajevič Tolstoj",
+          "Ivan Turgenjev",
+          "Anton Čehov"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 232,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "234",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Miloš Crnjanski"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je napisao roman 'Seobe'?",
+        "options": [
+          "Ivo Andrić",
+          "Miloš Crnjanski",
+          "Borislav Pekić",
+          "Dobrica Ćosić"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 234,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "235",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Johan Volfgang fon Gete"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je autor tragedije 'Faust'?",
+        "options": [
+          "Fridrih Šiler",
+          "Johan Volfgang fon Gete",
+          "Hajnrih Hajne",
+          "Tomas Man"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 235,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "236",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Madridu"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "U kom gradu se nalazi čuveni muzej Prado?",
+        "options": [
+          "Barseloni",
+          "Madridu",
+          "Lisabonu",
+          "Sevilji"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 236,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "237",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Merso"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove glavni junak romana 'Stranac' Albera Kamija?",
+        "options": [
+          "Raskoljnikov",
+          "Merso",
+          "K.",
+          "Sartr"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 237,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "238",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Radoje Domanović"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je napisao satirične pripovetke 'Vođa' i 'Danga'?",
+        "options": [
+          "Branislav Nušić",
+          "Radoje Domanović",
+          "Stevan Sremac",
+          "Laza Lazarević"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 238,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "239",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Mikelanđelo Buonaroti"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je naslikao plafon Sikstinske kapele u Vatikanu?",
+        "options": [
+          "Leonardo da Vinči",
+          "Mikelanđelo Buonaroti",
+          "Donatelo",
+          "Karavađo"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 239,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "240",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Rene Dekart"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji francuski filozof je izrekao 'Mislim, dakle postojim'?",
+        "options": [
+          "Volter",
+          "Žan-Žak Ruso",
+          "Rene Dekart",
+          "Blez Paskal"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 240,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "241",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Sofokle"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je napisao antičku tragediju 'Antigona'?",
+        "options": [
+          "Eshil",
+          "Sofokle",
+          "Euripid",
+          "Aristofan"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 241,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "242",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Salvador Dali"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji slikar je bio jedan od najpoznatijih predstavnika nadrealizma?",
+        "options": [
+          "Klod Mone",
+          "Salvador Dali",
+          "Pjer Ogist Renoar",
+          "Edvard Munk"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 242,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "243",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Đovani Bokačo"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je napisao zbirku pripovedaka 'Dekameron' u XIV veku?",
+        "options": [
+          "Dante Aligijeri",
+          "Đovani Bokačo",
+          "Frančesko Petrarka",
+          "Ludoviko Ariosto"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 243,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "244",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Platon"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji antički filozof je napisao dijalog 'Država' (Politeia)?",
+        "options": [
+          "Sokrat",
+          "Platon",
+          "Aristotel",
+          "Epikur"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 244,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "245",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Franc Šubert"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je komponovao 'Nedovršenu simfoniju' (Simfoniju br. 8 u h-molu)?",
+        "options": [
+          "Jozef Hajdn",
+          "Franc Šubert",
+          "Robert Šuman",
+          "Feliks Mendelson"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 245,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "246",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Ogist Roden"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je autor čuvene skulpture 'Mislilac'?",
+        "options": [
+          "Antonio Kanova",
+          "Ogist Roden",
+          "Konstantin Brankuši",
+          "Alberto Đakometi"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 246,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "247",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Vasko Popa"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je napisao zbirku pesama 'Kora' 1953. godine?",
+        "options": [
+          "Miodrag Pavlović",
+          "Vasko Popa",
+          "Branko Miljković",
+          "Stevan Raičković"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 247,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "248",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Fridrih Niče"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji nemački filozof je napisao 'Tako je govorio Zaratustra'?",
+        "options": [
+          "Artur Šopenhauer",
+          "Fridrih Niče",
+          "Martin Hajdeger",
+          "Karl Marks"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 248,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "249",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Volfgang Amadeus Mocart"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je komponovao operu 'Čarobna frula'?",
+        "options": [
+          "Đoakino Rosini",
+          "Volfgang Amadeus Mocart",
+          "Đuzepe Verdi",
+          "Rihard Vagner"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 249,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "250",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Impresionizam"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji umetnički pravac je dobio ime po slici Kloda Monea 'Impresija, rađanje sunca'?",
+        "options": [
+          "Ekspresionizam",
+          "Impresionizam",
+          "Kubizam",
+          "Fovizam"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 250,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "251",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Majkl Džekson"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je bio poznat kao 'Kralj popa'?",
+        "options": [
+          "Elvis Prisli",
+          "Majkl Džekson",
+          "Prins",
+          "Džordž Majkl"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 251,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "252",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Džejms Bond"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove tajni agent 007 iz romana Ijana Fleminga?",
+        "options": [
+          "Džejson Born",
+          "Itan Hant",
+          "Džejms Bond",
+          "Šerlok Holms"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 252,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "253",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Selin Dion"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja pevačica izvodi naslovnu pesmu za film 'Titanik'?",
+        "options": [
+          "Vitni Hjuston",
+          "Maraja Keri",
+          "Selin Dion",
+          "Madona"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 253,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "254",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Stiven Spilberg"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji reditelj je snimio filmove 'Ajkula', 'E.T.' i 'Park iz doba jure'?",
+        "options": [
+          "Džordž Lukas",
+          "Stiven Spilberg",
+          "Džejms Kameron",
+          "Martin Skorseze"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 254,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "255",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Springfild"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "U kom fiktivnom gradu živi porodica Simpson?",
+        "options": [
+          "Saut Park",
+          "Springfild",
+          "Kvahog",
+          "Gotam"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 255,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "256",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Kralj lavova"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji animirani Diznijev film iz 1994. je inspirisan 'Hamletom'?",
+        "options": [
+          "Aladin",
+          "Kralj lavova",
+          "Lepotica i zver",
+          "Herkul"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 256,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "257",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Liverpula"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Iz kog grada potiče čuveni bend The Beatles?",
+        "options": [
+          "Londona",
+          "Mančestera",
+          "Liverpula",
+          "Birmingema"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 257,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "258",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Slobodan Šijan"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je režirao film 'Maratonci trče počasni krug'?",
+        "options": [
+          "Goran Paskaljević",
+          "Slobodan Šijan",
+          "Dušan Kovačević",
+          "Živojin Pavlović"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 258,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "259",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Frensis Ford Kopola"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je režirao kultni film 'Kum' (The Godfather) iz 1972.?",
+        "options": [
+          "Martin Skorseze",
+          "Frensis Ford Kopola",
+          "Brajan de Palma",
+          "Serđo Leone"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 259,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "260",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Kurt Kobejn"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je bio pevač i gitarista američkog grandž benda Nirvana?",
+        "options": [
+          "Edi Veder",
+          "Kris Kornel",
+          "Kurt Kobejn",
+          "Lejn Stejli"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 260,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "261",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Početak (Inception)"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji film Kristofera Nolana iz 2010. govori o ulasku u tuđe snove?",
+        "options": [
+          "Interstelar",
+          "Početak (Inception)",
+          "Memento",
+          "Prestiž"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 261,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "262",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Vesteros"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove kontinent na kom se odvija veći deo serije 'Igra prestola'?",
+        "options": [
+          "Esos",
+          "Vesteros",
+          "Sotoros",
+          "Međuzemlje"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 262,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "263",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "ABBA"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja švedska grupa je pobedila na Evroviziji 1974. pesmom 'Waterloo'?",
+        "options": [
+          "Roxette",
+          "Ace of Base",
+          "ABBA",
+          "Europe"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 263,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "264",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Robert de Niro"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji glumac igra glavnu ulogu u Skorsezeovom filmu 'Taksista'?",
+        "options": [
+          "Al Paćino",
+          "Robert de Niro",
+          "Dastin Hofman",
+          "Harvi Kajtel"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 264,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "265",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Milanska skala"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove čuvena operska kuća u Milanu?",
+        "options": [
+          "Teatro di San Karlo",
+          "Milanska skala",
+          "La Feniče",
+          "Teatro Arđentina"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 265,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "266",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Variola vera"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji jugoslovenski film Gorana Markovića prati epidemiju variole u Beogradu?",
+        "options": [
+          "Nacionalna klasa",
+          "Variola vera",
+          "Specijalno vaspitanje",
+          "Sabirni centar"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 266,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "267",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Bijonse"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja pevačica drži rekord po broju osvojenih Gremi nagrada?",
+        "options": [
+          "Tejlor Svift",
+          "Adel",
+          "Bijonse",
+          "Areta Frenklin"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 267,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "268",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Alfred Hičkok"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji reditelj je snimio trilere 'Psiho', 'Vrtoglavica' i 'Ptice'?",
+        "options": [
+          "Bili Vajlder",
+          "Alfred Hičkok",
+          "Roman Polanski",
+          "Fric Lang"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 268,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "269",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Vudstok"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zvao čuveni muzički festival održan u avgustu 1969. u državi Njujork?",
+        "options": [
+          "Kočela",
+          "Monterej",
+          "Vudstok",
+          "Glastonberi"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 269,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "270",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Enio Morikone"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji kompozitor je autor čuvene muzike za vesterne Serđa Leonea?",
+        "options": [
+          "Nino Rota",
+          "Enio Morikone",
+          "Henri Mančini",
+          "Moris Žar"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 270,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "271",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Brajan Kranston"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji glumac tumači lik Voltera Vajta u seriji 'Čista hemija' (Breaking Bad)?",
+        "options": [
+          "Bob Odenkirk",
+          "Brajan Kranston",
+          "Aron Pol",
+          "Đankarlo Espozito"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 271,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "272",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Ingmar Bergman"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji reditelj je snimio film 'Sedmi pečat' iz 1957. godine?",
+        "options": [
+          "Karl Teodor Drajer",
+          "Ingmar Bergman",
+          "Federiko Felini",
+          "Fransoa Trifo"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 272,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "273",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Nirvana"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja grupa je objavila album 'Nevermind' 1991. godine?",
+        "options": [
+          "Pearl Jam",
+          "Soundgarden",
+          "Nirvana",
+          "Alice in Chains"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 273,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "274",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Vibranijum"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove izmišljeni metal od kog je napravljen štit Kapetana Amerike?",
+        "options": [
+          "Adamantijum",
+          "Vibranijum",
+          "Mitril",
+          "Unobtanijum"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 274,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "275",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film i muzika",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Snežana i sedam patuljaka"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je prvi dugometražni animirani film studija Volt Dizni iz 1937. godine?",
+        "options": [
+          "Pinokio",
+          "Snežana i sedam patuljaka",
+          "Fantazija",
+          "Bambi"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 275,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "276",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Na 4 godine"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Na koliko godina se održavaju Letnje olimpijske igre?",
+        "options": [
+          "Na 2 godine",
+          "Na 3 godine",
+          "Na 4 godine",
+          "Na 5 godina"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 276,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "277",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "7"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko igrača čini jednu vaterpolo ekipu u bazenu (sa golmanom)?",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 277,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "278",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "30"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko slova ima srpska ćirilica (Vukova azbuka)?",
+        "options": [
+          "28",
+          "30",
+          "32",
+          "34"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 278,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "279",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "12"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko ima znakova u zapadnom horoskopu?",
+        "options": [
+          "10",
+          "12",
+          "13",
+          "14"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 279,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "280",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Brazil"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja država je osvojila najviše titula svetskog prvaka u fudbalu?",
+        "options": [
+          "Nemačka",
+          "Italija",
+          "Brazil",
+          "Argentina"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 280,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "281",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Tur d'Frans"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove najpoznatija biciklistička trka u Francuskoj?",
+        "options": [
+          "Điro d'Italija",
+          "Vuelta a Espanja",
+          "Tur d'Frans",
+          "Pariz-Rube"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 281,
+          "difficulty_label": "Lako",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "282",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "4"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko meseci u godini ima tačno 30 dana?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 282,
+          "difficulty_label": "Lako",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "283",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "1"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko poena vredi uspešno slobodno bacanje u košarci?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "source_id": 283,
+          "difficulty_label": "Lako",
+          "answer_letter": "A"
+        }
+      }
+    ]
+  },
+  {
+    "id": "284",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Nikola Jokić"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji srpski košarkaš je tri puta bio MVP regularnog dela NBA lige (2021, 2022, 2024)?",
+        "options": [
+          "Bogdan Bogdanović",
+          "Nikola Jokić",
+          "Vlade Divac",
+          "Predrag Stojaković"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 284,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "285",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Londonu"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "U kom gradu se nalazi teniski kompleks Vimbldon?",
+        "options": [
+          "Mančesteru",
+          "Birmingemu",
+          "Londonu",
+          "Edinburgu"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 285,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "286",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Đus"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se u tenisu naziva rezultat 40:40 u gemu?",
+        "options": [
+          "Taj-brejk",
+          "Đus",
+          "Advantidž",
+          "Let"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 286,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "287",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Muhamed Ali"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji bokser je rođen pod imenom Kasijus Klej?",
+        "options": [
+          "Majk Tajson",
+          "Džo Frejzer",
+          "Muhamed Ali",
+          "Džordž Forman"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 287,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "288",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "5"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko krugova čini olimpijski simbol?",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 288,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "289",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Italija"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je država domaćin Zimskih olimpijskih igara 2026. godine?",
+        "options": [
+          "Francuska",
+          "Švajcarska",
+          "Italija",
+          "Austrija"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 289,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "290",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Rokada"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se u šahu naziva istovremeni potez kralja i topa?",
+        "options": [
+          "En passant",
+          "Rokada",
+          "Pat",
+          "Šah-mat"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 290,
+          "difficulty_label": "Srednje",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "291",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Parizu"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "U kom gradu su održane Letnje olimpijske igre 2024. godine?",
+        "options": [
+          "Tokiju",
+          "Los Anđelesu",
+          "Parizu",
+          "Londonu"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 291,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "292",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "10"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko čunjeva se obara u standardnom kuglanju?",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "12"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 292,
+          "difficulty_label": "Srednje",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "293",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Engleska"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja država je izmislila stoni tenis krajem XIX veka?",
+        "options": [
+          "Kina",
+          "Japan",
+          "Engleska",
+          "Južna Koreja"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 293,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "294",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Numizmatika"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove nauka koja proučava novac i kovanice?",
+        "options": [
+          "Filatelija",
+          "Numizmatika",
+          "Heraldika",
+          "Paleografija"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 294,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "295",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Dijamant"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je najtvrđi oblik ugljenika u prirodi?",
+        "options": [
+          "Grafit",
+          "Fuleren",
+          "Dijamant",
+          "Grafen"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 295,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "296",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Igl"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se u golfu naziva rezultat od dva udarca ispod para na rupi?",
+        "options": [
+          "Brdi",
+          "Igl",
+          "Bogi",
+          "Par"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 296,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "297",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "CM"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je rimski broj za 900?",
+        "options": [
+          "DCCCC",
+          "CM",
+          "XM",
+          "LM"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_id": 297,
+          "difficulty_label": "Teško",
+          "answer_letter": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "298",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Bonsai"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove japanska veština uzgoja patuljastog drveća u posudama?",
+        "options": [
+          "Ikebana",
+          "Origami",
+          "Bonsai",
+          "Kintsugi"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 298,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "299",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Sarajevo"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji grad je bio domaćin Zimskih olimpijskih igara 1984. godine u Jugoslaviji?",
+        "options": [
+          "Beograd",
+          "Zagreb",
+          "Sarajevo",
+          "Ljubljana"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 299,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "300",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Sport i opšta kultura",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "Korisnički CSV — igrica_pitalica_baza_deo_2_151_300.csv (očišćena verzija)",
+    "source_url": "https://github.com/sirahalic/runeclash1/blob/security/phase-1-lockdown/supabase/seeds/pitanja-151-300-verified.csv",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "21"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko tačaka ukupno ima na standardnoj kockici za igru (od 1 do 6)?",
+        "options": [
+          "18",
+          "20",
+          "21",
+          "24"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_id": 300,
+          "difficulty_label": "Teško",
+          "answer_letter": "C"
+        }
+      }
+    ]
+  }
+]
