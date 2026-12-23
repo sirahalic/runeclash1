@@ -48,6 +48,8 @@ begin
  if i.status<>'pending' then raise exception 'invite_not_pending'; end if;
  if v_now>=i.expires_at then update public.friend_match_invites set status='expired' where id=i.id; raise exception 'invite_expired'; end if;
  if i.host_player_id=p_player_id then raise exception 'cannot_accept_own_invite'; end if;
+ -- Serialize against other invite acceptances and matchmaking joins for both participants.
+ perform 1 from public.players where id in(i.host_player_id,p_player_id) order by id for update;
  if exists(select 1 from public.matches where status in('queued','active') and (player_a=p_player_id or player_b=p_player_id)) then raise exception 'player_already_in_match'; end if;
  if exists(select 1 from public.matches where status in('queued','active') and (player_a=i.host_player_id or player_b=i.host_player_id)) then raise exception 'host_already_in_match'; end if;
  if not exists(select 1 from public.players where id=p_player_id) then raise exception 'player_profile_missing'; end if;
