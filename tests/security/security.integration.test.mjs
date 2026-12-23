@@ -9,6 +9,7 @@ const config = {
   outsider: process.env.RC_TEST_OUTSIDER_JWT,
   matchId: process.env.RC_TEST_MATCH_ID,
   roundId: process.env.RC_TEST_ROUND_ID,
+  questionId: process.env.RC_TEST_QUESTION_ID,
   secretAnswer: process.env.RC_TEST_SECRET_ANSWER
 };
 
@@ -48,6 +49,7 @@ test("duplicate move with the same idempotency key is scored once", async (t) =>
   const payload = {
     matchId: config.matchId,
     roundId: config.roundId,
+    questionId: config.questionId,
     idempotencyKey,
     move: { type: "answer", answerIndex: 0 }
   };
@@ -69,6 +71,7 @@ test("client-supplied score fields cannot forge points", async (t) => {
   const result = await invoke("submit-move", config.playerA, {
     matchId: config.matchId,
     roundId: config.roundId,
+    questionId: config.questionId,
     idempotencyKey: randomUUID(),
     move: { type: "answer", answerIndex: 0 },
     awardedPoints: 999999,
