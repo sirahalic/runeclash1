@@ -42,5 +42,6 @@ test("Slagalica screen uses server deadline and sends one immutable tile selecti
  assert.match(client,/Date\.parse\(data\.deadlineAt\)/);
  assert.match(client,/locked=Boolean\(data\.hasAnswered\)/);
  assert.match(client,/tileIndices:picked/);
+ assert.match(client,/const changed=lastStatus===null\|\|data\.roundStatus!==lastStatus\|\|Boolean\(data\.hasAnswered\)!==lastAnswered/);
  assert.match(html,/RuneClashSlagalica/);
 });
