@@ -181,7 +181,7 @@ begin
      return jsonb_build_object('roundStatus',r.status,'phase','display','levelIndex',s.level_index,
        'levelName',case s.level_index when 0 then 'Početnik' when 1 then 'Izazov' else 'Majstor' end,
        'rows',v_level->'rows','cols',v_level->'cols','board',v_level->'board',
-       'deadlineAt',s.deadline_at,'totalScore',s.total_score,'roundScore',v_score,'opponentScore',v_opponent_score);
+       'deadlineAt',s.deadline_at,'serverNow',v_now,'totalScore',s.total_score,'roundScore',v_score,'opponentScore',v_opponent_score);
    end if;
    v_task:=v_level->'tasks'->s.question_index;
    select exists(select 1 from public.match_moves where round_id=p_round_id and player_id=p_player_id
@@ -193,13 +193,13 @@ begin
      'prompt',case when s.level_failed then null else v_task->'prompt' end,
      'subject',case when s.level_failed then null else v_task->'subject' end,
      'options',case when s.level_failed or v_has_answered then '[]'::jsonb else v_task->'options' end,
-     'deadlineAt',s.deadline_at,'totalScore',s.total_score,'roundScore',v_score,'opponentScore',v_opponent_score);
+     'deadlineAt',s.deadline_at,'serverNow',v_now,'totalScore',s.total_score,'roundScore',v_score,'opponentScore',v_opponent_score);
  end if;
  if s.status='finished' and v_other.status='finished' then
    update public.match_rounds set status='finished',finished_at=v_now where id=p_round_id and status='active';
  end if;
  return jsonb_build_object('roundStatus',case when s.status='finished' and v_other.status='finished' then 'finished' else r.status end,
-   'phase','finished','totalScore',s.total_score,'roundScore',v_score,'opponentScore',v_opponent_score);
+   'phase','finished','serverNow',v_now,'totalScore',s.total_score,'roundScore',v_score,'opponentScore',v_opponent_score);
 end $$;
 
 create or replace function public.memorystrike_submit_answer(
