@@ -17,7 +17,7 @@ function show(data){
  <div class="slots" id="slagalicaWord"></div>
  <p class="tiny muted" id="slagalicaStatus">${data.hasAnswered?"Odgovor je trajno zaključan.":locked?"Runda još nije aktivna ili je završena.":"Izaberi pločice redom. Svaka se koristi samo jednom."}</p>
  <div class="row"><button id="slagalicaUndo" ${locked?'disabled':''}>Vrati poslednju</button><button id="slagalicaSubmit" class="gold" ${locked?'disabled':''}>Potvrdi reč</button></div>
- ${data.roundStatus==="finished"?'<div class="divider"></div><h3>Vaša reč</h3><p><b>'+escapeHtml(data.answer?.word||"Bez predaje")+'</b> · '+Number(data.answer?.points||0)+' poena</p><h3>Najduže reči računara</h3><ol>'+(data.computerSolutions||[]).map(x=>'<li>'+escapeHtml(x.word)+' ('+x.letters+' slova)</li>').join("")+'</ol>':""}
+ ${data.roundStatus==="finished"?'<div class="divider"></div><h3>Vaša reč</h3><p><b>'+escapeHtml(data.answer?.word||"Bez predaje")+'</b> · '+Number(data.answer?.points||0)+' poena</p><h3>Reč protivnika</h3><p><b>'+escapeHtml(data.opponentAnswer?.word||"Bez predaje")+'</b> · '+Number(data.opponentAnswer?.points||0)+' poena</p><h3>Najduže reči računara</h3><ol>'+(data.computerSolutions||[]).map(x=>'<li>'+escapeHtml(x.word)+' ('+x.letters+' slova)</li>').join("")+'</ol>':""}
  <p class="tiny muted">Server proverava reč, rok i bodove. Posle potvrde nema izmene.</p>`);
  const paintWord=()=>{$("#slagalicaWord").innerHTML=picked.map(i=>'<button class="slot">'+escapeHtml(tiles[i])+'</button>').join("");document.querySelectorAll("[data-tile]").forEach(b=>b.disabled=locked||picked.includes(+b.dataset.tile))};
  document.querySelectorAll("[data-tile]").forEach(b=>b.onclick=()=>{if(!locked&&!picked.includes(+b.dataset.tile)){picked.push(+b.dataset.tile);paintWord()}});
