@@ -3,7 +3,7 @@ const url=import.meta.env.VITE_SUPABASE_URL,key=import.meta.env.VITE_SUPABASE_AN
 const supabase=url&&key?createClient(url,key,{auth:{persistSession:true,autoRefreshToken:true}}):null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let matchId="",roundId="",pollTimer=null,clockTimer=null,active=false,busy=false,current=null,renderView=null,onFinish=null;
+let matchId="",roundId="",pollTimer=null,clockTimer=null,active=false,busy=false,current=null,renderView=null,onFinish=null,serverOffsetMs=0;
 function stop(){if(pollTimer)clearInterval(pollTimer);if(clockTimer)clearInterval(clockTimer);pollTimer=null;clockTimer=null;active=false}
 function render(title,desc,body){if(renderView)renderView(title,desc,body);else $("#app").innerHTML='<section class="panel"><h2>'+title+'</h2><p>'+desc+'</p>'+body+'</section>'}
 async function ensureSession(){
@@ -18,8 +18,9 @@ async function request(action,extra={}){
 function status(text){const el=$("#memorystrikeStatus");if(el)el.textContent=text}
 function show(data){
  current=data;
+ if(data.serverNow)serverOffsetMs=Date.parse(data.serverNow)-Date.now();
  const deadline=Date.parse(data.deadlineAt||"");
- const left=Math.max(0,(deadline-Date.now())/1000);
+ const left=Math.max(0,(deadline-(Date.now()+serverOffsetMs))/1000);
  const level=Number(data.levelIndex)+1;
  const points=[10,20,30][data.levelIndex]||0;
  let body="";
@@ -55,7 +56,7 @@ function show(data){
 }
 function updateClock(){
  if(!current)return;
- const left=Math.max(0,(Date.parse(current.deadlineAt)-Date.now())/1000);
+ const left=Math.max(0,(Date.parse(current.deadlineAt)-(Date.now()+serverOffsetMs))/1000);
  const el=$("#memorystrikeClock");if(el)el.textContent=left.toFixed(1)+" s";
  if(left<=0){document.querySelectorAll("[data-memorystrike-answer]").forEach(b=>b.disabled=true);status("Vreme je isteklo. Čekam server da obradi istek i sledeću fazu.");}
 }
@@ -72,7 +73,7 @@ async function refresh(){
  if(data.roundStatus==="finished"){stop();status("Runda završena.");}
 }
 async function submit(answerIndex,button){
- if(!active||busy||!current||current.phase!=="question"||Date.now()>=Date.parse(current.deadlineAt))return;
+ if(!active||busy||!current||current.phase!=="question"||(Date.now()+serverOffsetMs)>=Date.parse(current.deadlineAt))return;
  busy=true;document.querySelectorAll("[data-memorystrike-answer]").forEach(b=>b.disabled=true);
  button.classList.add("selected");status("Odgovor se proverava na serveru…");
  try{
