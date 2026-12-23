@@ -11,6 +11,8 @@ create table if not exists public.memorystrike_player_states (
   deadline_at timestamptz,
   total_score integer not null default 0 check (total_score between 0 and 60),
   completed_levels smallint[] not null default '{}',
+  correct_count smallint not null default 0 check (correct_count between 0 and 3),
+  level_failed boolean not null default false,
   status text not null default 'active' check (status in ('active','finished')),
   updated_at timestamptz not null default clock_timestamp(),
   primary key (round_id, player_id)
@@ -106,9 +108,11 @@ where move_type='memorystrike_answer';
 
 create or replace function public.memorystrike_get_state(p_match_id uuid,p_round_id uuid,p_player_id uuid)
 returns jsonb language plpgsql security definer set search_path=public,pg_temp as $$
-declare m public.matches%rowtype; r public.match_rounds%rowtype; s public.memorystrike_player_states%rowtype;
-v_level jsonb; v_task jsonb; v_now timestamptz:=clock_timestamp(); v_opponent uuid; v_other public.memorystrike_player_states%rowtype;
-v_score integer:=0; v_opponent_score integer:=0; v_phase_changed boolean:=false;
+declare
+ m public.matches%rowtype; r public.match_rounds%rowtype; s public.memorystrike_player_states%rowtype;
+ v_other public.memorystrike_player_states%rowtype; v_level jsonb; v_task jsonb; v_move public.match_moves%rowtype;
+ v_now timestamptz:=clock_timestamp(); v_opponent uuid; v_score integer:=0; v_opponent_score integer:=0;
+ v_has_answered boolean:=false; v_points integer:=0; v_new_score integer:=0; v_loops integer:=0;
 begin
  select * into m from public.matches where id=p_match_id and (player_a=p_player_id or player_b=p_player_id);
  if not found then raise exception 'match_not_found'; end if;
@@ -117,22 +121,54 @@ begin
  select * into s from public.memorystrike_player_states where round_id=p_round_id and player_id=p_player_id for update;
  if not found then raise exception 'memorystrike_not_started'; end if;
 
- if s.status='active' and s.deadline_at is not null and v_now>=s.deadline_at then
+ -- Advance on the shared absolute deadlines, not on the time each player happens to tap.
+ -- This guarantees identical display and answer windows for both players.
+ while s.status='active' and s.deadline_at is not null and v_now>=s.deadline_at and v_loops<7 loop
+   v_loops:=v_loops+1;
    if s.phase='display' then
      update public.memorystrike_player_states set phase='question',question_index=0,
-       deadline_at=v_now+((r.server_state->'levels'->s.level_index->>'answerSeconds')::integer*interval '1 second'),
+       deadline_at=s.deadline_at+((r.server_state->'levels'->s.level_index->>'answerSeconds')::integer*interval '1 second'),
        updated_at=v_now where round_id=p_round_id and player_id=p_player_id returning * into s;
    elsif s.phase='question' then
-     if s.level_index<2 then
-       update public.memorystrike_player_states set level_index=level_index+1,question_index=0,phase='display',
-         deadline_at=v_now+((r.server_state->'levels'->(s.level_index+1)->>'displaySeconds')::integer*interval '1 second'),
-         updated_at=v_now where round_id=p_round_id and player_id=p_player_id returning * into s;
-     else
-       update public.memorystrike_player_states set status='finished',phase='finished',deadline_at=null,updated_at=v_now
+     select * into v_move from public.match_moves
+      where round_id=p_round_id and player_id=p_player_id and move_type='memorystrike_answer'
+       and submitted_move->>'levelIndex'=s.level_index::text
+       and submitted_move->>'questionIndex'=s.question_index::text;
+     if not found then
+       update public.memorystrike_player_states set level_failed=true,updated_at=v_now
        where round_id=p_round_id and player_id=p_player_id returning * into s;
      end if;
+     if s.question_index<2 then
+       update public.memorystrike_player_states set question_index=question_index+1,
+         deadline_at=s.deadline_at+((r.server_state->'levels'->s.level_index->>'answerSeconds')::integer*interval '1 second'),
+         updated_at=v_now where round_id=p_round_id and player_id=p_player_id returning * into s;
+     else
+       if not s.level_failed and s.correct_count=3 then
+         v_points:=(s.level_index+1)*10;
+         v_new_score:=least(60,s.total_score+v_points);
+         update public.memorystrike_player_states set total_score=v_new_score,
+           completed_levels=array_append(completed_levels,s.level_index),updated_at=v_now
+         where round_id=p_round_id and player_id=p_player_id returning * into s;
+         insert into public.match_round_player_scores(round_id,player_id,score)
+         values(p_round_id,p_player_id,v_new_score)
+         on conflict(round_id,player_id) do update set score=excluded.score,updated_at=v_now;
+         update public.matches set scores=jsonb_set(coalesce(scores,'{}'::jsonb),array[p_player_id::text],
+           to_jsonb(greatest(0,coalesce((scores->>p_player_id::text)::integer,0)+v_points)),true)
+         where id=p_match_id;
+       end if;
+       if s.level_index<2 then
+         update public.memorystrike_player_states set level_index=level_index+1,question_index=0,
+           phase='display',deadline_at=s.deadline_at+((r.server_state->'levels'->(s.level_index+1)->>'displaySeconds')::integer*interval '1 second'),
+           correct_count=0,level_failed=false,updated_at=v_now
+         where round_id=p_round_id and player_id=p_player_id returning * into s;
+       else
+         update public.memorystrike_player_states set level_index=3,phase='finished',status='finished',
+           deadline_at=null,updated_at=v_now
+         where round_id=p_round_id and player_id=p_player_id returning * into s;
+       end if;
+     end if;
    end if;
- end if;
+ end loop;
 
  v_opponent:=case when m.player_a=p_player_id then m.player_b else m.player_a end;
  select * into v_other from public.memorystrike_player_states where round_id=p_round_id and player_id=v_opponent;
@@ -148,9 +184,15 @@ begin
        'deadlineAt',s.deadline_at,'totalScore',s.total_score,'roundScore',v_score,'opponentScore',v_opponent_score);
    end if;
    v_task:=v_level->'tasks'->s.question_index;
+   select exists(select 1 from public.match_moves where round_id=p_round_id and player_id=p_player_id
+     and move_type='memorystrike_answer' and submitted_move->>'levelIndex'=s.level_index::text
+     and submitted_move->>'questionIndex'=s.question_index::text) into v_has_answered;
    return jsonb_build_object('roundStatus',r.status,'phase','question','levelIndex',s.level_index,
      'questionIndex',s.question_index,'levelName',case s.level_index when 0 then 'Početnik' when 1 then 'Izazov' else 'Majstor' end,
-     'prompt',v_task->'prompt','subject',v_task->'subject','options',v_task->'options',
+     'levelFailed',s.level_failed,'hasAnswered',v_has_answered,
+     'prompt',case when s.level_failed then null else v_task->'prompt' end,
+     'subject',case when s.level_failed then null else v_task->'subject' end,
+     'options',case when s.level_failed or v_has_answered then '[]'::jsonb else v_task->'options' end,
      'deadlineAt',s.deadline_at,'totalScore',s.total_score,'roundScore',v_score,'opponentScore',v_opponent_score);
  end if;
  if s.status='finished' and v_other.status='finished' then
@@ -164,8 +206,7 @@ create or replace function public.memorystrike_submit_answer(
  p_match_id uuid,p_round_id uuid,p_player_id uuid,p_idempotency_key uuid,p_level_index smallint,p_question_index smallint,p_answer_index smallint
 ) returns jsonb language plpgsql security definer set search_path=public,pg_temp as $$
 declare m public.matches%rowtype; r public.match_rounds%rowtype; s public.memorystrike_player_states%rowtype;
-v_task jsonb; v_options jsonb; v_now timestamptz:=clock_timestamp(); v_correct boolean; v_move public.match_moves%rowtype;
-v_points integer:=0; v_new_score integer; v_opponent uuid;
+ v_task jsonb; v_options jsonb; v_now timestamptz:=clock_timestamp(); v_correct boolean; v_move public.match_moves%rowtype;
 begin
  if p_idempotency_key is null or p_level_index not between 0 and 2 or p_question_index not between 0 and 2 or p_answer_index not between 0 and 3 then raise exception 'invalid_move'; end if;
  select * into m from public.matches where id=p_match_id for update;
@@ -178,46 +219,27 @@ begin
   and submitted_move->>'levelIndex'=p_level_index::text and submitted_move->>'questionIndex'=p_question_index::text;
  if found then return jsonb_build_object('duplicate',true,'correct',coalesce((v_move.evaluation->>'correct')::boolean,false),'awardedPoints',v_move.awarded_points,'score',coalesce((v_move.evaluation->>'scoreAfter')::integer,0)); end if;
  select * into s from public.memorystrike_player_states where round_id=p_round_id and player_id=p_player_id for update;
- if not found or s.status<>'active' or s.phase<>'question' or s.level_index<>p_level_index or s.question_index<>p_question_index then raise exception 'memorystrike_task_unavailable'; end if;
+ if not found or s.status<>'active' or s.phase<>'question' or s.level_failed
+    or s.level_index<>p_level_index or s.question_index<>p_question_index then raise exception 'memorystrike_task_unavailable'; end if;
  if v_now>=s.deadline_at then raise exception 'memorystrike_deadline_passed'; end if;
  v_task:=r.server_state->'levels'->p_level_index->'tasks'->p_question_index;
  v_options:=v_task->'options';
  if jsonb_array_length(v_options)<>4 then raise exception 'memorystrike_task_invalid'; end if;
  -- The answer key remains in server_state and is never returned by memorystrike_get_state.
  v_correct:=v_options->>p_answer_index=v_task->>'answer';
- if v_correct then
-   if p_question_index<2 then
-     update public.memorystrike_player_states set question_index=question_index+1,
-       deadline_at=v_now+((r.server_state->'levels'->p_level_index->>'answerSeconds')::integer*interval '1 second'),
-       updated_at=v_now where round_id=p_round_id and player_id=p_player_id;
-   else
-     v_points:=(p_level_index+1)*10;
-     v_new_score:=least(60,s.total_score+v_points);
-     update public.memorystrike_player_states set total_score=v_new_score,completed_levels=array_append(completed_levels,p_level_index),
-       level_index=case when p_level_index<2 then p_level_index+1 else 3 end,
-       question_index=0,phase=case when p_level_index<2 then 'display' else 'finished' end,
-       status=case when p_level_index<2 then 'active' else 'finished' end,
-       deadline_at=case when p_level_index<2 then v_now+((r.server_state->'levels'->(p_level_index+1)->>'displaySeconds')::integer*interval '1 second') else null end,
-       updated_at=v_now where round_id=p_round_id and player_id=p_player_id;
-     insert into public.match_round_player_scores(round_id,player_id,score) values(p_round_id,p_player_id,v_new_score)
-       on conflict(round_id,player_id) do update set score=excluded.score,updated_at=v_now;
-     update public.matches set scores=jsonb_set(coalesce(scores,'{}'::jsonb),array[p_player_id::text],
-       to_jsonb(greatest(0,coalesce((scores->>p_player_id::text)::integer,0)+v_points)),true) where id=p_match_id;
-   end if;
- else
-   update public.memorystrike_player_states set level_index=case when p_level_index<2 then p_level_index+1 else 3 end,
-     question_index=0,phase=case when p_level_index<2 then 'display' else 'finished' end,
-     status=case when p_level_index<2 then 'active' else 'finished' end,
-     deadline_at=case when p_level_index<2 then v_now+((r.server_state->'levels'->(p_level_index+1)->>'displaySeconds')::integer*interval '1 second') else null end,
-     updated_at=v_now where round_id=p_round_id and player_id=p_player_id;
- end if;
  insert into public.match_moves(round_id,player_id,idempotency_key,move_type,submitted_move,evaluation,awarded_points,accepted,received_at)
  values(p_round_id,p_player_id,p_idempotency_key,'memorystrike_answer',
    jsonb_build_object('levelIndex',p_level_index,'questionIndex',p_question_index,'answerIndex',p_answer_index),
-   jsonb_build_object('correct',v_correct,'scoreAfter',coalesce((select total_score from public.memorystrike_player_states where round_id=p_round_id and player_id=p_player_id),0)),
-   v_points,true,v_now);
- return jsonb_build_object('duplicate',false,'correct',v_correct,'awardedPoints',v_points,
-   'score',coalesce((select total_score from public.memorystrike_player_states where round_id=p_round_id and player_id=p_player_id),0));
+   jsonb_build_object('correct',v_correct,'scoreAfter',s.total_score),0,true,v_now);
+ if v_correct then
+   update public.memorystrike_player_states set correct_count=correct_count+1,updated_at=v_now
+   where round_id=p_round_id and player_id=p_player_id;
+ else
+   update public.memorystrike_player_states set level_failed=true,updated_at=v_now
+   where round_id=p_round_id and player_id=p_player_id;
+ end if;
+ return jsonb_build_object('duplicate',false,'correct',v_correct,'awardedPoints',0,'score',s.total_score,
+   'waitingForSharedDeadline',true);
 end $$;
 
 revoke all on function public.memorystrike_build_level(smallint) from public,anon,authenticated;
