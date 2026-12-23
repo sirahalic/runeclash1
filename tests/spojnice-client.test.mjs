@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 
 const migration = await readFile(new URL("../supabase/migrations/202612230018_spojnice_server_engine.sql", import.meta.url), "utf8");
 const orchestration = await readFile(new URL("../supabase/migrations/202612230019_spojnice_orchestration.sql", import.meta.url), "utf8");
-const gate = await readFile(new URL("../supabase/migrations/202612230020_spojnice_readiness_gate.sql", import.meta.url), "utf8");
+const gate = await readFile(new URL("../supabase/migrations/20261223040412_adjust_spojnice_asocijacije_content_targets.sql", import.meta.url), "utf8");
 const edge = await readFile(new URL("../supabase/functions/spojnice/index.ts", import.meta.url), "utf8");
 const client = await readFile(new URL("../src/runeclash-spojnice.js", import.meta.url), "utf8");
 const matchmaking = await readFile(new URL("../src/runeclash-matchmaking.js", import.meta.url), "utf8");
@@ -33,7 +33,7 @@ test("Spojnice is limited to 48 points and a 50-second server deadline", () => {
 test("Spojnice cannot be enabled until 500 valid eight-pair tasks exist", () => {
   assert.match(gate, /p_round_type='spojnice'/);
   assert.match(gate, /jsonb_array_length\(t\.payload->'pairs'\)=8/);
-  assert.match(gate, /\)<500 then raise exception 'spojnice_content_not_ready'/);
+  assert.match(gate, /\)<300 then raise exception 'spojnice_content_not_ready'/);
 });
 test("Spojnice is started and advanced in the official match order", () => {
   assert.match(orchestration, /spojnice_get_state\(p_match_id,active_round\.id,p_player_id\)/);
