@@ -72,7 +72,7 @@ begin
  if cardinality(tiles)<>12 then raise exception 'slagalica_board_unavailable'; end if;
  select string_agg(tiles[x+1],'' order by ord) into answer from unnest(p_tile_indices) with ordinality as picked(x,ord);
  if cardinality(public.slagalica_tokens(answer))<>cardinality(p_tile_indices) then raise exception 'invalid_tile_sequence'; end if;
- if exists(select 1 from public.slagalica_lexicon where word=answer and approved) then score_value:=least(60,cardinality(p_tile_indices)*5); else score_value:=0; end if;
+ if exists(select 1 from public.slagalica_lexicon where word=answer and approved and token_count=cardinality(public.slagalica_tokens(word))) then score_value:=least(60,cardinality(p_tile_indices)*5); else score_value:=0; end if;
  insert into public.match_moves(round_id,player_id,idempotency_key,move_type,submitted_move,evaluation,awarded_points,accepted,received_at)
  values(p_round_id,p_player_id,p_idempotency_key,'slagalica_answer',jsonb_build_object('tileIndices',p_tile_indices),
  jsonb_build_object('word',answer,'valid',score_value>0,'scoreAfter',score_value),score_value,true,now_at) returning id into move_id;
