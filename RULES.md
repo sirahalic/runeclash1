@@ -75,18 +75,7 @@
 - Ponovljeni/neispravni zahtevi ne daju poene niti otkrivaju skrivena rešenja.
 - Rešenja se ne šalju klijentu pre nego što ih pravila dozvole otkriti.
 
-## 4. Sabotaže
-- Svaki igrač ima najviše **2 aktiviranja sabotaže po meču**.
-- Igrač može imati najviše jednu svoju aktivnu sabotažu u datom trenutku.
-- Sabotaža traje najviše **3 sekunde**.
-- Nakon aktiviranja, pogođeni igrač dobija **5 sekundi zaštite** od nove sabotaže.
-- Sabotaža izaziva samo kratku vizuelnu interferenciju; ne sme da prekriva pitanje, odgovore, važne informacije ili kontrole.
-- Sabotaža ne troši niti menja protivnikove pokušaje, ne menja već prihvaćene poteze i ne oduzima poene.
-- Sabotaža se ne može aktivirati tokom poslednje sekunde zadatka.
-- Sabotaža se prihvata samo u dozvoljenom stanju runde i ako igrač ima preostalo aktiviranje.
-- Broj preostalih aktiviranja i stanje zaštite vode se na serveru. Klijent ne može samostalno da ih menja.
-- U ovom predlogu nema dodatne energetske valute niti troška energije za sabotažu.
-
+## 4. Prekid veze
 ## 5. Prekid veze
 - Prekid veze ne zaustavlja server-ski sat.
 - Rok za povratak je 30 sekundi.
