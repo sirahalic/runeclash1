@@ -143,7 +143,7 @@ async function syncMatchState() {
   }
 }
 function pairedScreen(data) {
-  activeMatch = data.matchStatus === "active";
+  activeMatch = data.matchStatus === "active" || data.matchStatus === "waiting_for_engine";
   activeMatchId = data.matchId;
   if (activeMatch) {
     view("🤝 Protivnik pronađen!", "Meč je napravljen na Supabase serveru.", `
