@@ -49,3 +49,33 @@ test("matchmaking remounts the next discipline when the server round id changes"
   assert.match(matchmaking, /onFinish: \(\) =>/);
   assert.match(edge, /advance_match_round/);
 });
+
+const kombinacijeMigration = await readFile(new URL("../supabase/migrations/202612230014_kombinacije_server_engine.sql", import.meta.url), "utf8");
+const kombinacijeOrchestration = await readFile(new URL("../supabase/migrations/202612230015_kombinacije_orchestration.sql", import.meta.url), "utf8");
+const kombinacijeClient = await readFile(new URL("../src/runeclash-kombinacije.js", import.meta.url), "utf8");
+const kombinacijeEdge = await readFile(new URL("../supabase/functions/kombinacije/index.ts", import.meta.url), "utf8");
+
+test("Kombinacije keeps its secret on the server and exposes only symbols and feedback", () => {
+  assert.match(kombinacijeMigration, /server_state=jsonb_build_object\('symbols',v_symbols,'secret',v_secret/);
+  assert.match(kombinacijeMigration, /kombinacije_get_state/);
+  assert.match(kombinacijeMigration, /'lastFeedback',s\.last_feedback/);
+  assert.match(kombinacijeMigration, /revoke all on function public\.kombinacije_submit_guess/);
+});
+test("Kombinacije enforces four valid symbols, seven attempts, idempotency and server deadline", () => {
+  assert.match(kombinacijeMigration, /cardinality\(p_guess\)<>4/);
+  assert.match(kombinacijeMigration, /attempts\+1>=7/);
+  assert.match(kombinacijeMigration, /where round_id=p_round_id and player_id=p_player_id and idempotency_key=p_idempotency_key/);
+  assert.match(kombinacijeMigration, /v_now>=r\.deadline_at/);
+  assert.match(kombinacijeMigration, /v_secret_left\[v_match_idx\]:=-1/);
+});
+test("Kombinacije awards 60 for attempts one and two, then reduces by eight", () => {
+  assert.match(kombinacijeMigration, /s\.attempts<1 then 60 when s\.attempts<2 then 60 else greatest\(0,60-8\*\(s\.attempts\+1-2\)\)/);
+});
+test("Kombinacije is activated as round three and mounted by matchmaking", () => {
+  assert.match(kombinacijeOrchestration, /kombinacije_start_round\(p_match_id,next_round\.id\)/);
+  assert.match(kombinacijeOrchestration, /kombinacije_get_state\(p_match_id,active_round\.id,p_player_id\)/);
+  assert.match(matchmaking, /currentRoundType === "kombinacije"/);
+  assert.match(kombinacijeClient, /data-symbol/);
+  assert.match(kombinacijeClient, /idempotencyKey:crypto\.randomUUID\(\)/);
+  assert.match(kombinacijeEdge, /kombinacije_submit_guess/);
+});
