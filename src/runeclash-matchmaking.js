@@ -6,16 +6,27 @@ const supabase = url && anonKey ? createClient(url, anonKey, {
   auth: { autoRefreshToken: true, persistSession: true, detectSessionInUrl: true }
 }) : null;
 
-let pollHandle = null;
+let queuePollHandle = null;
+let matchPollHandle = null;
 let busy = false;
+let stateBusy = false;
 let mounted = false;
 let renderView = null;
 let arenaScope = "global";
 let activeMatch = false;
+let activeMatchId = "";
+let mountedRoundKey = "";
 
+function stopDiscipline() {
+  window.RuneClashSlagalica?.stop?.();
+  window.RuneClashMemoryStrike?.stop?.();
+  window.RuneClashOnline?.stop?.();
+}
 function stopPolling() {
-  if (pollHandle) clearInterval(pollHandle);
-  pollHandle = null;
+  if (queuePollHandle) clearInterval(queuePollHandle);
+  if (matchPollHandle) clearInterval(matchPollHandle);
+  queuePollHandle = null;
+  matchPollHandle = null;
 }
 function view(title, description, body) {
   if (renderView) renderView(title, description, body);
@@ -47,57 +58,115 @@ function waitingScreen(note = "Tražimo igrača sličnog rejtinga. Možeš bezbe
     </div>`);
   document.querySelector("#cancelMatchmaking")?.addEventListener("click", leave);
 }
-function pairedScreen(data) {
-  const isActive = data.matchStatus === "active";
-  activeMatch = isActive;
-  if (isActive) stopPolling();
-  const opponent = data.opponentNickname || "Pronađen protivnik";
-  view("🤝 Protivnik pronađen!", "Meč je napravljen na Supabase serveru.", `
+function matchSummary(data) {
+  const names = ["🔤 Slagalica","🧠 MemoryStrike","🧩 Kombinacije","🔗 Spojnice","❓ Pitanja","💡 Asocijacije"];
+  const current = Number(data.roundIndex ?? -1);
+  return names.map((name, index) => `${index + 1}. ${name} — ${index < current ? "završena" : index === current ? "aktivna" : "čeka"}`).join("<br>");
+}
+function showWaitingForEngine(data) {
+  const roundName = ["Slagalica","MemoryStrike","Kombinacije","Spojnice","Pitanja","Asocijacije"][Number(data.roundIndex)] || data.currentRoundType || "sledeća disciplina";
+  view("⏳ Priprema sledeće discipline", "Meč ostaje sačuvan na serveru.", `
     <div class="panel hero" style="margin:0">
-      <div style="font-size:50px">⚔️</div>
-      <span class="badge">UPARIVANJE USPEŠNO</span>
-      <h2>${escapeHtml(opponent)}</h2>
-      <p class="muted">ID meča: <span class="tiny">${escapeHtml(data.matchId)}</span></p>
-      <div class="stats">
-        <div class="stat"><span class="muted tiny">IGRAČA</span><strong>2</strong></div>
-        <div class="stat"><span class="muted tiny">DISCIPLINA</span><strong>6</strong></div>
-      </div>
-      <div class="divider"></div>
-      <p><b>${isActive ? "Meč je aktiviran" : "Priprema kompletnog meča"}</b></p>
-      <div class="tiny muted" style="text-align:left;line-height:2">
-        1. 🔤 Slagalica — ${isActive && data.currentRoundType === "slagalica" ? "aktivna" : "čeka aktivaciju"}<br>
-        2. 🧠 MemoryStrike — čeka aktivaciju<br>
-        3. 🧩 Kombinacije — čeka aktivaciju<br>
-        4. 🔗 Spojnice — čeka aktivaciju<br>
-        5. ❓ Pitanja — čeka aktivaciju<br>
-        6. 💡 Asocijacije — čeka aktivaciju
-      </div>
-      <p class="tiny muted">${isActive ? "Server je aktivirao kompletnu partiju. Otvaramo prvu disciplinu." : "Meč čeka proveru svih šest serverskih disciplina. Provera se automatski ponavlja."}</p>
-      <button id="backToMenu" class="primary wide">Nazad u glavni meni</button>
+      <div style="font-size:44px">🛠️</div>
+      <h2>${escapeHtml(roundName)}</h2>
+      <p class="muted">Ova serverska disciplina još nije označena kao spremna. Ne preskačemo rundu i ne dodeljujemo lažne bodove.</p>
+      <p class="tiny muted">Automatski proveravamo spremnost i nastavljamo čim engine bude aktiviran.</p>
+      <button id="matchBackHome" class="wide">Nazad u meni</button>
     </div>`);
-  if (isActive && data.currentRoundType === "slagalica" && data.currentRoundId && window.RuneClashSlagalica?.mountForMatch) {
-    window.RuneClashSlagalica.mountForMatch({ matchId: data.matchId, roundId: data.currentRoundId, render: view });
-  }
-  if (isActive && data.currentRoundType === "memorystrike" && data.currentRoundId && window.RuneClashMemoryStrike?.mountForMatch) {
-    window.RuneClashMemoryStrike.mountForMatch({ matchId: data.matchId, roundId: data.currentRoundId, render: view });
-  }
-  document.querySelector("#backToMenu")?.addEventListener("click", () => {
-    mounted = false;
-    stopPolling();
+  document.querySelector("#matchBackHome")?.addEventListener("click", () => {
+    mounted = false; activeMatch = false; stopPolling(); stopDiscipline();
     window.dispatchEvent(new CustomEvent("runeclash:matchmaking-home"));
   });
 }
-async function request(action) {
-  const { data, error } = await supabase.functions.invoke("matchmaking", {
-    body: action === "join" ? { action, arenaScope } : { action }
-  });
+async function request(action, extra = {}) {
+  const body = action === "join" ? { action, arenaScope } : { action, ...extra };
+  const { data, error } = await supabase.functions.invoke("matchmaking", { body });
   if (error) throw error;
   if (!data || typeof data !== "object") throw new Error("Server nije vratio validan odgovor.");
   if (data.error) throw new Error(data.error);
   return data;
 }
+function mountRound(data) {
+  const key = data.currentRoundType + ":" + data.currentRoundId;
+  if (mountedRoundKey === key) return;
+  stopDiscipline();
+  mountedRoundKey = key;
+  const options = {
+    matchId: activeMatchId,
+    roundId: data.currentRoundId,
+    render: view,
+    onFinish: () => {
+      mountedRoundKey = "";
+      void syncMatchState();
+    }
+  };
+  if (data.currentRoundType === "slagalica" && window.RuneClashSlagalica?.mountForMatch) {
+    void window.RuneClashSlagalica.mountForMatch(options);
+  } else if (data.currentRoundType === "memorystrike" && window.RuneClashMemoryStrike?.mountForMatch) {
+    void window.RuneClashMemoryStrike.mountForMatch(options);
+  } else if (data.currentRoundType === "pitanja" && window.RuneClashOnline?.mountForMatch) {
+    void window.RuneClashOnline.mountForMatch(options);
+  } else {
+    mountedRoundKey = "";
+    showWaitingForEngine({ ...data, roundIndex: data.roundIndex });
+  }
+}
+async function syncMatchState() {
+  if (!mounted || !activeMatch || !activeMatchId || stateBusy) return;
+  stateBusy = true;
+  try {
+    const state = await request("state", { matchId: activeMatchId });
+    if (state.status === "active" && state.currentRoundId && state.currentRoundType) {
+      mountRound(state);
+    } else if (state.status === "waiting_for_engine") {
+      mountedRoundKey = "";
+      stopDiscipline();
+      showWaitingForEngine(state);
+    } else if (state.status === "finished") {
+      activeMatch = false;
+      mountedRoundKey = "";
+      stopPolling();
+      stopDiscipline();
+      view("🏆 Partija završena", "Svih šest disciplina je obrađeno.", `
+        <div class="panel hero"><h2>Konačan rezultat</h2>
+          <pre class="tiny">${escapeHtml(JSON.stringify(state.scores || {}, null, 2))}</pre>
+          <button id="matchFinishedHome" class="primary wide">Nazad u meni</button>
+        </div>`);
+      document.querySelector("#matchFinishedHome")?.addEventListener("click", () => window.dispatchEvent(new CustomEvent("runeclash:matchmaking-home")));
+    } else {
+      view("⚔️ Online duel", "Čekam serversko stanje meča…", '<p class="tiny muted">Meč je sačuvan. Provera se ponavlja.</p>');
+    }
+  } catch (error) {
+    view("Veza sa mečom je privremeno prekinuta", escapeHtml(error.message || "Greška servera."), '<p class="tiny muted">Pokušavam ponovo bez menjanja rezultata.</p>');
+  } finally {
+    stateBusy = false;
+  }
+}
+function pairedScreen(data) {
+  activeMatch = data.matchStatus === "active";
+  activeMatchId = data.matchId;
+  if (activeMatch) {
+    view("🤝 Protivnik pronađen!", "Meč je napravljen na Supabase serveru.", `
+      <div class="panel hero" style="margin:0">
+        <div style="font-size:50px">⚔️</div>
+        <span class="badge">UPARIVANJE USPEŠNO</span>
+        <h2>${escapeHtml(data.opponentNickname || "Pronađen protivnik")}</h2>
+        <p class="tiny muted">ID meča: ${escapeHtml(data.matchId)}</p>
+        <p class="tiny muted">${matchSummary({roundIndex:0})}</p>
+        <p class="muted">Server je aktivirao prvu disciplinu. Sledeće runde pokreću se automatski.</p>
+      </div>`);
+    void syncMatchState();
+    if (!matchPollHandle) matchPollHandle = setInterval(() => void syncMatchState(), 1000);
+  } else {
+    view("🤝 Protivnik pronađen", "Meč čeka spremnost prve discipline.", `
+      <div class="panel hero"><h2>${escapeHtml(data.opponentNickname || "Protivnik pronađen")}</h2>
+        <p class="muted">Server proverava da li je Slagalica spremna.</p>
+      </div>`);
+    if (!matchPollHandle) matchPollHandle = setInterval(() => void syncMatchState(), 1000);
+  }
+}
 async function poll() {
-  if (!mounted || busy) return;
+  if (!mounted || busy || activeMatch) return;
   busy = true;
   try {
     const result = await request("join");
@@ -117,55 +186,45 @@ async function poll() {
   }
 }
 async function leave() {
-  stopPolling();
-  mounted = false;
-  try { await request("leave"); } catch { /* A failed network request is shown by the host on next join. */ }
+  stopPolling(); stopDiscipline();
+  mounted = false; activeMatch = false; activeMatchId = ""; mountedRoundKey = "";
+  try { await request("leave"); } catch { /* Queue cleanup is retried by the server on next join. */ }
   window.dispatchEvent(new CustomEvent("runeclash:matchmaking-home"));
 }
 
 export const RuneClashMatchmaking = {
   async mount(options = {}) {
-    stopPolling();
+    stopPolling(); stopDiscipline();
     renderView = options.render;
-    mounted = true;
-    activeMatch = false;
-    busy = false;
-    arenaScope = "global";
+    mounted = true; activeMatch = false; activeMatchId = ""; mountedRoundKey = "";
+    busy = false; stateBusy = false; arenaScope = "global";
     view("⚔️ Online duel", "Automatsko pronalaženje stvarnog protivnika.", `
       <div class="panel hero" style="margin:0">
         <div style="font-size:48px">🌍</div>
         <h2>Globalno uparivanje</h2>
         <p class="muted">Pronađi stvarnog igrača. Nije potrebno ručno unošenje ID-a.</p>
         <button id="findOpponent" class="primary wide">Pronađi protivnika</button>
-        <p class="tiny muted">Koristi se bezbedna gostujuća Supabase sesija. Za sada je dostupan globalni red; lokalni red zahteva proverenu državu profila.</p>
+        <p class="tiny muted">Koristi se bezbedna gostujuća Supabase sesija.</p>
         <button id="matchmakingBack" class="wide" style="margin-top:8px">Nazad</button>
       </div>`);
     document.querySelector("#matchmakingBack")?.addEventListener("click", () => {
-      mounted = false;
+      mounted = false; stopPolling(); stopDiscipline();
       window.dispatchEvent(new CustomEvent("runeclash:matchmaking-home"));
     });
     document.querySelector("#findOpponent")?.addEventListener("click", async (event) => {
-      const button = event.currentTarget;
-      button.disabled = true;
+      const button = event.currentTarget; button.disabled = true;
       try {
-        await ensureSession();
-        waitingScreen();
-        await poll();
-        if (mounted && !activeMatch) pollHandle = setInterval(() => { void poll(); }, 3000);
+        await ensureSession(); waitingScreen(); await poll();
+        if (mounted && !activeMatch) queuePollHandle = setInterval(() => void poll(), 3000);
       } catch (error) {
         waitingScreen(error.message || "Prijava nije uspela.");
         const cancel = document.querySelector("#cancelMatchmaking");
-        if (cancel) {
-          cancel.textContent = "Nazad u meni";
-          cancel.onclick = () => window.dispatchEvent(new CustomEvent("runeclash:matchmaking-home"));
-        }
+        if (cancel) { cancel.textContent = "Nazad u meni"; cancel.onclick = () => window.dispatchEvent(new CustomEvent("runeclash:matchmaking-home")); }
       }
     });
   },
   stop() {
-    mounted = false;
-    stopPolling();
+    mounted = false; stopPolling(); stopDiscipline();
   }
 };
-
 window.RuneClashMatchmaking = RuneClashMatchmaking;
