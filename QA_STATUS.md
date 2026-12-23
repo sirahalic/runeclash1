@@ -8,12 +8,12 @@ Ovaj izveštaj opisuje provereno stanje grane `security/phase-1-lockdown` i živ
 |---|---|---|
 | Radna grana | URAĐENO | Sve izmene su na `security/phase-1-lockdown`; `main` nije menjan. |
 | Pull request | NIJE ZAVRŠEN | PR #4 je otvoren, draft, nije merge-ovan. |
-| Supabase projekat | URAĐENO | Projekat ACTIVE_HEALTHY; 41 migracija evidentirano. |
+| Supabase projekat | URAĐENO | Projekat ACTIVE_HEALTHY; 40 migracija evidentirano. |
 | Edge Functions | URAĐENO | 11/11 funkcija je ACTIVE i `verify_jwt=true`, uključujući `content-editorial`. |
-| Security tests | PROLAZI | GitHub Actions run 51242187504: SUCCESS. |
-| Quality gates | PROLAZI | GitHub Actions run 51242180614: SUCCESS; web build i security schema tests prošli. |
-| Provera seed sadržaja | PADA | GitHub Actions run 51242187483: FAILURE; neispravni/nepotpuni seed podaci. |
-| Android debug APK | PROLAZI | Run 51242187485: SUCCESS; artefakt ID 17624851322 (debug APK, ističe 06.01.2027). |
+| Security tests | PROLAZI | GitHub Actions run 51244144330: SUCCESS; 101 testova, 96 prošlo, 0 palo, 5 preskočeno. |
+| Quality gates | PROLAZI | GitHub Actions run 51244144321: SUCCESS; web build i security tests prošli. |
+| Provera seed sadržaja | PADA | GitHub Actions run 51244147484: FAILURE; 112 predloga ima 173 greške. |
+| Android debug APK | U TOKU | Run 51244144430: web build i Capacitor sync su prošli; Android debug build još traje. |
 | Produkcioni APK | NIJE SPREMAN | Postoji debug APK, ne potpisan release za Google Play. |
 | Test sa dva stvarna igrača | NIJE TESTIRANO | U bazi je 0 Auth korisnika, 0 igrača i 0 mečeva. |
 | Mrežni prekid na živom meču | NIJE TESTIRANO | Postoje automatski testovi reconnect logike, ali ne i potvrđen test na dva uređaja. |
@@ -40,6 +40,8 @@ Na osnovu ranije odobrenog pravila usklađen je serverski engine: 11 pitanja po 
 
 Kombinacije su prebačene na algoritamsko generisanje četiri simbola i tajne kombinacije; više ne zavise od `public.tasks`. Uklonjen je i pogrešan zahtev za 500 ručno unetih Kombinacija. Live SQL provera potvrđuje generator i readiness funkciju bez tog uslova. Migracija: `make_kombinacije_algorithmic`.
 
+Readiness pragovi su usklađeni sa odobrenim ciljevima: Spojnice 300 setova i Asocijacije 300 zadataka. Migracija: `adjust_spojnice_asocijacije_content_targets`. Iz dva seed paketa uklonjeno je 40 ručnih stavki za MemoryStrike i Kombinacije, jer su te discipline algoritamske.
+
 ## Zašto provera sadržaja pada
 
 Run 51242187483 pokazuje da seed paketi nisu spremni za uvoz/odobravanje:
@@ -48,7 +50,7 @@ Run 51242187483 pokazuje da seed paketi nisu spremni za uvoz/odobravanje:
 - Više Asocijacija sadrži rešenje u tragu ili preklapanje sa konačnim rešenjem.
 - `incult-quiz-rs-32-tasks.json` nema dokaz licence i proverljive izvore; ne uvoziti/aktivirati dok se prava ne razjasne.
 
-Ovi zadaci ostaju predlozi. Ne popunjavati izvore, licence ili datume provere izmišljanjem.
+Ovi zadaci ostaju predlozi. Ne popunjavati izvore, licence ili datume provere izmišljanjem. Posebno: Slagalica ima rešenja kraća od 7 slova i nema odobren rečnik; Spojnice imaju po 4 para umesto 8; Pitanja nemaju dokazive izvore/licence; Asocijacije imaju tragove koji sadrže rešenja ili se preklapaju sa konačnim rešenjem; Incult paket nema dokaz licence.
 
 ## Šta još mora da se završi
 
