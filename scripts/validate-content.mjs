@@ -60,7 +60,7 @@ function checkTask(task, file, index) {
     if (!task.payload.final_answer) fail('nedostaje konačno rešenje asocijacije.');
   }
   if (sr) {
-    const fingerprint = task.round_type + '|' + sr.prompt.normalize('NFKC').toLocaleLowerCase('sr').replace(/\s+/g,' ').trim();
+    const fingerprint = task.round_type + '|' + sr.prompt.normalize('NFKC').toLocaleLowerCase('sr').replace(/\s+/g,' ').trim() + '|' + JSON.stringify(task.payload);
     if (hashes.has(fingerprint)) fail('isti tekst zadatka već postoji u ' + hashes.get(fingerprint) + '.');
     else hashes.set(fingerprint, file);
   }
