@@ -44,6 +44,12 @@ Deno.serve(async (request: Request) => {
   if (authError || !userData.user) return json(401, { error: "unauthorized" });
   const admin = createClient(url, service, { auth: { persistSession: false, autoRefreshToken: false } });
   const playerId = userData.user.id;
+  const { data: membership, error: membershipError } = await admin
+    .from("matches").select("id")
+    .eq("id", body.matchId)
+    .or(`player_a.eq.${playerId},player_b.eq.${playerId}`)
+    .maybeSingle();
+  if (membershipError || !membership) return json(404, { error: "match_not_found" });
 
   const result = body.action === "start"
     ? await admin.rpc("spojnice_start_round", { p_match_id: body.matchId, p_round_id: body.roundId })
