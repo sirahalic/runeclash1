@@ -261,6 +261,15 @@ export const RuneClashMatchmaking = {
       }
     });
   },
+  async mountExistingMatch(options = {}) {
+    stopPolling(); stopDiscipline();
+    renderView = options.render;
+    mounted = true; activeMatch = true; activeMatchId = options.matchId || "";
+    mountedRoundKey = ""; busy = false; stateBusy = false;
+    await ensureSession();
+    await syncMatchState();
+    if (mounted && activeMatch && !matchPollHandle) matchPollHandle = setInterval(() => void syncMatchState(), 1000);
+  },
   stop() {
     mounted = false; stopPolling(); stopDiscipline();
   }
