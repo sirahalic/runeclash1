@@ -20,34 +20,25 @@ Deno.serve(async (request: Request) => {
   const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
   const authorization = request.headers.get("authorization");
 
-  if (!url || !anonKey || !serviceKey) {
-    return json(500, { error: "server_not_configured" });
-  }
-  if (!authorization?.startsWith("Bearer ")) {
-    return json(401, { error: "unauthorized" });
-  }
+  if (!url || !anonKey || !serviceKey) return json(500, { error: "server_not_configured" });
+  if (!authorization?.startsWith("Bearer ")) return json(401, { error: "unauthorized" });
 
   let body: { matchId?: unknown; locale?: unknown };
-  try {
-    body = await request.json();
-  } catch {
-    return json(400, { error: "invalid_json" });
-  }
+  try { body = await request.json(); }
+  catch { return json(400, { error: "invalid_json" }); }
 
   if (typeof body.matchId !== "string" ||
       !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(body.matchId)) {
     return json(400, { error: "invalid_match_id" });
   }
   const locale = typeof body.locale === "string" && /^[a-z]{2}(-[A-Z]{2})?$/.test(body.locale)
-    ? body.locale
-    : "sr";
+    ? body.locale : "sr";
 
-  const token = authorization.slice("Bearer ".length);
   const authClient = createClient(url, anonKey, {
     auth: { persistSession: false, autoRefreshToken: false },
     global: { headers: { Authorization: authorization } }
   });
-  const { data: authData, error: authError } = await authClient.auth.getUser(token);
+  const { data: authData, error: authError } = await authClient.auth.getUser(authorization.slice(7));
   if (authError || !authData.user) return json(401, { error: "unauthorized" });
   const userId = authData.user.id;
 
@@ -62,10 +53,9 @@ Deno.serve(async (request: Request) => {
     .or(`player_a.eq.${userId},player_b.eq.${userId}`)
     .maybeSingle();
 
-  // Use the same response for missing and non-participant matches to reduce enumeration.
   if (matchError || !match) return json(404, { error: "match_not_found" });
 
-  const { data: rounds, error: roundsError } = await admin
+  let { data: rounds, error: roundsError } = await admin
     .from("match_rounds")
     .select("id,round_index,round_type,task_id,status,started_at,deadline_at,finished_at")
     .eq("match_id", match.id)
@@ -73,20 +63,62 @@ Deno.serve(async (request: Request) => {
 
   if (roundsError || !rounds) return json(500, { error: "match_state_unavailable" });
 
-  const activeRound = rounds.find((round) => round.status === "active") ?? null;
-  let task: { prompt: string; options: unknown } | null = null;
+  let activeRound = rounds.find((round) => round.status === "active") ?? null;
+  if (activeRound?.round_type === "pitanja") {
+    const { error: advanceError } = await admin.rpc("advance_pitanja_question", {
+      p_match_id: match.id,
+      p_round_id: activeRound.id
+    });
+    if (advanceError) return json(500, { error: "round_advance_unavailable" });
 
-  if (activeRound?.task_id) {
+    const refreshed = await admin
+      .from("match_rounds")
+      .select("id,round_index,round_type,task_id,status,started_at,deadline_at,finished_at")
+      .eq("match_id", match.id)
+      .order("round_index", { ascending: true });
+    if (refreshed.error || !refreshed.data) return json(500, { error: "match_state_unavailable" });
+    rounds = refreshed.data;
+    activeRound = rounds.find((round) => round.status === "active") ?? null;
+  }
+
+  let task: Record<string, unknown> | null = null;
+  if (activeRound?.round_type === "pitanja") {
+    const { data: question, error: questionError } = await admin
+      .from("round_questions")
+      .select("id,question_index,task_id,started_at,deadline_at")
+      .eq("round_id", activeRound.id)
+      .eq("status", "active")
+      .maybeSingle();
+
+    if (questionError) return json(500, { error: "question_unavailable" });
+    if (question) {
+      const [{ data: translation, error: translationError }, { data: previousMove, error: moveError }] = await Promise.all([
+        admin.from("task_translations").select("prompt,options")
+          .eq("task_id", question.task_id).eq("locale", locale).maybeSingle(),
+        admin.from("match_moves").select("id")
+          .eq("question_id", question.id).eq("player_id", userId).maybeSingle()
+      ]);
+      if (translationError || moveError) return json(500, { error: "question_unavailable" });
+      if (translation) {
+        task = {
+          id: question.id,
+          index: question.question_index,
+          prompt: translation.prompt,
+          options: translation.options,
+          startedAt: question.started_at,
+          deadlineAt: question.deadline_at,
+          hasAnswered: Boolean(previousMove)
+        };
+      }
+    }
+  } else if (activeRound?.task_id) {
     const { data: translation } = await admin
       .from("task_translations")
       .select("prompt,options")
       .eq("task_id", activeRound.task_id)
       .eq("locale", locale)
       .maybeSingle();
-
-    if (translation) {
-      task = { prompt: translation.prompt, options: translation.options };
-    }
+    if (translation) task = { prompt: translation.prompt, options: translation.options };
   }
 
   return json(200, {
