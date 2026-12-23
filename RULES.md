@@ -97,7 +97,7 @@ Pre puštanja implementacije u produkciju potrebno je:
 2. Granični testovi: poslednja dozvoljena milisekunda, posle isteka, dupli i istovremeni zahtevi, neispravni odgovori, minimum/maksimum bodova.
 4. Reconnect testovi na 29.999 ms, 30.000 ms i nakon 30.000 ms.
 5. Najmanje 10.000 bot-vs-bot simulacija sa identičnim zadacima za oba igrača i različitim profilima veštine (početnik, prosečan, iskusan i veoma brz).
-6. Izveštaj: prosečan rezultat po rundi, raspodela pobeda, nerešeni ishodi, doprinos svake runde razlici i uticaj sabotaža.
+6. Izveštaj: prosečan rezultat po rundi, raspodela pobeda, nerešeni ishodi i doprinos svake runde razlici.
 8. Prag upozorenja za balans:
    - Runda dobija upozorenje ako objašnjava više od **40% varijanse razlika u ukupnom rezultatu** između igrača.
 9. Rezultati simulacije moraju navesti metod, profil botova, broj simulacija i ograničenja. Simulacija botova nije dokaz fer-pleja među ljudima; služi za otkrivanje očigledne neravnoteže i dalju kalibraciju.
