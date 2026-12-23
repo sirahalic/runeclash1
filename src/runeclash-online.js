@@ -61,14 +61,21 @@ function drawQuestion(task, data) {
   if (clockHandle) clearInterval(clockHandle);
   clockHandle = setInterval(updateClock, 100);
 }
+function setAnswerControlsLocked(locked) {
+  document.querySelectorAll("[data-online-answer]").forEach((button) => {
+    button.disabled = Boolean(locked);
+  });
+}
 function updateClock() {
   if (!current) return;
   const left = Math.max(0, (Date.parse(current.deadlineAt) - Date.now()) / 1000);
   const el = $("#onlineQuizClock");
   if (el) el.textContent = left.toFixed(1) + " s";
   if (left <= 0) {
-    document.querySelectorAll("[data-online-answer]").forEach((b) => b.disabled = true);
-    message("Vreme je isteklo. Odgovor više nije moguće poslati.");
+    setAnswerControlsLocked(true);
+    message(current.hasAnswered
+      ? "Odgovor je zaključan. Čekam sledeće pitanje."
+      : "Vreme je isteklo. Odgovor više nije moguće poslati.");
   }
 }
 function escapeHtml(value) {
@@ -121,9 +128,14 @@ async function submitAnswer(answerIndex, button) {
     if (Number.isFinite(data?.score)) myScore = data.score;
     const you = $("#onlineYou");
     if (you) you.textContent = String(myScore);
-    message(data?.correct ? "Tačan odgovor · +" + data.awardedPoints + " poena. Odgovor je zaključan." :
-      "Odgovor je zaključan · " + (data?.awardedPoints ?? 0) + " poena.");
+    button.classList.add(data?.correct ? "correct" : "wrong");
     current.hasAnswered = true;
+    setAnswerControlsLocked(true);
+    const delta = Number(data?.awardedPoints ?? 0);
+    const pointsText = (delta > 0 ? "+" : "") + delta;
+    message(data?.correct
+      ? "Tačno! " + pointsText + " poena" + (data?.speedBonus ? " (uključuje brzinski bonus)." : ".") + " Odgovor je zaključan."
+      : "Netačno. " + pointsText + " poena. Odgovor je zaključan.");
   } catch (error) {
     message("Slanje nije potvrđeno: " + (error.message || "greška servera") + ". Proveri stanje pre novog pokušaja.");
   } finally {
@@ -146,9 +158,12 @@ async function refresh() {
       const you = $("#onlineYou"), opponent = $("#onlineOpponent");
       if (you) you.textContent = String(myScore);
       if (opponent) opponent.textContent = String(opponentScore);
+      const expired = Date.now() >= Date.parse(task.deadlineAt);
+      setAnswerControlsLocked(task.hasAnswered || expired || busy);
       if (task.hasAnswered) {
-        document.querySelectorAll("[data-online-answer]").forEach((b) => b.disabled = true);
         message("Odgovor je već predat i trajno zaključan. Čekam sledeće pitanje.");
+      } else if (expired) {
+        message("Vreme je isteklo. Čekam server da pređe na sledeće pitanje.");
       }
     }
     return;
