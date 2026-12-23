@@ -31,7 +31,7 @@ test("state action is authenticated and takes the player id only from the JWT", 
   assert.ok(!edge.includes("p_player_id: body"));
 });
 test("unready disciplines are not skipped or presented as playable", () => {
-  assert.ok(source.includes("ne preskačemo rundu"));
-  assert.ok(source.includes("automatski proveravamo spremnost"));
+  assert.match(source, /ne preskačemo rundu/i);
+  assert.match(source, /automatski proveravamo spremnost/i);
   assert.ok(source.includes('state.status === "waiting_for_engine"'));
 });
