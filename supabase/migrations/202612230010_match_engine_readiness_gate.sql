@@ -36,16 +36,17 @@ begin
   return jsonb_build_object('status','active','matchId',p_match_id,'currentRoundId',first_round.id,'currentRoundType',first_round.round_type,'deadlineAt',first_round.deadline_at);
  end if;
  select count(*) into n from public.match_rounds where match_id=p_match_id;
- if n<>6 or exists(select 1 from public.match_rounds where match_id=p_match_id and
-   (round_index,round_type) not in ((0,'slagalica'),(1,'memorystrike'),(2,'kombinacije'),(3,'spojnice'),(4,'pitanja'),(5,'asocijacije'))) then
+ if n<>6 or exists(select 1 from public.match_rounds where match_id=p_match_id and (
+   (round_index=0 and round_type<>'slagalica') or
+   (round_index=1 and round_type<>'memorystrike') or
+   (round_index=2 and round_type<>'kombinacije') or
+   (round_index=3 and round_type<>'spojnice') or
+   (round_index=4 and round_type<>'pitanja') or
+   (round_index=5 and round_type<>'asocijacije'))) then
   raise exception 'invalid_match_round_sequence';
  end if;
- if exists(select 1 from public.round_engine_registry where ready=false)
-   or (select count(*) from public.round_engine_registry where ready)=6 then
-  if exists(select 1 from public.round_engine_registry where ready=false) then
-   return jsonb_build_object('status','waiting_for_engines','matchId',p_match_id);
-  end if;
- else
+ if (select count(*) from public.round_engine_registry)<>6
+    or exists(select 1 from public.round_engine_registry where ready=false) then
   return jsonb_build_object('status','waiting_for_engines','matchId',p_match_id);
  end if;
  if m.player_a is null or m.player_b is null then raise exception 'two_players_required'; end if;
@@ -75,6 +76,7 @@ for each row execute function public.activate_queued_matches_after_engine_change
 
 revoke all on function public.set_round_engine_readiness(text,boolean,text) from public,anon,authenticated;
 revoke all on function public.activate_match_if_ready(uuid) from public,anon,authenticated;
+revoke all on function public.activate_queued_matches_after_engine_change() from public,anon,authenticated;
 grant execute on function public.set_round_engine_readiness(text,boolean,text) to service_role;
 grant execute on function public.activate_match_if_ready(uuid) to service_role;
 comment on table public.round_engine_registry is 'A full match can activate only when all six server round engines have passed deployment verification.';
