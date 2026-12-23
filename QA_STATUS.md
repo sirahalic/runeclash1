@@ -1,35 +1,41 @@
-# RuneClash — QA status
+# RuneClash — QA status (2026-12-23)
 
-Status is based on repository inspection and GitHub Actions only. A passing static test is not a substitute for a live two-player match.
+Status je zasnovan na stvarnim rezultatima GitHub Actions i živog Supabase projekta `runeclash` (`zssloxhbxovsjotjfxxd`). Ovaj izveštaj razlikuje uspešan build/test od stvarno igrive produkcione partije.
 
-| Zahtev | Status | Dokaz u repozitorijumu | Šta još nedostaje |
-|---|---|---|---|
-| Redosled šest disciplina | DELIMIČNO | `RULES.md`; `supabase/migrations/202612230032_pitanja_orchestration_prepare.sql`; `tests/match-orchestration.test.mjs` | Primena migracija na živom Supabase projektu i stvarna partija. |
-| Slagalica serverski engine | DELIMIČNO | `supabase/migrations/202612230009_slagalica_server_engine.sql`; `src/runeclash-slagalica.js`; `tests/slagalica-client.test.mjs` | Spremnost rečnika i živi meč nisu potvrđeni. |
-| MemoryStrike serverski engine | DELIMIČNO | `supabase/migrations/202612230012_memorystrike_server_engine.sql`; `src/runeclash-memorystrike.js`; `tests/memorystrike-client.test.mjs` | Živi meč i oba uređaja nisu testirani. |
-| Kombinacije serverski engine | DELIMIČNO | `supabase/migrations/202612230014_kombinacije_server_engine.sql`; `src/runeclash-kombinacije.js`; `tests/kombinacije-client.test.mjs` | Readiness gate traži 500 aktivnih zadataka; živi backend nije dostupan. |
-| Spojnice serverski engine | DELIMIČNO | `supabase/migrations/202612230018_spojnice_server_engine.sql`; `supabase/functions/spojnice/index.ts`; `src/runeclash-spojnice.js`; `tests/spojnice-client.test.mjs` | Potrebno 500 validnih aktivnih zadataka sa osam parova; postojeći seed podaci nisu dovoljni. |
-| Pitanja serverski engine i priprema šest pitanja | DELIMIČNO | `supabase/migrations/202612230006_pitanja_server_engine.sql`; `supabase/migrations/202612230031_prepare_pitanja_round.sql`; `tests/pitanja-preparation.test.mjs` | Potrebno 500 aktivnih validnih pitanja i live test. |
-| Asocijacije serverski engine | DELIMIČNO | `supabase/migrations/202612230021_asocijacije_server_engine.sql`; `supabase/functions/asocijacije/index.ts`; `src/runeclash-asocijacije.js`; `tests/asocijacije-client.test.mjs` | Potrebno 500 validnih aktivnih zadataka; live test nije urađen. |
-| Bodovanje i tajmeri prema pravilima | DELIMIČNO | `RULES.md`; discipline migrations; testovi za svaku disciplinu | Nije urađen potpuni dinamički test svih granica i bodova protiv živog servera. |
-| Dva igrača i automatski prelaz rundi | DELIMIČNO | `supabase/functions/matchmaking/index.ts`; migrations 013–033; `tests/match-orchestration.test.mjs` | Nije odigran kompletan meč na dva naloga. |
-| Poziv prijatelju | DELIMIČNO | `supabase/migrations/202612230030_friend_invites.sql`; `supabase/functions/friend-invites/index.ts`; `src/runeclash-friend-invite.js`; `tests/friend-invites.test.mjs` | Potrebno je deploy-ovati Supabase funkciju i testirati kod na dva telefona. |
-| Taj-brejk za nerešen rezultat | DELIMIČNO | `supabase/migrations/202612230028_match_tiebreak.sql`; `src/runeclash-tiebreak.js`; `tests/tiebreak.test.mjs` | Nije potvrđen na živom meču. |
-| Reconnect rok od 30 sekundi | DELIMIČNO | `supabase/migrations/202612230026_reconnect_grace_period.sql`; `src/runeclash-matchmaking.js`; `tests/reconnect.test.mjs` | Nisu izvršeni mrežni prekidi i lifecycle testovi na fizičkim telefonima. |
-| Spori internet i gubitak veze | NIJE | Reconnect/polling kod postoji; `tests/reconnect.test.mjs` | Nije pokrenuta mrežna simulacija (latency, packet loss, offline). |
-| Izlazak iz aplikacije i povratak | NIJE | Serverski heartbeat i reconnect logika postoje | Nije testirano na Android/iOS lifecycle-u. |
-| Dupli klik i ponovljeni potez | DELIMIČNO | Idempotency u server engine-ima; testovi discipline | Nije izvršen end-to-end konkurentni test na živom backend-u za svih šest disciplina. |
-| Istek vremena | DELIMIČNO | Serverski deadline-i u SQL funkcijama i testovi | Nisu testirane sve granične milisekunde na živom Supabase satu. |
-| Lažni poeni i čitanje rešenja iz klijenta | DELIMIČNO | RLS, service-role RPC, privatni server_state i testovi Spojnice/Asocijacija/taj-brejka | Nije urađen potpuni penetration test svih funkcija i izgrađenog APK-a. |
-| Mali i veliki ekrani | NIJE | Responsive CSS u `index.html` | Nije urađeno vizuelno testiranje na fizičkim uređajima i različitim viewport-ima. |
-| Č, Ć, Š, Ž, Đ i LJ, NJ, DŽ | DELIMIČNO | UTF-8 HTML i srpski tekst u UI/sadržaju | Nije sproveden kompletan test renderovanja, pretrage i unosa na više tastatura/uređaja. |
-| Android APK | DELIMIČNO | `.github/workflows/android-apk.yml`; `capacitor.config.ts`; `ANDROID_TESTING.md` | Čeka se uspešan APK artefakt za poslednji commit; online build traži GitHub Actions promenljive. |
-| Živi Supabase backend | NIJE | `supabase/config.toml` i migrations su pripremljeni | Supabase konektor ne prikazuje nijedan projekat; migracije/funkcije nisu deploy-ovane. |
-| Sabotaža | UKLONJENO IZ OPSEGA | `RULES.md`; `tests/security/no-sabotage.test.mjs` | Nije deo aplikacije niti QA plana. |
+## Rezultat provere
 
-## Automatizovane provere
+| Oblast | Status | Dokaz |
+|---|---|---|
+| Supabase projekat | URAĐENO | Projekat je `ACTIVE_HEALTHY`, region `eu-north-1`, PostgreSQL 17. |
+| SQL migracije | URAĐENO | `list_migrations` vraća 32 primenjene migracije, zaključno sa `optimize_rls_auth_calls`. |
+| Edge Functions | URAĐENO | 10/10 funkcija je `ACTIVE`, sve sa `verify_jwt=true`: `get-match-state`, `submit-move`, `matchmaking`, `slagalica`, `memorystrike`, `kombinacije`, `spojnice`, `asocijacije`, `tiebreak`, `friend-invites`. |
+| Supabase Security / Performance / Health checks | URAĐENO | `get_issues(type=all,severity=warning)` vratio je praznu listu; sva tri tipa provera su `complete`. |
+| GitHub Security tests | URAĐENO | Run `51230276010`, conclusion `success`; korak `npm run test:security` je uspešan. |
+| GitHub Quality gates | URAĐENO | Run `51230275892`, conclusion `success`; build aplikacije i security schema tests su uspešni. |
+| Android debug APK | URAĐENO | Run `51230275914`, conclusion `success`; svi koraci build-a i upload-a su uspešni. Artefakt `runeclash-debug-apk`, ID `17620102755`, SHA-256 `7db49a97dd35322fdc12e0d8a56fefe78d43bc5dd602dcb72c37fc8fbdb86fe5`. |
+| Seed sadržaj | DELIMIČNO | U živu bazu ubačeno je 100 zadataka kao `active=false`: po 20 za Slagalicu, MemoryStrike, Kombinacije, Spojnice i Asocijacije. Upit potvrđuje 100 zadataka i 100 prevoda. |
+| Pitanja | NIJE SPREMNO | U bazi je 0 pitanja. Seed primeri bez urednički potvrđenih izvora nisu uvezeni. |
+| Produkciona spremnost disciplina | NIJE | `round_engine_registry` prikazuje svih šest disciplina sa `ready=false`; nema odobrenih aktivnih zadataka. |
+| Aktivacija seed sadržaja | NAMERNO NIJE | Uvezeni zadaci ostaju neaktivni dok se ne završi urednička provera. Ne aktivirati neproverene odgovore samo da bi se zaobišao readiness gate. |
+| Živi meč sa dva igrača | NIJE PROVERENO | Baza ima 0 igrača i 0 mečeva; nije izvršen end-to-end test sa dva stvarna naloga/uređaja. |
+| Spori internet, prekid i povratak | NIJE PROVERENO | Postoje testovi reconnect logike, ali nije izvršena mrežna simulacija na živom meču niti fizičkim telefonima. |
+| Auth/anonimna prijava | NIJE PROVERENO | Nema kreiranih Auth korisnika; konfiguracija anonymous sign-in nije potvrđena kroz dashboard. |
+| Kompletan 50.000 zadataka | NIJE | Ciljevi su 10k Slagalica, 5k MemoryStrike, 5k Kombinacije, 10k Spojnice, 15k Pitanja, 5k Asocijacije. Trenutno je u bazi samo 100 neaktivnih zadataka. |
 
-- GitHub Actions `Security tests` i `Validate content bank` prošli su na commit-u `51677b4` (Security tests: SUCCESS; APK workflow je u toku).
-- Poslednji CI za commit `51677b4` pokrenut je; konačan rezultat proveriti u Actions tabu.
-- Android APK build je zaseban workflow i mora imati status SUCCESS i artefakt `runeclash-debug-apk`.
-- SQL migracije nisu izvršene na Supabase projektu u ovoj proveri.
+## Trenutni sadržaj baze
+
+| Disciplina | Ukupno uvezeno | Aktivno | Cilj |
+|---|---:|---:|---:|
+| Slagalica | 20 | 0 | 10.000 |
+| MemoryStrike | 20 | 0 | 5.000 |
+| Kombinacije | 20 | 0 | 5.000 |
+| Spojnice | 20 | 0 | 10.000 |
+| Pitanja | 0 | 0 | 15.000 |
+| Asocijacije | 20 | 0 | 5.000 |
+| **Ukupno** | **100** | **0** | **50.000** |
+
+## Zaključak
+
+Infrastruktura, migracije, deployment funkcija, CI testovi i Android debug APK su uspešno provereni. RuneClash još NIJE spreman za javnu/produkcijsku partiju: nema aktivnog odobrenog sadržaja, svih šest readiness gate-ova je zatvoreno i nije odigran meč sa dva stvarna igrača. APK je debug build, ne potpisan release za Google Play.
+
+Sledeći obavezni koraci: urednički proveriti i uvesti sadržaj za svaku disciplinu, pripremiti validan rečnik Slagalice, potvrditi Auth podešavanja, proći readiness gate-ove, pa testirati kompletan meč i mrežne prekide na dva uređaja. Ne menjati `main`; rad ostaje na grani `security/phase-1-lockdown`.
