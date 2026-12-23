@@ -1,4 +1,4 @@
- assert.match(client,/serverOffsetMs=Date\\.parse\\(data\\.serverNow\\)/);
+ assert.match(client,/serverOffsetMs=Date\.parse\(data\.serverNow\)/);
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
