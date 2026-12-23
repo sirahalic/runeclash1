@@ -1,7 +1,7 @@
 # RuneClash — RULES.md
 
-**Status:** predlog pravila ažuriran prema prihvaćenim predlozima; čeka konačno odobrenje za implementaciju.  
-**Važno:** Ovaj dokument definiše specifikaciju. Kod igre, baza, bodovanje i tajmeri ne menjaju se dok vlasnik projekta izričito ne odobri ovaj dokument.
+**Status:** vlasnik projekta je 23.12.2026. odobrio nastavak implementacije prema ovom dokumentu.  
+**Važno:** Implementacija se radi fazno. Detalji koji nisu definisani u ovom dokumentu ne smeju se nagađati; razjašnjavaju se pre implementacije odgovarajuće discipline.
 
 ## 1. Format meča
 - Standardni meč je 1 na 1; oba igrača dobijaju iste zadatke i iste uslove.
@@ -43,7 +43,8 @@
 - Pogrešan par vredi 0 i ne može ponovo da se pokuša.
 
 ### Pitanja — maksimum 60
-- Šest pitanja; tačan odgovor nosi 7 poena i do 3 dodatna poena za brzinu.
+- Šest pitanja; svako pitanje traje 10 sekundi prema serverskom satu.
+- Tačan odgovor nosi 7 poena i do 3 dodatna poena za brzinu.
 - Bonus za brzinu = floor(3 × preostalo_vreme / dozvoljeno_vreme), ograničeno na raspon 0–3.
 - Tačan odgovor = 7 + bonus.
 - Netačan odgovor: −3 poena.
@@ -107,4 +108,4 @@ Pre puštanja implementacije u produkciju potrebno je:
 9. Rezultati simulacije moraju navesti metod, profil botova, broj simulacija i ograničenja. Simulacija botova nije dokaz fer-pleja među ljudima; služi za otkrivanje očigledne neravnoteže i dalju kalibraciju.
 
 ## 8. Odobrenje
-Ovaj dokument je ažuriran prema prihvaćenim predlozima, ali je i dalje **predlog za konačno odobrenje**. **Ne menjati kod igre, bazu, bodovanje ili tajmere dok vlasnik projekta izričito ne odobri ovu verziju RULES.md.**
+Vlasnik projekta je izričito dao dozvolu za nastavak izrade aplikacije i implementaciju pravila u fazama. Ova dozvola ne menja dogovorena pravila i ne daje pravo da se nedostajući detalji izmišljaju. Svaka disciplina mora imati testove bodovanja, tajmera, validacije i zaštite od ponovljenog poteza pre povezivanja sa produkcionim mečevima.
