@@ -14,7 +14,6 @@ let busy = false;
 let current = null;
 let myScore = 0;
 let opponentScore = 0;
-let renderFrame = null;
 let onFinish = null;
 let matchId = "";
 
