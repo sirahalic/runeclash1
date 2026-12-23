@@ -8,3 +8,6 @@ verify_jwt = true
 
 [functions.matchmaking]
 verify_jwt = true
+
+[functions.slagalica]
+verify_jwt = true
