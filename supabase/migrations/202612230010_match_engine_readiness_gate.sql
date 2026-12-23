@@ -18,6 +18,7 @@ returns jsonb language plpgsql security definer set search_path=public,pg_temp a
 begin
  if p_round_type not in('slagalica','memorystrike','kombinacije','spojnice','pitanja','asocijacije') then raise exception 'invalid_round_type'; end if;
  if p_ready and (p_version is null or length(trim(p_version))=0) then raise exception 'engine_version_required'; end if;
+ if p_round_type='slagalica' and p_ready and (select count(*) from public.slagalica_lexicon where approved and is_base_form and not is_proper and not is_abbreviation and token_count between 7 and 12 and token_count=cardinality(public.slagalica_tokens(word)))<500 then raise exception 'slagalica_lexicon_not_ready'; end if;
  insert into public.round_engine_registry(round_type,ready,version,verified_at,updated_at)
  values(p_round_type,p_ready,p_version,case when p_ready then clock_timestamp() else null end,clock_timestamp())
  on conflict(round_type) do update set ready=excluded.ready,version=excluded.version,verified_at=excluded.verified_at,updated_at=excluded.updated_at;
@@ -56,6 +57,22 @@ begin
  select * into first_round from public.match_rounds where id=first_round.id;
  return jsonb_build_object('status','active','matchId',p_match_id,'currentRoundId',first_round.id,'currentRoundType','slagalica','deadlineAt',first_round.deadline_at,'roundStarted',started);
 end $$;
+create or replace function public.activate_queued_matches_after_engine_change()
+returns trigger language plpgsql security definer set search_path=public,pg_temp as $
+declare queued_match record;
+begin
+ if new.ready then
+  for queued_match in select id from public.matches where status='queued' order by created_at loop
+   perform public.activate_match_if_ready(queued_match.id);
+  end loop;
+ end if;
+ return new;
+end $;
+drop trigger if exists round_engine_readiness_auto_activate on public.round_engine_registry;
+create trigger round_engine_readiness_auto_activate
+after insert or update of ready on public.round_engine_registry
+for each row execute function public.activate_queued_matches_after_engine_change();
+
 revoke all on function public.set_round_engine_readiness(text,boolean,text) from public,anon,authenticated;
 revoke all on function public.activate_match_if_ready(uuid) from public,anon,authenticated;
 grant execute on function public.set_round_engine_readiness(text,boolean,text) to service_role;
