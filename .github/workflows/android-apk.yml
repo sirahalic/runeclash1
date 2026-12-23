@@ -39,8 +39,8 @@ jobs:
 
       - name: Build web assets
         env:
-          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
-          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL || 'https://zssloxhbxovsjotjfxxd.supabase.co' }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY || 'sb_publishable_RYc2dn_cWT0_aEzh1I5zKw_oN4Mn5L4' }}
         run: npm run build
 
       - name: Generate Android project
