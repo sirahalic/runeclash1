@@ -81,6 +81,16 @@ Deno.serve(async (request: Request) => {
     activeRound = rounds.find((round) => round.status === "active") ?? null;
   }
 
+  let roundScores: Record<string, number> = {};
+  if (activeRound?.round_type === "pitanja") {
+    const { data: scoreRows, error: scoreError } = await admin
+      .from("match_round_player_scores")
+      .select("player_id,score")
+      .eq("round_id", activeRound.id);
+    if (scoreError) return json(500, { error: "scores_unavailable" });
+    for (const row of scoreRows ?? []) roundScores[row.player_id] = row.score;
+  }
+
   let task: Record<string, unknown> | null = null;
   if (activeRound?.round_type === "pitanja") {
     const { data: question, error: questionError } = await admin
@@ -143,6 +153,7 @@ Deno.serve(async (request: Request) => {
       deadlineAt: round.deadline_at,
       finishedAt: round.finished_at
     })),
-    currentTask: task
+    currentTask: task,
+    roundScores
   });
 });
