@@ -1,3 +1,4 @@
+ assert.match(client,/serverOffsetMs=Date\\.parse\\(data\\.serverNow\\)/);
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
@@ -12,6 +13,7 @@ test("MemoryStrike uses the approved server-controlled level and answer timings"
  for(const seconds of [12,18,20,25,30,35]) assert.match(migration,new RegExp(String(seconds)));
  assert.match(migration,/clock_timestamp\(\)/);
  assert.match(migration,/deadline_at=s\.deadline_at\+/);
+ assert.match(migration, /'serverNow',v_now/);
  assert.match(migration,/deadline_at=v_now\+interval '296 seconds'/);
 });
 test("both players use shared absolute deadlines and three tasks per level",()=>{
