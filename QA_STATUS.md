@@ -13,14 +13,14 @@ Status je zasnovan na stvarnim rezultatima GitHub Actions i živog Supabase proj
 | GitHub Security tests | URAĐENO | Run `51230276010`, conclusion `success`; korak `npm run test:security` je uspešan. |
 | GitHub Quality gates | URAĐENO | Run `51230275892`, conclusion `success`; build aplikacije i security schema tests su uspešni. |
 | Android debug APK | URAĐENO | Run `51230275914`, conclusion `success`; svi koraci build-a i upload-a su uspešni. Artefakt `runeclash-debug-apk`, ID `17620102755`, SHA-256 `7db49a97dd35322fdc12e0d8a56fefe78d43bc5dd602dcb72c37fc8fbdb86fe5`. |
-| Seed sadržaj | DELIMIČNO | U živu bazu ubačeno je 277 zadataka kao `active=false`: po 20 za Slagalicu, MemoryStrike, Kombinacije, Spojnice i Asocijacije, plus 177 urednički odobrenih pitanja. Provera strukture pitanja potvrdila je četiri ponuđena odgovora, tačan indeks, izvor i datum provere; upit potvrđuje unos 277 zadataka i prevoda. |
+| Seed sadržaj | DELIMIČNO | U živu bazu ubačeno je 277 zadataka: po 20 neaktivnih za Slagalicu, MemoryStrike, Kombinacije, Spojnice i Asocijacije, plus 177 pitanja koja su naknadno proverena i aktivirana. Za svih 177 pitanja potvrđeni su izvor, datum provere, srpski tekst, četiri ponuđena odgovora i podudaranje tačnog odgovora sa indeksom. |
 | Pitanja | NIJE SPREMNO | U bazi je 0 pitanja. Seed primeri bez urednički potvrđenih izvora nisu uvezeni. |
 | Produkciona spremnost disciplina | NIJE | `round_engine_registry` prikazuje svih šest disciplina sa `ready=false`; nema odobrenih aktivnih zadataka. |
-| Aktivacija seed sadržaja | NAMERNO NIJE | Uvezeni zadaci ostaju neaktivni dok se ne završi urednička provera. Ne aktivirati neproverene odgovore samo da bi se zaobišao readiness gate. |
+| Aktivacija pitanja | URAĐENO | Svih 177 odobrenih pitanja aktivirano je nakon provere izvora, četiri opcije, indeksa i tačnog odgovora. |
 | Živi meč sa dva igrača | NIJE PROVERENO | Baza ima 0 igrača i 0 mečeva; nije izvršen end-to-end test sa dva stvarna naloga/uređaja. |
 | Spori internet, prekid i povratak | NIJE PROVERENO | Postoje testovi reconnect logike, ali nije izvršena mrežna simulacija na živom meču niti fizičkim telefonima. |
 | Auth/anonimna prijava | NIJE PROVERENO | Nema kreiranih Auth korisnika; konfiguracija anonymous sign-in nije potvrđena kroz dashboard. |
-| Kompletan 50.000 zadataka | NIJE | Ciljevi su 10k Slagalica, 5k MemoryStrike, 5k Kombinacije, 10k Spojnice, 15k Pitanja, 5k Asocijacije. Trenutno je u bazi 277 neaktivnih zadataka. |
+| Kompletan 50.000 zadataka | NIJE | Ciljevi su 10k Slagalica, 5k MemoryStrike, 5k Kombinacije, 10k Spojnice, 15k Pitanja, 5k Asocijacije. Trenutno je u bazi 177 aktivnih pitanja i 100 neaktivnih zadataka za ostale discipline. |
 
 ## Trenutni sadržaj baze
 
@@ -30,9 +30,9 @@ Status je zasnovan na stvarnim rezultatima GitHub Actions i živog Supabase proj
 | MemoryStrike | 20 | 0 | 5.000 |
 | Kombinacije | 20 | 0 | 5.000 |
 | Spojnice | 20 | 0 | 10.000 |
-| Pitanja | 177 | 0 | 15.000 |
+| Pitanja | 177 | 177 | 15.000 |
 | Asocijacije | 20 | 0 | 5.000 |
-| **Ukupno** | **277** | **0** | **50.000** |
+| **Ukupno** | **277** | **177** | **50.000** |
 
 ## Zaključak
 
@@ -55,3 +55,15 @@ Sledeći obavezni koraci: urednički proveriti i uvesti sadržaj za svaku discip
 | GitHub Android APK nakon popravke | Run `51231495199`: build pokrenut; konačni rezultat i artefakt proveriti u Actions. |
 | Dva odvojena igrača / kod sobe / kompletan meč | NIJE TESTIRANO: nema Auth korisnika ni mečeva u projektu; svih šest disciplina je `ready=false`, jer nema aktivnog odobrenog sadržaja. Bez dva stvarna Auth naloga nije moguće pošteno potvrditi kompletan meč. |
 
+
+
+## Aktivacija odobrenih pitanja (2026-12-23)
+
+- Aktivirano: **177/177**.
+- Izvor i datum provere: 177/177 imaju oba podatka.
+- Srpski tekst i četiri ponuđena odgovora: 177/177.
+- Tačan odgovor se poklapa sa indeksom odgovora: 177/177.
+- Neispravni ključevi odgovora: 0.
+- Trenutno aktivnih pitanja u bazi: 177.
+- Preostalo do cilja od 15.000: 14.823.
+- Pitanja engine ostaje `ready=false`: readiness pravilo zahteva najmanje 500 aktivnih, validnih pitanja. Aktivacija 177 pitanja ne zaobilazi to pravilo i ne znači da je disciplina već spremna za partiju.
