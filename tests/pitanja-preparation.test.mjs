@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
-const prepare=await readFile(new URL("../supabase/migrations/20261223004044_align_pitanja_eleven_questions_six_points.sql",import.meta.url),"utf8");
-const orchestration=await readFile(new URL("../supabase/migrations/20261223004054_align_pitanja_round_advance_to_eleven.sql",import.meta.url),"utf8");
+const prepare=await readFile(new URL("../supabase/migrations/20261223040044_align_pitanja_eleven_questions_six_points.sql",import.meta.url),"utf8");
+const orchestration=await readFile(new URL("../supabase/migrations/20261223040054_align_pitanja_round_advance_to_eleven.sql",import.meta.url),"utf8");
 const gate=await readFile(new URL("../supabase/migrations/202612230033_pitanja_readiness_gate.sql",import.meta.url),"utf8");
 const scoreCap=await readFile(new URL("../supabase/migrations/20261223040222_raise_pitanja_round_score_cap_to_66.sql",import.meta.url),"utf8");
 
