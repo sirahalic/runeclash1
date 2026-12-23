@@ -2,8 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
-const source = await readFile(new URL("../../src/runeclash-matchmaking.js", import.meta.url), "utf8");
-const html = await readFile(new URL("../../index.html", import.meta.url), "utf8");
+const source = await readFile(new URL("../src/runeclash-matchmaking.js", import.meta.url), "utf8");
+const html = await readFile(new URL("../index.html", import.meta.url), "utf8");
 
 test("lobby exposes online matchmaking without requiring a manual match UUID", () => {
   assert.ok(html.includes('id="online"'));
