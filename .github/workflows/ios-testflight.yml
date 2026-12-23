@@ -20,14 +20,12 @@ jobs:
           TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
           CERTIFICATE: ${{ secrets.IOS_CERTIFICATE_P12_BASE64 }}
           CERTIFICATE_PASSWORD: ${{ secrets.IOS_CERTIFICATE_PASSWORD }}
-          PROFILE: ${{ secrets.IOS_PROVISIONING_PROFILE_BASE64 }}
-          PROFILE_NAME: ${{ secrets.IOS_PROVISIONING_PROFILE_NAME }}
           API_KEY_ID: ${{ secrets.APP_STORE_CONNECT_API_KEY_ID }}
           API_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
           API_PRIVATE_KEY: ${{ secrets.APP_STORE_CONNECT_API_PRIVATE_KEY }}
         run: |
           missing=0
-          for name in TEAM_ID CERTIFICATE CERTIFICATE_PASSWORD PROFILE PROFILE_NAME API_KEY_ID API_ISSUER_ID API_PRIVATE_KEY; do
+          for name in TEAM_ID CERTIFICATE CERTIFICATE_PASSWORD API_KEY_ID API_ISSUER_ID API_PRIVATE_KEY; do
             if [ -z "${!name}" ]; then echo "::error::Missing GitHub secret: $name"; missing=1; fi
           done
           test "$missing" -eq 0
