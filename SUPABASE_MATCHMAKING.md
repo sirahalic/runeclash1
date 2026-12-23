@@ -24,9 +24,16 @@ This migration does **not** guarantee that a complete production match can start
 
 ## Deployment
 1. Apply migrations in order through `202612230008_server_matchmaking.sql` to the intended Supabase project.
-2. Deploy Edge Functions `matchmaking`, `get-match-state`, `submit-move`, `slagalica`, `memorystrike`, `kombinacije`, `spojnice`, `asocijacije` and `tiebreak`.
+2. Deploy Edge Functions `matchmaking`, `friend-invites`, `get-match-state`, `submit-move`, `slagalica`, `memorystrike`, `kombinacije`, `spojnice`, `asocijacije` and `tiebreak`.
 3. Enable Anonymous Sign-Ins if the app uses guest sessions.
 4. Test with two distinct authenticated users and confirm one shared queued match and six pending rounds.
 5. Confirm a third user remains waiting and that repeat join does not create duplicate matches.
 
 No production Supabase project has been modified by this repository commit.
+
+## Private friend invitations
+- The host creates a one-time 10-character hexadecimal code, valid for 15 minutes.
+- The host sends the code to one friend; the guest enters it in the app.
+- The server rejects self-acceptance, expired/used codes, and players already in another queued or active match.
+- Accepting creates the same six-round match sequence as global matchmaking.
+- Both clients then enter the same server-owned match; no client-supplied player UUID is trusted.
