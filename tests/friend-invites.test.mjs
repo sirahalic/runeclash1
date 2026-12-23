@@ -19,6 +19,7 @@ test("Invite creation and acceptance are serialized and prevent a player enterin
  assert.match(migration,/pg_advisory_xact_lock\(hashtext\('runeclash:friend-invite:'/);
  assert.match(migration,/player_already_in_match/);
  assert.match(migration,/host_already_in_match/);
+ assert.match(migration,/order by id for update/);
 });
 test("Friend invite Edge Function authenticates users and never accepts a client-supplied player id",()=>{
  assert.match(edge,/auth\.auth\.getUser/);
