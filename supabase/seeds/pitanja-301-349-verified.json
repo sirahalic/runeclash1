@@ -17,12 +17,12 @@
         "locale": "sr",
         "prompt": "Koja država ima najviše stanovnika prema procenama UN za 2025. godinu?",
         "options": [
-          "Kina",
+          "Indija",
           "SAD",
           "Indonezija",
-          "Indija"
+          "Kina"
         ],
-        "answer_index": 3,
+        "answer_index": 0,
         "extra": {
           "explanation": "Indija"
         }
@@ -50,12 +50,12 @@
         "locale": "sr",
         "prompt": "Kroz koji glavni grad protiče reka Sena?",
         "options": [
-          "Pariz",
           "Rim",
+          "Pariz",
           "Berlin",
           "Brisel"
         ],
-        "answer_index": 0,
+        "answer_index": 1,
         "extra": {
           "explanation": "Pariz"
         }
@@ -84,11 +84,11 @@
         "prompt": "Koje more se nalazi između Apeninskog i Balkanskog poluostrva?",
         "options": [
           "Egejsko",
-          "Jadransko",
           "Crno",
+          "Jadransko",
           "Baltičko"
         ],
-        "answer_index": 1,
+        "answer_index": 2,
         "extra": {
           "explanation": "Jadransko"
         }
@@ -96,39 +96,6 @@
     ],
     "source_name": "Encyclopaedia Britannica",
     "source_url": "https://www.britannica.com/place/Adriatic-Sea",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000307",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Geografija",
-    "difficulty": 1,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "Mont Everest",
-      "source_name": "Encyclopaedia Britannica",
-      "source_url": "https://www.britannica.com/place/Mount-Everest"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Koji je najviši planinski vrh na Zemlji, meren nadmorskom visinom?",
-        "options": [
-          "K2",
-          "Kančendžunga",
-          "Mont Everest",
-          "Kilimandžaro"
-        ],
-        "answer_index": 2,
-        "extra": {
-          "explanation": "Mont Everest"
-        }
-      }
-    ],
-    "source_name": "Encyclopaedia Britannica",
-    "source_url": "https://www.britannica.com/place/Mount-Everest",
     "verified_at": "2026-12-23T00:00:00Z"
   },
   {
@@ -216,11 +183,11 @@
         "prompt": "Koje godine je otvorena granica kod Berlinskog zida, čime je počeo njegov pad?",
         "options": [
           "1987.",
-          "1991.",
+          "1989.",
           "1993.",
-          "1989."
+          "1991."
         ],
-        "answer_index": 3,
+        "answer_index": 1,
         "extra": {
           "explanation": "1989."
         }
@@ -248,12 +215,12 @@
         "locale": "sr",
         "prompt": "Ko je reformisao srpski književni jezik i pravopis u 19. veku?",
         "options": [
-          "Vuk Stefanović Karadžić",
-          "Dositej Obradović",
           "Đura Daničić",
+          "Dositej Obradović",
+          "Vuk Stefanović Karadžić",
           "Jovan Sterija Popović"
         ],
-        "answer_index": 0,
+        "answer_index": 2,
         "extra": {
           "explanation": "Vuk Stefanović Karadžić"
         }
@@ -282,11 +249,11 @@
         "prompt": "Koji rimski carevi su se 313. godine dogovorili o verskoj toleranciji poznatoj kao Milanski sporazum?",
         "options": [
           "Neron i Trajan",
-          "Konstantin i Licinije",
+          "Marko Aurelije i Komod",
           "Dioklecijan i Galerije",
-          "Marko Aurelije i Komod"
+          "Konstantin i Licinije"
         ],
-        "answer_index": 1,
+        "answer_index": 3,
         "extra": {
           "explanation": "Konstantin i Licinije"
         }
@@ -294,39 +261,6 @@
     ],
     "source_name": "Fordham University Medieval Sourcebook",
     "source_url": "https://sourcebooks.fordham.edu/source/edict-milan.asp",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000315",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Istorija",
-    "difficulty": 3,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "1969.",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/mission/apollo-11/"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Koje godine je misija Apolo 11 prvi put spustila ljude na Mesec?",
-        "options": [
-          "1965.",
-          "1971.",
-          "1969.",
-          "1975."
-        ],
-        "answer_index": 2,
-        "extra": {
-          "explanation": "1969."
-        }
-      }
-    ],
-    "source_name": "NASA",
-    "source_url": "https://www.nasa.gov/mission/apollo-11/",
     "verified_at": "2026-12-23T00:00:00Z"
   },
   {
@@ -347,12 +281,12 @@
         "locale": "sr",
         "prompt": "Koja drevna civilizacija je izgradila piramide u Gizi?",
         "options": [
-          "Maje",
+          "Stari Egipćani",
           "Vavilonci",
           "Rimljani",
-          "Stari Egipćani"
+          "Maje"
         ],
-        "answer_index": 3,
+        "answer_index": 0,
         "extra": {
           "explanation": "Stari Egipćani"
         }
@@ -380,12 +314,12 @@
         "locale": "sr",
         "prompt": "Ko je predvodio Prvi srpski ustanak koji je počeo 1804. godine?",
         "options": [
-          "Đorđe Petrović Karađorđe",
           "Miloš Obrenović",
+          "Đorđe Petrović Karađorđe",
           "Stevan Sinđelić",
           "Hajduk Veljko"
         ],
-        "answer_index": 0,
+        "answer_index": 1,
         "extra": {
           "explanation": "Đorđe Petrović Karađorđe"
         }
@@ -414,11 +348,11 @@
         "prompt": "Koje godine je potonuo putnički brod Titanik?",
         "options": [
           "1910.",
-          "1912.",
           "1914.",
+          "1912.",
           "1918."
         ],
-        "answer_index": 1,
+        "answer_index": 2,
         "extra": {
           "explanation": "1912."
         }
@@ -448,10 +382,10 @@
         "options": [
           "Leonardo da Vinči",
           "Galileo Galilej",
-          "Johan Gutenberg",
-          "Džejms Vat"
+          "Džejms Vat",
+          "Johan Gutenberg"
         ],
-        "answer_index": 2,
+        "answer_index": 3,
         "extra": {
           "explanation": "Johan Gutenberg"
         }
@@ -479,12 +413,12 @@
         "locale": "sr",
         "prompt": "Koji je hemijski simbol za zlato?",
         "options": [
-          "Ag",
+          "Au",
           "Fe",
           "Pb",
-          "Au"
+          "Ag"
         ],
-        "answer_index": 3,
+        "answer_index": 0,
         "extra": {
           "explanation": "Au"
         }
@@ -492,39 +426,6 @@
     ],
     "source_name": "Royal Society of Chemistry",
     "source_url": "https://www.rsc.org/periodic-table/element/79/gold",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000321",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Nauka i priroda",
-    "difficulty": 3,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "Merkur",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/mercury/"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Koja planeta je najbliža Suncu?",
-        "options": [
-          "Merkur",
-          "Venera",
-          "Mars",
-          "Zemlja"
-        ],
-        "answer_index": 0,
-        "extra": {
-          "explanation": "Merkur"
-        }
-      }
-    ],
-    "source_name": "NASA",
-    "source_url": "https://science.nasa.gov/mercury/",
     "verified_at": "2026-12-23T00:00:00Z"
   },
   {
@@ -660,39 +561,6 @@
     "verified_at": "2026-12-23T00:00:00Z"
   },
   {
-    "id": "pyt-sr-000326",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Nauka i priroda",
-    "difficulty": 2,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "Srce",
-      "source_name": "NHS",
-      "source_url": "https://www.nhs.uk/conditions/how-the-heart-works/"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Koji organ u ljudskom telu pumpa krv kroz krvne sudove?",
-        "options": [
-          "Pluća",
-          "Srce",
-          "Jetra",
-          "Bubrezi"
-        ],
-        "answer_index": 1,
-        "extra": {
-          "explanation": "Srce"
-        }
-      }
-    ],
-    "source_name": "NHS",
-    "source_url": "https://www.nhs.uk/conditions/how-the-heart-works/",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
     "id": "pyt-sr-000327",
     "round_type": "pitanja",
     "arena_scope": "global",
@@ -711,11 +579,11 @@
         "prompt": "Koji vitamin koža može da sintetiše pod uticajem UVB zračenja?",
         "options": [
           "Vitamin A",
-          "Vitamin C",
           "Vitamin D",
+          "Vitamin C",
           "Vitamin B12"
         ],
-        "answer_index": 2,
+        "answer_index": 1,
         "extra": {
           "explanation": "Vitamin D"
         }
@@ -745,10 +613,10 @@
         "options": [
           "Afrički slon",
           "Tiranosaurus",
-          "Kit-ajkula",
-          "Plavi kit"
+          "Plavi kit",
+          "Kit-ajkula"
         ],
-        "answer_index": 3,
+        "answer_index": 2,
         "extra": {
           "explanation": "Plavi kit"
         }
@@ -776,12 +644,12 @@
         "locale": "sr",
         "prompt": "Koji naučnik je razvio specijalnu i opštu teoriju relativnosti?",
         "options": [
-          "Albert Ajnštajn",
+          "Stiven Hoking",
           "Isak Njutn",
           "Nils Bor",
-          "Stiven Hoking"
+          "Albert Ajnštajn"
         ],
-        "answer_index": 0,
+        "answer_index": 3,
         "extra": {
           "explanation": "Albert Ajnštajn"
         }
@@ -789,72 +657,6 @@
     ],
     "source_name": "Nobel Prize",
     "source_url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000330",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Književnost i umetnost",
-    "difficulty": 3,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "Ivo Andrić",
-      "source_name": "The Nobel Prize",
-      "source_url": "https://www.nobelprize.org/prizes/literature/1961/andric/facts/"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Ko je napisao roman „Na Drini ćuprija“?",
-        "options": [
-          "Meša Selimović",
-          "Ivo Andrić",
-          "Miloš Crnjanski",
-          "Dobrica Ćosić"
-        ],
-        "answer_index": 1,
-        "extra": {
-          "explanation": "Ivo Andrić"
-        }
-      }
-    ],
-    "source_name": "The Nobel Prize",
-    "source_url": "https://www.nobelprize.org/prizes/literature/1961/andric/facts/",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000331",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Književnost i umetnost",
-    "difficulty": 1,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "Leonardo da Vinči",
-      "source_name": "Musée du Louvre",
-      "source_url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Ko je naslikao „Mona Lizu“?",
-        "options": [
-          "Mikelanđelo",
-          "Rafaelo",
-          "Leonardo da Vinči",
-          "Sandro Botičeli"
-        ],
-        "answer_index": 2,
-        "extra": {
-          "explanation": "Leonardo da Vinči"
-        }
-      }
-    ],
-    "source_name": "Musée du Louvre",
-    "source_url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
     "verified_at": "2026-12-23T00:00:00Z"
   },
   {
@@ -875,12 +677,12 @@
         "locale": "sr",
         "prompt": "Ko je napisao tragediju „Romeo i Julija“?",
         "options": [
-          "Čarls Dikens",
+          "Vilijam Šekspir",
           "Džordž Bajron",
           "Oskar Vajld",
-          "Vilijam Šekspir"
+          "Čarls Dikens"
         ],
-        "answer_index": 3,
+        "answer_index": 0,
         "extra": {
           "explanation": "Vilijam Šekspir"
         }
@@ -888,39 +690,6 @@
     ],
     "source_name": "Folger Shakespeare Library",
     "source_url": "https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000333",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Književnost i umetnost",
-    "difficulty": 3,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "Fjodor Dostojevski",
-      "source_name": "Encyclopaedia Britannica",
-      "source_url": "https://www.britannica.com/topic/Crime-and-Punishment"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Ko je napisao roman „Zločin i kazna“?",
-        "options": [
-          "Fjodor Dostojevski",
-          "Lav Tolstoj",
-          "Anton Čehov",
-          "Nikolaj Gogolj"
-        ],
-        "answer_index": 0,
-        "extra": {
-          "explanation": "Fjodor Dostojevski"
-        }
-      }
-    ],
-    "source_name": "Encyclopaedia Britannica",
-    "source_url": "https://www.britannica.com/topic/Crime-and-Punishment",
     "verified_at": "2026-12-23T00:00:00Z"
   },
   {
@@ -954,138 +723,6 @@
     ],
     "source_name": "The Little Prince official website",
     "source_url": "https://www.lepetitprince.com/en/",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000335",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Književnost i umetnost",
-    "difficulty": 2,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "Petar II Petrović Njegoš",
-      "source_name": "Encyclopaedia Britannica",
-      "source_url": "https://www.britannica.com/biography/Petar-II-Petrovic-Njegos"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Ko je napisao „Gorski vijenac“?",
-        "options": [
-          "Vuk Karadžić",
-          "Jovan Jovanović Zmaj",
-          "Petar II Petrović Njegoš",
-          "Branko Radičević"
-        ],
-        "answer_index": 2,
-        "extra": {
-          "explanation": "Petar II Petrović Njegoš"
-        }
-      }
-    ],
-    "source_name": "Encyclopaedia Britannica",
-    "source_url": "https://www.britannica.com/biography/Petar-II-Petrovic-Njegos",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000336",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Književnost i umetnost",
-    "difficulty": 3,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "Meša Selimović",
-      "source_name": "Encyclopaedia Britannica",
-      "source_url": "https://www.britannica.com/biography/Mesa-Selimovic"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Ko je napisao roman „Derviš i smrt“?",
-        "options": [
-          "Ivo Andrić",
-          "Borislav Pekić",
-          "Danilo Kiš",
-          "Meša Selimović"
-        ],
-        "answer_index": 3,
-        "extra": {
-          "explanation": "Meša Selimović"
-        }
-      }
-    ],
-    "source_name": "Encyclopaedia Britannica",
-    "source_url": "https://www.britannica.com/biography/Mesa-Selimovic",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000337",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Književnost i umetnost",
-    "difficulty": 1,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "Antonio Vivaldi",
-      "source_name": "Encyclopaedia Britannica",
-      "source_url": "https://www.britannica.com/topic/The-Four-Seasons-by-Vivaldi"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Ko je komponovao ciklus koncerata „Četiri godišnja doba“?",
-        "options": [
-          "Antonio Vivaldi",
-          "Johan Sebastijan Bah",
-          "Volfgang Amadeus Mocart",
-          "Ludvig van Betoven"
-        ],
-        "answer_index": 0,
-        "extra": {
-          "explanation": "Antonio Vivaldi"
-        }
-      }
-    ],
-    "source_name": "Encyclopaedia Britannica",
-    "source_url": "https://www.britannica.com/topic/The-Four-Seasons-by-Vivaldi",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000338",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Književnost i umetnost",
-    "difficulty": 2,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "Migel de Servantes",
-      "source_name": "Encyclopaedia Britannica",
-      "source_url": "https://www.britannica.com/topic/Don-Quixote-novel"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Ko je napisao roman „Don Kihot“?",
-        "options": [
-          "Lope de Vega",
-          "Migel de Servantes",
-          "Federiko Garsija Lorka",
-          "Gabrijel Garsija Markes"
-        ],
-        "answer_index": 1,
-        "extra": {
-          "explanation": "Migel de Servantes"
-        }
-      }
-    ],
-    "source_name": "Encyclopaedia Britannica",
-    "source_url": "https://www.britannica.com/topic/Don-Quixote-novel",
     "verified_at": "2026-12-23T00:00:00Z"
   },
   {
@@ -1139,12 +776,12 @@
         "locale": "sr",
         "prompt": "Koliko igrača jednog košarkaškog tima istovremeno igra na terenu?",
         "options": [
-          "5",
+          "7",
           "4",
           "6",
-          "7"
+          "5"
         ],
-        "answer_index": 0,
+        "answer_index": 3,
         "extra": {
           "explanation": "5"
         }
@@ -1152,72 +789,6 @@
     ],
     "source_name": "FIBA",
     "source_url": "https://www.fiba.basketball/documents",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000342",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Film, muzika i sport",
-    "difficulty": 3,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "Fredi Merkjuri",
-      "source_name": "Rock & Roll Hall of Fame",
-      "source_url": "https://www.rockhall.com/inductees/queen"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Ko je bio pevač i frontmen grupe Queen?",
-        "options": [
-          "Dejvid Bouvi",
-          "Fredi Merkjuri",
-          "Elton Džon",
-          "Mik Džeger"
-        ],
-        "answer_index": 1,
-        "extra": {
-          "explanation": "Fredi Merkjuri"
-        }
-      }
-    ],
-    "source_name": "Rock & Roll Hall of Fame",
-    "source_url": "https://www.rockhall.com/inductees/queen",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000343",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Film, muzika i sport",
-    "difficulty": 1,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "Šljaci",
-      "source_name": "Roland-Garros",
-      "source_url": "https://www.rolandgarros.com/en-us/"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Na kojoj podlozi se igra turnir Rolan Garos?",
-        "options": [
-          "Travi",
-          "Betonu",
-          "Šljaci",
-          "Tepihu"
-        ],
-        "answer_index": 2,
-        "extra": {
-          "explanation": "Šljaci"
-        }
-      }
-    ],
-    "source_name": "Roland-Garros",
-    "source_url": "https://www.rolandgarros.com/en-us/",
     "verified_at": "2026-12-23T00:00:00Z"
   },
   {
@@ -1238,12 +809,12 @@
         "locale": "sr",
         "prompt": "Kako se zove škola čarobnjaštva koju pohađa Hari Poter?",
         "options": [
-          "Bobatons",
+          "Hogvorts",
           "Durmstrang",
           "Ilvermorny",
-          "Hogvorts"
+          "Bobatons"
         ],
-        "answer_index": 3,
+        "answer_index": 0,
         "extra": {
           "explanation": "Hogvorts"
         }
@@ -1251,39 +822,6 @@
     ],
     "source_name": "Wizarding World",
     "source_url": "https://www.wizardingworld.com/",
-    "verified_at": "2026-12-23T00:00:00Z"
-  },
-  {
-    "id": "pyt-sr-000345",
-    "round_type": "pitanja",
-    "arena_scope": "global",
-    "category": "Film, muzika i sport",
-    "difficulty": 3,
-    "active": false,
-    "payload": {
-      "type": "multiple_choice",
-      "correct_answer": "5",
-      "source_name": "International Olympic Committee",
-      "source_url": "https://olympics.com/ioc/olympic-rings"
-    },
-    "translations": [
-      {
-        "locale": "sr",
-        "prompt": "Koliko prstenova ima olimpijski simbol?",
-        "options": [
-          "5",
-          "4",
-          "6",
-          "7"
-        ],
-        "answer_index": 0,
-        "extra": {
-          "explanation": "5"
-        }
-      }
-    ],
-    "source_name": "International Olympic Committee",
-    "source_url": "https://olympics.com/ioc/olympic-rings",
     "verified_at": "2026-12-23T00:00:00Z"
   },
   {
@@ -1403,12 +941,12 @@
         "locale": "sr",
         "prompt": "Koliko minuta traje jedna regularna četvrtina NBA utakmice?",
         "options": [
-          "10 minuta",
+          "12 minuta",
           "15 minuta",
           "8 minuta",
-          "12 minuta"
+          "10 minuta"
         ],
-        "answer_index": 3,
+        "answer_index": 0,
         "extra": {
           "explanation": "12 minuta"
         }
