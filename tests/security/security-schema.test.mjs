@@ -39,6 +39,9 @@ test("Pitanja has exactly six indexed question slots and ten-second server deadl
   assert.match(pitanja, /question_index between 0 and 5/i);
   assert.match(pitanja, /deadline_at = started_at \+ interval '10 seconds'/i);
   assert.match(pitanja, /deadline_at = v_now \+ interval '10 seconds'/i);
+  assert.match(pitanja, /function public\.start_pitanja_round/i);
+  assert.match(pitanja, /v_count <> 6 or v_valid <> 6/i);
+  assert.match(pitanja, /function public\.advance_pitanja_question/i);
 });
 
 test("a player can submit only one accepted answer per Pitanja question", () => {
