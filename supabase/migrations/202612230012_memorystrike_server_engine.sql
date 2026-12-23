@@ -114,9 +114,9 @@ declare
  v_now timestamptz:=clock_timestamp(); v_opponent uuid; v_score integer:=0; v_opponent_score integer:=0;
  v_has_answered boolean:=false; v_points integer:=0; v_new_score integer:=0; v_loops integer:=0;
 begin
- select * into m from public.matches where id=p_match_id and (player_a=p_player_id or player_b=p_player_id);
+ select * into m from public.matches where id=p_match_id and (player_a=p_player_id or player_b=p_player_id) for update;
  if not found then raise exception 'match_not_found'; end if;
- select * into r from public.match_rounds where id=p_round_id and match_id=p_match_id;
+ select * into r from public.match_rounds where id=p_round_id and match_id=p_match_id for update;
  if not found or r.round_type<>'memorystrike' then raise exception 'round_not_found'; end if;
  select * into s from public.memorystrike_player_states where round_id=p_round_id and player_id=p_player_id for update;
  if not found then raise exception 'memorystrike_not_started'; end if;
