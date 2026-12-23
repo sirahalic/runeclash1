@@ -11,3 +11,18 @@ verify_jwt = true
 
 [functions.slagalica]
 verify_jwt = true
+
+[functions.memorystrike]
+verify_jwt = true
+
+[functions.kombinacije]
+verify_jwt = true
+
+[functions.spojnice]
+verify_jwt = true
+
+[functions.asocijacije]
+verify_jwt = true
+
+[functions.tiebreak]
+verify_jwt = true
