@@ -39,3 +39,19 @@ Status je zasnovan na stvarnim rezultatima GitHub Actions i živog Supabase proj
 Infrastruktura, migracije, deployment funkcija, CI testovi i Android debug APK su uspešno provereni. RuneClash još NIJE spreman za javnu/produkcijsku partiju: nema aktivnog odobrenog sadržaja, svih šest readiness gate-ova je zatvoreno i nije odigran meč sa dva stvarna igrača. APK je debug build, ne potpisan release za Google Play.
 
 Sledeći obavezni koraci: urednički proveriti i uvesti sadržaj za svaku disciplinu, pripremiti validan rečnik Slagalice, potvrditi Auth podešavanja, proći readiness gate-ove, pa testirati kompletan meč i mrežne prekide na dva uređaja. Ne menjati `main`; rad ostaje na grani `security/phase-1-lockdown`.
+
+
+## Dodatna provera zaštite naloga (2026-12-23)
+
+| Provera | Rezultat |
+|---|---|
+| Tačan spisak Edge Functions | 10 funkcija, sve `ACTIVE`, `verify_jwt=true`: `matchmaking`, `friend-invites`, `get-match-state`, `submit-move`, `slagalica`, `memorystrike`, `kombinacije`, `spojnice`, `asocijacije`, `tiebreak`. |
+| Direktno čitanje odgovora iz baze | BLOKIRANO: `authenticated` nema SELECT nad `tasks` i `task_translations`. |
+| Direktna izmena meča i rezultata | BLOKIRANO: nema UPDATE nad `matches`, `match_rounds`, `match_round_player_scores`; nema INSERT u `match_moves`. |
+| Izmena rejtinga igrača | PRONAĐEN PROPUST I POPRAVLJEN: migracija `202612230035_player_update_column_lockdown.sql` ukida UPDATE nad `players.rating`; ostavlja samo `nickname`, `country_code`, `locale`. Ponovni SQL upit potvrđuje da je `can_change_rating=false`. |
+| Ponovna provera pristupa | Prošlo: `can_read_tasks=false`, `can_read_translations=false`, `can_change_match=false`, `can_change_rounds=false`, `can_insert_moves=false`, `can_change_scores=false`. |
+| GitHub Security tests nakon popravke | Run `51231495209`: SUCCESS. |
+| GitHub Quality gates nakon popravke | Run `51231495220`: SUCCESS. |
+| GitHub Android APK nakon popravke | Run `51231495199`: build pokrenut; konačni rezultat i artefakt proveriti u Actions. |
+| Dva odvojena igrača / kod sobe / kompletan meč | NIJE TESTIRANO: nema Auth korisnika ni mečeva u projektu; svih šest disciplina je `ready=false`, jer nema aktivnog odobrenog sadržaja. Bez dva stvarna Auth naloga nije moguće pošteno potvrditi kompletan meč. |
+
