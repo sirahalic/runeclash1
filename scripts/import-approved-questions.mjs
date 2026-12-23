@@ -11,9 +11,10 @@ if (files.length !== 1) {
 }
 const batch = JSON.parse(await readFile(files[0], 'utf8'));
 if (!Array.isArray(batch) || batch.length === 0 || batch.length > 500) throw new Error('Batch mora biti JSON niz od 1 do 500 pitanja.');
-const normalize = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase('sr').replace(/\\s+/g, ' ').trim();
+const normalize = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase('sr').replace(/\s+/g, ' ').trim();
 const canonical = value => Array.isArray(value) ? '[' + value.map(canonical).join(',') + ']' :
-  value && typeof value === 'object' ? '{' + Object.keys(value).sort().map(k => JSON.stringify(k) + ':' + canonical(value[k])).join(',') + '}' : JSON.stringify(value);
+  value && typeof value === 'object' ? '{' + Object.keys(value).sort().map(k => JSON.stringify(k) + ':' + canonical(value[k])).join(',') + '}' :
+  JSON.stringify(value);
 const ids = new Set(), prompts = new Set(), hashes = new Set();
 for (const [index, task] of batch.entries()) {
   const at = 'Pitanje #' + (index + 1) + ' (' + (task?.id ?? 'bez ID-ja') + ')';
@@ -21,7 +22,7 @@ for (const [index, task] of batch.entries()) {
   if (ids.has(task.id)) throw new Error(at + ': dupliran ID.'); ids.add(task.id);
   if (task.round_type !== 'pitanja' || task.arena_scope !== 'global' || task.active !== false) throw new Error(at + ': pitanje mora biti globalno i neaktivno.');
   if (!Number.isInteger(task.difficulty) || task.difficulty < 1 || task.difficulty > 5) throw new Error(at + ': težina mora biti 1–5.');
-  if (!task.source_name || !/^https:\\/\\//.test(task.source_url ?? '') || !task.verified_at || Number.isNaN(Date.parse(task.verified_at))) throw new Error(at + ': nedostaje izvor ili datum provere.');
+  if (!task.source_name || !/^https:\/\//.test(task.source_url ?? '') || !task.verified_at || Number.isNaN(Date.parse(task.verified_at))) throw new Error(at + ': nedostaje izvor ili datum provere.');
   if (!task.payload || typeof task.payload !== 'object' || typeof task.payload.correct_answer !== 'string') throw new Error(at + ': nedostaje tačan odgovor.');
   task.payload.type = 'multiple_choice';
   const sr = task.translations?.find(x => x.locale === 'sr');
@@ -38,7 +39,7 @@ for (const [index, task] of batch.entries()) {
 console.log(JSON.stringify({mode:apply?'APPLY':'DRY RUN',questions:batch.length,uniqueIds:ids.size,uniquePrompts:prompts.size,uniqueHashes:hashes.size,allInactive:batch.every(x=>x.active===false),note:'RPC izvršava ceo batch u jednoj DB transakciji.'},null,2));
 if (!apply) { console.log('Dry-run: baza nije menjana. Dodaj --apply za stvarni uvoz.'); process.exit(0); }
 
-const url = process.env.SUPABASE_URL?.replace(/\\/$/, '');
+const url = process.env.SUPABASE_URL?.replace(/\/$/, '');
 const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
 if (!url || !key) throw new Error('Za --apply su obavezni SUPABASE_URL i SUPABASE_SERVICE_ROLE_KEY.');
 const response = await fetch(url + '/rest/v1/rpc/import_approved_quiz_batch', {
