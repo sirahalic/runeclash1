@@ -23,5 +23,6 @@ test("paired lobby preserves all six rounds and does not claim the game has star
   for (const discipline of ["Slagalica", "MemoryStrike", "Kombinacije", "Spojnice", "Pitanja", "Asocijacije"]) {
     assert.ok(source.includes(discipline));
   }
-  assert.ok(source.includes("neće početi dok svih šest disciplina ne bude spremno"));
+  assert.ok(source.includes("Provera se automatski ponavlja"));
+  assert.ok(source.includes("mountForMatch"));
 });
