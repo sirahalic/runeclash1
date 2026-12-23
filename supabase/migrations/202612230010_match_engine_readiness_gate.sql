@@ -68,7 +68,7 @@ begin
   end loop;
  end if;
  return new;
-end $;
+end $$;
 drop trigger if exists round_engine_readiness_auto_activate on public.round_engine_registry;
 create trigger round_engine_readiness_auto_activate
 after insert or update of ready on public.round_engine_registry
