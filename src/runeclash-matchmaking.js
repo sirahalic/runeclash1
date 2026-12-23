@@ -11,6 +11,7 @@ let busy = false;
 let mounted = false;
 let renderView = null;
 let arenaScope = "global";
+let activeMatch = false;
 
 function stopPolling() {
   if (pollHandle) clearInterval(pollHandle);
@@ -48,6 +49,7 @@ function waitingScreen(note = "Tražimo igrača sličnog rejtinga. Možeš bezbe
 }
 function pairedScreen(data) {
   const isActive = data.matchStatus === "active";
+  activeMatch = isActive;
   if (isActive) stopPolling();
   const opponent = data.opponentNickname || "Pronađen protivnik";
   view("🤝 Protivnik pronađen!", "Meč je napravljen na Supabase serveru.", `
@@ -123,6 +125,7 @@ export const RuneClashMatchmaking = {
     stopPolling();
     renderView = options.render;
     mounted = true;
+    activeMatch = false;
     busy = false;
     arenaScope = "global";
     view("⚔️ Online duel", "Automatsko pronalaženje stvarnog protivnika.", `
@@ -145,7 +148,7 @@ export const RuneClashMatchmaking = {
         await ensureSession();
         waitingScreen();
         await poll();
-        if (mounted) pollHandle = setInterval(() => { void poll(); }, 3000);
+        if (mounted && !activeMatch) pollHandle = setInterval(() => { void poll(); }, 3000);
       } catch (error) {
         waitingScreen(error.message || "Prijava nije uspela.");
         const cancel = document.querySelector("#cancelMatchmaking");
