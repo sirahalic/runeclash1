@@ -7,6 +7,9 @@ create table if not exists public.slagalica_lexicon (
   source_license text not null,
   source_url text,
   approved boolean not null default false,
+  is_base_form boolean not null default false,
+  is_proper boolean not null default false,
+  is_abbreviation boolean not null default false,
   reviewed_at timestamptz,
   check (word = upper(word)),
   check (word !~ '[^A-ZČĆŠĐŽ]')
@@ -34,7 +37,7 @@ begin
  select * into r from public.match_rounds where id=p_round_id and match_id=p_match_id for update;
  if not found or r.round_type<>'slagalica' or r.status<>'active' then raise exception 'round_not_active'; end if;
  if r.server_state<>'{}'::jsonb then raise exception 'round_already_started'; end if;
- select word into source from public.slagalica_lexicon where approved and token_count between 7 and 12 order by random() limit 1;
+ select word into source from public.slagalica_lexicon where approved and is_base_form and not is_proper and not is_abbreviation and token_count between 7 and 12 order by random() limit 1;
  if source is null then raise exception 'slagalica_dictionary_unavailable'; end if;
  tokens:=public.slagalica_tokens(source);
  if cardinality(tokens)<7 or cardinality(tokens)>12 then raise exception 'invalid_source_word'; end if;
@@ -72,7 +75,7 @@ begin
  if cardinality(tiles)<>12 then raise exception 'slagalica_board_unavailable'; end if;
  select string_agg(tiles[x+1],'' order by ord) into answer from unnest(p_tile_indices) with ordinality as picked(x,ord);
  if cardinality(public.slagalica_tokens(answer))<>cardinality(p_tile_indices) then raise exception 'invalid_tile_sequence'; end if;
- if exists(select 1 from public.slagalica_lexicon where word=answer and approved and token_count=cardinality(public.slagalica_tokens(word))) then score_value:=least(60,cardinality(p_tile_indices)*5); else score_value:=0; end if;
+ if exists(select 1 from public.slagalica_lexicon where word=answer and approved and is_base_form and not is_proper and not is_abbreviation and token_count=cardinality(public.slagalica_tokens(word))) then score_value:=least(60,cardinality(p_tile_indices)*5); else score_value:=0; end if;
  insert into public.match_moves(round_id,player_id,idempotency_key,move_type,submitted_move,evaluation,awarded_points,accepted,received_at)
  values(p_round_id,p_player_id,p_idempotency_key,'slagalica_answer',jsonb_build_object('tileIndices',p_tile_indices),
  jsonb_build_object('word',answer,'valid',score_value>0,'scoreAfter',score_value),score_value,true,now_at) returning id into move_id;
@@ -105,7 +108,7 @@ begin
  into my_score,other_score;
  if r.status='finished' then
    select coalesce(jsonb_agg(jsonb_build_object('word',word,'letters',token_count) order by token_count desc,word),'[]'::jsonb)
-   into best from (select word,cardinality(public.slagalica_tokens(word)) as token_count from public.slagalica_lexicon where approved
+   into best from (select word,cardinality(public.slagalica_tokens(word)) as token_count from public.slagalica_lexicon where approved and is_base_form and not is_proper and not is_abbreviation
    and cardinality(public.slagalica_tokens(word))=public.slagalica_lexicon.token_count
    and not exists(select 1 from (select tok,count(*) n from unnest(public.slagalica_tokens(word)) tok group by tok) need
    where need.n>(select count(*) from jsonb_array_elements_text(r.server_state->'tiles') t where t.value=need.tok))
