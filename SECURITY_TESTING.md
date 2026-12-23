@@ -1,59 +1,76 @@
-# RuneClash security tests
+# RuneClash security and server-engine tests
 
 ## Local run
 
 ```sh
 npm run test:security
+npm run build
 ```
 
-The schema guard tests always run. Supabase integration tests are skipped unless all
-required environment variables are present.
+Schema and contract tests run locally. Supabase integration tests are skipped unless
+all required environment variables are configured.
 
 ## Supabase integration environment
 
-Use a **dedicated test Supabase project**, never production. Seed one active test match
-and one active round with a unique canonical answer. Create two authenticated test
-users: one participant and one non-participant. Supply:
+Use a **dedicated test Supabase project**, never production. Seed one active test match,
+one active Pitanja round, six active reviewed question slots, and an active first
+question with a unique canonical answer. Create two authenticated test users: one
+participant and one non-participant. Supply:
 
 - `SUPABASE_URL`: test project URL
 - `SUPABASE_ANON_KEY`: test project's publishable/anon key
 - `RC_TEST_PLAYER_A_JWT`: access token for a match participant
 - `RC_TEST_OUTSIDER_JWT`: access token for a user not in the match
 - `RC_TEST_MATCH_ID`: seeded match UUID
-- `RC_TEST_ROUND_ID`: seeded active round UUID
-- `RC_TEST_SECRET_ANSWER`: unique canonical answer used by the seeded round
+- `RC_TEST_ROUND_ID`: seeded active Pitanja round UUID
+- `RC_TEST_QUESTION_ID`: seeded active question UUID
+- `RC_TEST_SECRET_ANSWER`: unique canonical answer used by the seeded question
 
-## Implemented endpoint
+## Pitanja server engine
 
-`POST /functions/v1/get-match-state` authenticates the bearer token, checks match
-membership, and returns a limited match/round view. For the active task it selects
-only `prompt` and `options`; it does not select the answer index, task payload,
-translation extras, or server-side round state.
+Migration `202612230006_pitanja_server_engine.sql` adds six server-only question slots,
+a 10-second deadline per question, one accepted answer per player/question, and
+per-player round scores. The privileged SQL function calculates the +7 correct-answer
+score, 0–3 speed bonus, −3 incorrect-answer penalty, and round floor of zero. Only
+the server-computed score delta updates the match score.
 
-Deploy it only after applying the security migrations to a dedicated test project:
+The Edge Functions are:
+
+- `POST /functions/v1/get-match-state`: authenticates the caller, checks match
+  membership, advances an expired/completed Pitanja question, and returns only the
+  current prompt/options and deadline. It never selects or returns `answer_index`.
+- `POST /functions/v1/submit-move`: authenticates the caller, rejects extra/client
+  score fields, and delegates answer validation, idempotency, deadline enforcement,
+  and scoring to the privileged SQL function.
+
+Deploy only to a dedicated test project after applying migrations 003–006 in order:
 
 ```sh
+supabase db push
 supabase functions deploy get-match-state
+supabase functions deploy submit-move
 ```
 
-The service role key must exist only in the Supabase Edge Function environment.
-Never add it to the app, GitHub source, test secrets, or client configuration.
+The Supabase service-role key must exist only in the Edge Function environment.
+Never add it to the app, GitHub source, or client configuration.
 
-## Pending move endpoint
+## Integration test behavior
 
-The integration tests also specify the contract for:
+The integration suite checks:
+- same idempotency key returns the original move receipt and does not score twice;
+- client-supplied score fields are rejected;
+- match state does not disclose canonical answers or server-only fields;
+- non-participants cannot read a match;
+- unauthenticated callers cannot read match state.
 
-- `POST /functions/v1/submit-move`
-
-That endpoint is intentionally not implemented yet. `RULES.md` still marks the
-complete game rules as awaiting final approval. Implementing scoring, accepted-move
-semantics, and duplicate handling before that approval would risk silently changing
-gameplay. The duplicate-move and forged-score tests will become executable once the
-approved scoring contract and endpoint are in place.
+The test suite requires an active question that has not already been answered by the
+participant. Use a fresh seeded match/round/question for every integration run.
 
 ## Current verification status
 
-The new function and tests have been committed to the security branch and read back
-from GitHub. They have **not** been deployed to Supabase or executed against a live
-test database. Until the Edge Function is deployed and the integration secrets are
-configured, the live authorization and solution-leak checks remain unverified.
+The migration and Edge Functions have been committed to
+`security/phase-1-lockdown` and read back from GitHub. They have **not** been applied
+to Supabase or deployed, and no live database integration test has been run. GitHub
+Actions verifies the repository build and static security/schema tests only; it does
+not prove that the remote SQL migration or Edge Functions work in a live Supabase
+project. The next deployment gate is a dedicated test project and a fresh seeded match.
