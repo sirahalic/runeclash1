@@ -20,9 +20,9 @@ grant select on table public.matches, public.match_events to authenticated;
 -- No client INSERT/UPDATE/DELETE on match state or match events.
 -- Edge Functions must perform all authoritative game mutations.
 
--- Until private channel authorization is implemented and tested, do not broadcast
--- match rows or event rows through the shared Postgres Changes publication.
-alter publication supabase_realtime drop table if exists public.matches;
-alter publication supabase_realtime drop table if exists public.match_events;
+-- Both tables are added by the initial schema. PostgreSQL does not support
+-- IF EXISTS for ALTER PUBLICATION ... DROP TABLE, so drop them explicitly.
+alter publication supabase_realtime drop table public.matches;
+alter publication supabase_realtime drop table public.match_events;
 
 commit;
