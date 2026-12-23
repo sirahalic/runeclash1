@@ -24,6 +24,7 @@ function stopDiscipline() {
   window.RuneClashKombinacije?.stop?.();
   window.RuneClashSpojnice?.stop?.();
   window.RuneClashAsocijacije?.stop?.();
+  window.RuneClashTiebreak?.stop?.();
 }
 function stopPolling() {
   if (queuePollHandle) clearInterval(queuePollHandle);
@@ -120,12 +121,29 @@ function mountRound(data) {
     showWaitingForEngine({ ...data, roundIndex: data.roundIndex });
   }
 }
+function mountTieBreak(data) {
+  const key = "tie_break:" + data.questionIndex;
+  if (mountedRoundKey === key) return;
+  stopDiscipline();
+  mountedRoundKey = key;
+  window.RuneClashTiebreak?.mountForMatch?.({
+    matchId: activeMatchId,
+    render: view,
+    onFinish: () => { mountedRoundKey = ""; void syncMatchState(); }
+  });
+}
 async function syncMatchState() {
   if (!mounted || !activeMatch || !activeMatchId || stateBusy) return;
   stateBusy = true;
   try {
     const state = await request("state", { matchId: activeMatchId });
-    if (state.status === "active" && state.currentRoundId && state.currentRoundType) {
+    if (state.status === "tie_break") {
+      mountTieBreak(state);
+    } else if (state.status === "waiting_for_tiebreak_content") {
+      mountedRoundKey = "";
+      stopDiscipline();
+      view("Nerešen rezultat", "Za taj-brejk nisu dostupna aktivna dodatna pitanja.", '<p class="tiny muted">Meč je sačuvan. Potrebno je odobriti dodatna pitanja u bazi.</p>');
+    } else if (state.status === "active" && state.currentRoundId && state.currentRoundType) {
       mountRound(state);
     } else if (state.status === "reconnect_grace") {
       view("Veza je prekinuta", "Meč je pauziran samo za povratak igrača; serverski sat runde se ne zaustavlja.", `
@@ -147,6 +165,7 @@ async function syncMatchState() {
       view("🏆 Partija završena", state.finishReason === "disconnect_timeout" ? "Meč je odlučen jer se protivnik nije vratio u roku od 30 sekundi." : "Svih šest disciplina je obrađeno.", `
         <div class="panel hero"><h2>Konačan rezultat</h2>
           <pre class="tiny">${escapeHtml(JSON.stringify(state.scores || {}, null, 2))}</pre>
+          <p class="tiny muted">${state.finishReason === "tiebreak" ? "Pobednik odlučen dodatnim pitanjem." : state.winnerId ? "Pobednik: " + escapeHtml(state.winnerId) : ""}</p>
           <button id="matchFinishedHome" class="primary wide">Nazad u meni</button>
         </div>`);
       document.querySelector("#matchFinishedHome")?.addEventListener("click", () => window.dispatchEvent(new CustomEvent("runeclash:matchmaking-home")));
