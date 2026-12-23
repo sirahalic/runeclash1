@@ -74,3 +74,24 @@ to Supabase or deployed, and no live database integration test has been run. Git
 Actions verifies the repository build and static security/schema tests only; it does
 not prove that the remote SQL migration or Edge Functions work in a live Supabase
 project. The next deployment gate is a dedicated test project and a fresh seeded match.
+
+
+## Pitanja — povezivanje ekrana sa Supabase klijentom
+
+Frontend koristi `@supabase/supabase-js` i fajl `src/runeclash-online.js`.
+Pre pokretanja kopirati `.env.example` u `.env.local` i popuniti:
+- `VITE_SUPABASE_URL`
+- `VITE_SUPABASE_ANON_KEY` (publishable/anon ključ; nikada service-role ključ)
+
+U Supabase Dashboard-u uključiti **Authentication → Providers → Anonymous sign-ins**.
+Na test projektu primeniti migracije redom 003, 004, 005 i 006, pa deploy-ovati Edge Functions
+`get-match-state` i `submit-move`. Service-role ključ ostaje isključivo u Supabase Edge Function secrets.
+
+Ekran Pitanja trenutno prihvata UUID već kreiranog aktivnog meča. Potrebno je da meč već ima
+aktivnu rundu tipa `pitanja` i šest unapred upisanih pitanja, a da je pozvana funkcija
+`start_pitanja_round`. Automatsko kreiranje meča, matchmaking i priprema šest slotova još nisu
+implementirani. Bez tih koraka ekran ne može sam da napravi online duel.
+
+Klijent prikazuje odbrojavanje iz serverskog `deadlineAt`, zaključava sve odgovore odmah po
+slanju ili kada server označi da je pokušaj iskorišćen, i periodično osvežava stanje.
+Rezultat prikazuje iz serverske tabele `match_round_player_scores`; klijent ne šalje bodove.
