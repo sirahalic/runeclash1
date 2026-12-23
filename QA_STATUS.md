@@ -29,7 +29,7 @@ Status is based on repository inspection and GitHub Actions only. A passing stat
 
 ## Automatizovane provere
 
-- GitHub Actions `Security tests` i `Validate content bank` prošli su na commit-u `5405020`.
+- GitHub Actions `Security tests` i `Validate content bank` prošli su na commit-u `51677b4` (Security tests: SUCCESS; APK workflow je u toku).
 - Poslednji CI za commit `51677b4` pokrenut je; konačan rezultat proveriti u Actions tabu.
 - Android APK build je zaseban workflow i mora imati status SUCCESS i artefakt `runeclash-debug-apk`.
 - SQL migracije nisu izvršene na Supabase projektu u ovoj proveri.
