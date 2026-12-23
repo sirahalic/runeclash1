@@ -10,7 +10,6 @@ const reply = (status: number, body: Record<string, unknown>) =>
   new Response(JSON.stringify(body), { status, headers: cors });
 const text = (value: unknown, max = 2000) =>
   typeof value === "string" ? value.trim().slice(0, max) : "";
-const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
 Deno.serve(async (req: Request) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
@@ -45,7 +44,7 @@ Deno.serve(async (req: Request) => {
   const admin = createClient(url, service, { auth: { persistSession: false, autoRefreshToken: false } });
 
   if (body.action === "report") {
-    if (typeof body.taskId !== "string" || !uuid.test(body.taskId) ||
+    if (typeof body.taskId !== "string" || !body.taskId.trim() || body.taskId.length > 128 ||
         typeof body.reportText !== "string" ||
         body.reportText.trim().length < 5 || body.reportText.trim().length > 2000) {
       return reply(400, { error: "invalid_report" });
@@ -74,7 +73,7 @@ Deno.serve(async (req: Request) => {
   }
 
   if (body.action === "review") {
-    if (typeof body.taskId !== "string" || !uuid.test(body.taskId) ||
+    if (typeof body.taskId !== "string" || !body.taskId.trim() || body.taskId.length > 128 ||
         !["odobreno", "odbijeno", "provereno"].includes(String(body.status))) {
       return reply(400, { error: "invalid_review" });
     }
