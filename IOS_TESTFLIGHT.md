@@ -15,8 +15,6 @@ RuneClash koristi Capacitor i već ima iOS paket `@capacitor/ios` i Bundle ID `c
 | `IOS_TEAM_ID` | Apple Developer Team ID |
 | `IOS_CERTIFICATE_P12_BASE64` | Base64 sadržaj .p12 sertifikata |
 | `IOS_CERTIFICATE_PASSWORD` | Lozinka .p12 sertifikata |
-| `IOS_PROVISIONING_PROFILE_BASE64` | Base64 sadržaj App Store provisioning profila |
-| `IOS_PROVISIONING_PROFILE_NAME` | Ime provisioning profila |
 | `APP_STORE_CONNECT_API_KEY_ID` | Key ID |
 | `APP_STORE_CONNECT_ISSUER_ID` | Issuer ID |
 | `APP_STORE_CONNECT_API_PRIVATE_KEY` | Ceo sadržaj .p8 privatnog ključa |
