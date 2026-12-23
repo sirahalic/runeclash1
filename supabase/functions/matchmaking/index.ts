@@ -55,12 +55,18 @@ Deno.serve(async (request: Request) => {
         p_player_id: authData.user.id,
         p_arena_scope: body.arenaScope
       })
-    : await admin.rpc("leave_matchmaking_queue", {
-        p_player_id: authData.user.id
-      });
+    : action === "leave"
+      ? await admin.rpc("leave_matchmaking_queue", {
+          p_player_id: authData.user.id
+        })
+      : await admin.rpc("advance_match_round", {
+          p_match_id: body.matchId,
+          p_player_id: authData.user.id
+        });
 
   if (rpc.error) {
     const message = rpc.error.message ?? "";
+    if (message.includes("match_not_found")) return json(404, { error: "match_not_found" });
     if (message.includes("player_profile_missing")) return json(409, { error: "player_profile_missing" });
     if (message.includes("country_required_for_local_queue")) return json(409, { error: "country_required_for_local_queue" });
     if (message.includes("invalid_arena_scope")) return json(400, { error: "invalid_arena_scope" });
