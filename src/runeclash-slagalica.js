@@ -2,8 +2,8 @@ import { createClient } from "@supabase/supabase-js";
 const url=import.meta.env.VITE_SUPABASE_URL,key=import.meta.env.VITE_SUPABASE_ANON_KEY;
 const supabase=url&&key?createClient(url,key,{auth:{persistSession:true,autoRefreshToken:true}}):null;
 const $=s=>document.querySelector(s),escapeHtml=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let matchId="",roundId="",timer=null,locked=false,tiles=[],picked=[],lastStatus=null,lastAnswered=null;
-function stop(){if(timer)clearInterval(timer);timer=null}
+let matchId="",roundId="",clockTimer=null,pollTimer=null,locked=false,tiles=[],picked=[],lastStatus=null,lastAnswered=null;
+function stop(){if(clockTimer)clearInterval(clockTimer);if(pollTimer)clearInterval(pollTimer);clockTimer=null;pollTimer=null}
 function render(title,desc,body){if(window.RuneClashSlagalicaRender)window.RuneClashSlagalicaRender(title,desc,body);else $("#app").innerHTML='<section class="panel"><h2>'+title+'</h2><p>'+desc+'</p>'+body+'</section>'}
 async function ensureSession(){if(!supabase)throw Error("Nedostaje Supabase konfiguracija.");let {data,error}=await supabase.auth.getSession();if(error)throw error;if(!data.session){({data,error}=await supabase.auth.signInAnonymously());if(error)throw error}if(!data.session?.user)throw Error("Nije dostupna korisnička sesija.")}
 async function request(action,extra={}){const {data,error}=await supabase.functions.invoke("slagalica",{body:{action,matchId,roundId,...extra}});if(error)throw error;if(data?.error)throw Error(data.error);return data}
@@ -24,7 +24,7 @@ function show(data){
  $("#slagalicaUndo")?.addEventListener("click",()=>{if(!locked){picked.pop();paintWord()}});
  $("#slagalicaSubmit")?.addEventListener("click",submitAnswer);
  const tick=()=>{const left=Math.max(0,(deadline-Date.now())/1000),clock=$("#slagalicaClock");if(clock)clock.textContent=left.toFixed(1)+" s";if(left<=0){locked=true;document.querySelectorAll("[data-tile],#slagalicaSubmit,#slagalicaUndo").forEach(b=>b.disabled=true);const s=$("#slagalicaStatus");if(s)s.textContent="Vreme je isteklo. Čekam konačno stanje servera."}};
- paintWord();tick();stop();if(!locked)timer=setInterval(tick,100);
+ paintWord();tick();if(clockTimer)clearInterval(clockTimer);clockTimer=null;if(!locked)clockTimer=setInterval(tick,100);
 }
 async function submitAnswer(){if(locked||!picked.length)return;locked=true;document.querySelectorAll("[data-tile],#slagalicaSubmit,#slagalicaUndo").forEach(b=>b.disabled=true);const status=$("#slagalicaStatus");if(status)status.textContent="Šaljem odgovor serveru…";stop();try{const result=await request("submit",{tileIndices:picked,idempotencyKey:crypto.randomUUID()});if(status)status.textContent=(result.valid?"Ispravna reč! ":"Reč nije u odobrenom rečniku. ")+(result.awardedPoints>=0?"+":"")+result.awardedPoints+" poena. Odgovor je zaključan.";await refresh()}catch(e){if(status)status.textContent="Predaja nije potvrđena: "+(e.message||"greška servera")}}
 async function refresh(){const data=await request("state");const changed=lastStatus===null||data.roundStatus!==lastStatus||Boolean(data.hasAnswered)!==lastAnswered;if(changed)show(data);else{const mine=$("#slagalicaMyScore"),opponent=$("#slagalicaOpponentScore");if(mine)mine.textContent=String(data.scores?.you??0);if(opponent)opponent.textContent=String(data.scores?.opponent??0)}if(data.roundStatus==="finished")stop()}
@@ -35,7 +35,7 @@ async function connectMatch(options={}) {
  const state=await request("state");
  if(state.roundStatus==="active"&&!state.tiles) await request("start");
  await refresh();
- if(lastStatus==="active"&&!lastAnswered) timer=setInterval(()=>refresh().catch(()=>{}),1000);
+ if(lastStatus==="active") pollTimer=setInterval(()=>refresh().catch(()=>{}),1000);
 }
 export const RuneClashSlagalica={
  async mountForMatch(options={}) { try { await connectMatch(options); } catch(e) { render("Slagalica nije dostupna",e.message||"Greška povezivanja",'<button id="slagalicaBack">Nazad u meni</button>'); $("#slagalicaBack")?.addEventListener("click",()=>window.dispatchEvent(new CustomEvent("runeclash:matchmaking-home"))); } },
