@@ -5,3 +5,6 @@ verify_jwt = true
 
 [functions.submit-move]
 verify_jwt = true
+
+[functions.matchmaking]
+verify_jwt = true
