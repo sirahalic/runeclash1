@@ -1458,8 +1458,8 @@
         },
         {
           "id": "p4",
-          "left": "jezik",
-          "right": "ukus"
+          "left": "koža",
+          "right": "dodir"
         }
       ],
       "pair_count": 4,
@@ -1723,7 +1723,7 @@
           "Atlantski",
           "Indijski",
           "Arktički",
-          "Tihi"
+          "Tihi okean"
         ],
         "answer_index": 3,
         "extra": {
