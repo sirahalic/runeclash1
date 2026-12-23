@@ -23,3 +23,10 @@ test("legacy local 11-question quiz is replaced with online client", () => {
   assert.match(html, /RuneClashOnline\.mount/);
   assert.doesNotMatch(html, /11 pitanja završeno/);
 });
+
+
+test("Pitanja shows server-confirmed answer feedback and refreshes answer locks", () => {
+  assert.match(client, /button\.classList\.add\(data\?\.correct \? "correct" : "wrong"\)/);
+  assert.match(client, /setAnswerControlsLocked\(task\.hasAnswered \|\| expired \|\| busy\)/);
+  assert.match(client, /roundScores/);
+});
