@@ -6,6 +6,8 @@ create table if not exists public.spojnice_player_states (
   player_id uuid not null references public.players(id) on delete cascade,
   used_left smallint[] not null default '{}',
   matched_right smallint[] not null default '{}',
+  left_order smallint[] not null,
+  right_order smallint[] not null,
   score integer not null default 0 check (score between 0 and 48),
   status text not null default 'active' check (status in ('active','finished')),
   last_result jsonb,
@@ -51,8 +53,11 @@ begin
  update public.match_rounds set task_id=t.id,
   server_state=jsonb_build_object('pairs',v_pairs,'prompt',v_prompt,'pairCount',8),
   deadline_at=v_now+interval '50 seconds' where id=p_round_id;
- insert into public.spojnice_player_states(round_id,player_id)
- values(p_round_id,m.player_a),(p_round_id,m.player_b);
+ insert into public.spojnice_player_states(round_id,player_id,left_order,right_order)
+ select p_round_id,pid,
+  array(select i::smallint from generate_series(0,7) i order by random()),
+  array(select i::smallint from generate_series(0,7) i order by random())
+ from unnest(array[m.player_a,m.player_b]) as players(pid);
  return jsonb_build_object('started',true,'deadlineAt',v_now+interval '50 seconds');
 end $$;
 
@@ -72,10 +77,10 @@ begin
   update public.spojnice_player_states set status='finished',updated_at=v_now where round_id=p_round_id and status='active';
   update public.match_rounds set status='finished',finished_at=v_now where id=p_round_id;
  end if;
- v_left:=(select jsonb_agg(jsonb_build_object('index',n-1,'label',r.server_state->'pairs'->(n-1)->>'left') order by md5(p_player_id::text||':'||n::text))
-   from generate_series(1,8) n where not ((n-1)=any(s.used_left)));
- v_right:=(select jsonb_agg(jsonb_build_object('index',n-1,'label',r.server_state->'pairs'->(n-1)->>'right') order by md5(p_round_id::text||':'||p_player_id::text||':r:'||n::text))
-   from generate_series(1,8) n where not ((n-1)=any(s.matched_right)));
+ v_left:=(select jsonb_agg(jsonb_build_object('index',n-1,'label',r.server_state->'pairs'->s.left_order[n]->>'left') order by n)
+   from generate_series(1,8) n where not (s.left_order[n]=any(s.used_left)));
+ v_right:=(select jsonb_agg(jsonb_build_object('index',n-1,'label',r.server_state->'pairs'->s.right_order[n]->>'right') order by n)
+   from generate_series(1,8) n where not (s.right_order[n]=any(s.matched_right)));
  v_opponent:=case when m.player_a=p_player_id then m.player_b else m.player_a end;
  select * into v_other from public.spojnice_player_states where round_id=p_round_id and player_id=v_opponent;
  select * into s from public.spojnice_player_states where round_id=p_round_id and player_id=p_player_id;
@@ -93,7 +98,7 @@ create or replace function public.spojnice_submit_pair(
 ) returns jsonb language plpgsql security definer set search_path=public,pg_temp as $$
 declare m public.matches%rowtype; r public.match_rounds%rowtype; s public.spojnice_player_states%rowtype;
  v_existing public.match_moves%rowtype; v_pairs jsonb; v_correct boolean; v_award integer:=0;
- v_now timestamptz:=clock_timestamp(); v_result jsonb; v_new_used smallint[];
+ v_now timestamptz:=clock_timestamp(); v_result jsonb; v_new_used smallint[]; v_left_actual smallint; v_right_actual smallint;
 begin
  if p_left_index not between 0 and 7 or p_right_index not between 0 and 7 then raise exception 'invalid_pair_index'; end if;
  select * into m from public.matches where id=p_match_id and (player_a=p_player_id or player_b=p_player_id) for update;
@@ -106,18 +111,20 @@ begin
  if not found then raise exception 'spojnice_not_started'; end if;
  if s.status<>'active' then raise exception 'attempts_locked'; end if;
  if v_now>=r.deadline_at then raise exception 'deadline_passed'; end if;
- if p_left_index=any(s.used_left) then raise exception 'left_item_already_used'; end if;
- if p_right_index=any(s.matched_right) then raise exception 'right_item_already_matched'; end if;
+ v_left_actual:=s.left_order[p_left_index+1];
+ v_right_actual:=s.right_order[p_right_index+1];
+ if v_left_actual=any(s.used_left) then raise exception 'left_item_already_used'; end if;
+ if v_right_actual=any(s.matched_right) then raise exception 'right_item_already_matched'; end if;
  v_pairs:=r.server_state->'pairs';
- v_correct:=p_left_index=p_right_index;
+ v_correct:=v_left_actual=v_right_actual;
  if v_correct then v_award:=6; end if;
- v_new_used:=array_append(s.used_left,p_left_index);
+ v_new_used:=array_append(s.used_left,v_left_actual);
  update public.spojnice_player_states set
   used_left=v_new_used,
-  matched_right=case when v_correct then array_append(matched_right,p_right_index) else matched_right end,
+  matched_right=case when v_correct then array_append(matched_right,v_right_actual) else matched_right end,
   score=score+v_award,
-  status=case when cardinality(v_new_used)>=8 or cardinality(case when v_correct then array_append(s.matched_right,p_right_index) else s.matched_right end)>=8 then 'finished' else 'active' end,
-  last_result=jsonb_build_object('correct',v_correct,'leftIndex',p_left_index,'rightIndex',p_right_index,'awardedPoints',v_award),
+  status=case when cardinality(v_new_used)>=8 or cardinality(case when v_correct then array_append(s.matched_right,v_right_actual) else s.matched_right end)>=8 then 'finished' else 'active' end,
+  last_result=jsonb_build_object('correct',v_correct,'awardedPoints',v_award),
   updated_at=v_now
  where round_id=p_round_id and player_id=p_player_id;
  insert into public.match_moves(round_id,player_id,idempotency_key,move_type,submitted_move,evaluation,awarded_points,accepted,received_at)
