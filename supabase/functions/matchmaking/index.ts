@@ -65,6 +65,17 @@ Deno.serve(async (request: Request) => {
             p_player_id: authData.user.id
           });
           if (heartbeat.error) return heartbeat;
+          if ((heartbeat.data as Record<string, unknown>)?.status === "queued") {
+            const activation = await admin.rpc("activate_match_if_ready", { p_match_id: body.matchId });
+            if (activation.error) return activation;
+            const activationState = activation.data as Record<string, unknown>;
+            if (activationState.status !== "active") return { data: { ...activationState, matchId: body.matchId }, error: null };
+            const presence = await admin.rpc("ensure_match_presence", {
+              p_match_id: body.matchId,
+              p_player_id: authData.user.id
+            });
+            if (presence.error) return presence;
+          }
           return await admin.rpc("advance_match_round", {
             p_match_id: body.matchId,
             p_player_id: authData.user.id
