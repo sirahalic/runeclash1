@@ -225,6 +225,71 @@ $$;
 revoke all on function public.submit_question_answer(uuid, uuid, uuid, uuid, uuid, smallint, text) from public, anon, authenticated;
 grant execute on function public.submit_question_answer(uuid, uuid, uuid, uuid, uuid, smallint, text) to service_role;
 
+-- Match orchestration calls this once after inserting the six reviewed question slots.
+create or replace function public.start_pitanja_round(
+  p_match_id uuid,
+  p_round_id uuid
+) returns jsonb
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $
+declare
+  v_match public.matches%rowtype;
+  v_round public.match_rounds%rowtype;
+  v_first public.round_questions%rowtype;
+  v_count integer;
+  v_valid integer;
+  v_now timestamptz;
+begin
+  select * into v_match from public.matches
+  where id = p_match_id
+  for update;
+  if not found or v_match.status <> 'active' then
+    raise exception 'match_not_active' using errcode = '22023';
+  end if;
+
+  select * into v_round from public.match_rounds
+  where id = p_round_id and match_id = p_match_id
+  for update;
+  if not found or v_round.round_type <> 'pitanja' or v_round.status <> 'active' then
+    raise exception 'round_not_active' using errcode = '22023';
+  end if;
+
+  select count(*) into v_count
+  from public.round_questions where round_id = p_round_id;
+  select count(*) into v_valid
+  from public.round_questions q
+  join public.tasks t on t.id = q.task_id
+  where q.round_id = p_round_id and t.round_type = 'pitanja' and t.active;
+
+  if v_count <> 6 or v_valid <> 6 then
+    raise exception 'pitanja_requires_six_active_tasks' using errcode = '22023';
+  end if;
+
+  if exists (select 1 from public.round_questions where round_id = p_round_id and status <> 'pending') then
+    raise exception 'round_already_started' using errcode = '22023';
+  end if;
+
+  select * into v_first from public.round_questions
+  where round_id = p_round_id and question_index = 0
+  for update;
+  if not found then
+    raise exception 'first_question_missing' using errcode = '22023';
+  end if;
+
+  v_now := clock_timestamp();
+  update public.round_questions
+  set status = 'active', started_at = v_now, deadline_at = v_now + interval '10 seconds'
+  where id = v_first.id;
+
+  return jsonb_build_object('started', true, 'questionIndex', 0, 'deadlineAt', v_now + interval '10 seconds');
+end;
+$;
+
+revoke all on function public.start_pitanja_round(uuid, uuid) from public, anon, authenticated;
+grant execute on function public.start_pitanja_round(uuid, uuid) to service_role;
+
 -- Called only by an authenticated Edge Function after checking match membership.
 create or replace function public.advance_pitanja_question(
   p_match_id uuid,
@@ -260,6 +325,9 @@ begin
   select case when bot_opponent then 1 else 2 end into v_players
   from public.matches
   where id = p_match_id and status = 'active';
+  if v_players is null then
+    return jsonb_build_object('advanced', false);
+  end if;
 
   select count(*) into v_answers
   from public.match_moves
