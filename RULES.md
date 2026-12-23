@@ -30,6 +30,15 @@
 - Polja se ne skrivaju dok se niz prikazuje.
 - Vreme prikaza i rokovi moraju biti jednaki za oba igrača i meriti se na serveru.
 
+### MemoryStrike — vremenska pravila
+- Nivo 1: prikaz niza 12 sekundi; rok za svaki od 3 zadatka je 18 sekundi; uspešan nivo vredi 10 poena.
+- Nivo 2: prikaz niza 20 sekundi; rok za svaki od 3 zadatka je 25 sekundi; uspešan nivo vredi 20 poena.
+- Nivo 3: prikaz niza 30 sekundi; rok za svaki od 3 zadatka je 35 sekundi; uspešan nivo vredi 30 poena.
+- Vreme prikaza niza i rok za odgovor počinju i završavaju se prema serverskom satu. Klijentski tajmer je samo vizuelni prikaz.
+- Svaki zadatak prihvata samo jedan konačan odgovor. Ponovljeni zahtev vraća prvobitni rezultat i ne menja bodove.
+- Netačan odgovor ili istek roka završava samo trenutni nivo; igrač može nastaviti na sledećem nivou.
+- Bodovi nivoa dodeljuju se samo jednom, nakon uspešno završena sva 3 zadatka tog nivoa.
+
 ### Kombinacije — maksimum 60
 - Tajna kombinacija: 4 polja; simboli voda, vatra, kovanica, čekić; ponavljanje je dozvoljeno.
 - Najviše 7 pokušaja; povratna informacija razlikuje tačan simbol na tačnom i pogrešnom mestu.
