@@ -30,14 +30,20 @@ function show(data){
    '<div style="display:grid;grid-template-columns:repeat('+Number(data.cols||4)+',minmax(0,1fr));gap:5px;margin:14px 0">'+cells+'</div>'+
    '<p class="tiny muted">Zapamti simbole i njihove pozicije. Pitanja počinju kada istekne serversko vreme prikaza.</p>';
  }else if(data.phase==="question"){
+  if(data.levelFailed){
+   body='<div class="row"><span class="badge">NIVO ZAVRŠEN</span><b class="timer" id="memorystrikeClock">-- s</b></div><h3 style="text-align:center">Ovaj nivo je završen.</h3><p class="tiny muted">Čekaj početak sledećeg nivoa. Oba igrača imaju isti serverski raspored.</p>';
+  }else if(data.hasAnswered){
+   body='<div class="row"><span class="badge">ODGOVOR ZAKLJUČAN</span><b class="timer" id="memorystrikeClock">-- s</b></div><h3 style="text-align:center">Odgovor je zabeležen.</h3><p class="tiny muted">Čekamo kraj zajedničkog vremenskog prozora za ovo pitanje.</p>';
+  }else{
   body='<div class="row"><span class="badge">PITANJE '+(Number(data.questionIndex)+1)+'/3</span><b class="timer" id="memorystrikeClock">-- s</b></div>'+
    '<div class="stats"><div class="stat"><span class="tiny muted">NIVO</span><strong>'+level+'/3</strong></div><div class="stat"><span class="tiny muted">OSVOJENO</span><strong>'+Number(data.roundScore||0)+'</strong></div></div>'+
    '<div class="big">'+esc(data.subject)+'</div><h3 style="text-align:center">'+esc(data.prompt)+'</h3>'+
    '<div class="answergrid">'+(data.options||[]).map((v,i)=>'<button class="answer" data-memorystrike-answer="'+i+'">'+esc(v)+'</button>').join("")+'</div>'+
    '<p class="tiny muted" id="memorystrikeStatus">Jedan konačan odgovor. Izbor se odmah zaključava.</p>';
+  }
  }else{
   body='<div class="stats"><div class="stat"><span class="tiny muted">TVOJI POENI</span><strong>'+Number(data.totalScore||0)+'</strong></div><div class="stat"><span class="tiny muted">PROTIVNIK</span><strong>'+Number(data.opponentScore||0)+'</strong></div></div>'+
-   '<p class="muted">MemoryStrike je završen. Rezultat je potvrđen na serveru.</p><button id="memorystrikeContinue" class="primary wide">Nastavi</button>';
+   '<p class="muted">'+(data.roundStatus==="finished"?"Oba igrača su završila MemoryStrike.":"Tvoj deo je završen; čeka se drugi igrač.")+'</p>'+(data.roundStatus==="finished"?'<button id="memorystrikeContinue" class="primary wide">Nastavi</button>':'');
  }
  render("🧠 MemoryStrike · "+(data.levelName||"Serverski duel"),
   "Nivo "+level+" · 3 zadatka · prikaz "+[12,20,30][data.levelIndex]+" s · odgovor "+[18,25,35][data.levelIndex]+" s",body);
@@ -56,14 +62,14 @@ function updateClock(){
 async function refresh(){
  if(!active||busy)return;
  const data=await request("state");
- if(!current||data.phase!==current.phase||data.levelIndex!==current.levelIndex||data.questionIndex!==current.questionIndex||data.phase==="finished"){
+ if(!current||data.phase!==current.phase||data.levelIndex!==current.levelIndex||data.questionIndex!==current.questionIndex||data.hasAnswered!==current.hasAnswered||data.levelFailed!==current.levelFailed||data.roundStatus!==current.roundStatus){
   show(data);
  }else{
   current=data;
   const a=$("#memorystrikeMyScore"),b=$("#memorystrikeOpponentScore");
   if(a)a.textContent=String(data.roundScore||0);if(b)b.textContent=String(data.opponentScore||0);
  }
- if(data.phase==="finished"){stop();status("Runda završena.");}
+ if(data.roundStatus==="finished"){stop();status("Runda završena.");}
 }
 async function submit(answerIndex,button){
  if(!active||busy||!current||current.phase!=="question"||Date.now()>=Date.parse(current.deadlineAt))return;
@@ -72,7 +78,7 @@ async function submit(answerIndex,button){
  try{
   const receipt=await request("submit",{levelIndex:current.levelIndex,questionIndex:current.questionIndex,answerIndex,idempotencyKey:crypto.randomUUID()});
   button.classList.add(receipt.correct?"correct":"wrong");
-  status(receipt.correct?(receipt.awardedPoints>0?"Nivo završen! +"+receipt.awardedPoints+" poena.":"Tačno! Sledeći zadatak."):"Netačno. Ovaj nivo je završen.");
+  status(receipt.correct?"Tačno! Odgovor je zaključan do isteka zajedničkog vremenskog prozora.":"Netačno. Ovaj nivo je završen; čeka se sledeći nivo.");
  }catch(e){status("Server nije potvrdio odgovor: "+(e.message||"greška."));}
  finally{busy=false;await refresh().catch(e=>status(e.message||"Greška pri osvežavanju."));}
 }
