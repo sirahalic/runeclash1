@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
 const migration = await readFile(new URL("../supabase/migrations/202612230013_sequential_round_orchestration.sql", import.meta.url), "utf8");
+const pitanjaMigration = await readFile(new URL("../supabase/migrations/20261223004054_align_pitanja_round_advance_to_eleven.sql", import.meta.url), "utf8");
 const matchmaking = await readFile(new URL("../src/runeclash-matchmaking.js", import.meta.url), "utf8");
 const slagalica = await readFile(new URL("../src/runeclash-slagalica.js", import.meta.url), "utf8");
 const memorystrike = await readFile(new URL("../src/runeclash-memorystrike.js", import.meta.url), "utf8");
@@ -25,9 +26,11 @@ test("Slagalica and MemoryStrike start atomically with their official server dea
   assert.match(migration, /interval '296 seconds'/);
   assert.match(migration, /memorystrike_start_round\(p_match_id,next_round\.id\)/);
 });
-test("Pitanja starts only when six server-side question slots exist", () => {
-  assert.match(migration, /count\(\*\) from public\.round_questions where round_id=next_round\.id/);
-  assert.match(migration, /start_pitanja_round\(p_match_id,next_round\.id\)/);
+test("Pitanja starts only when eleven server-side question slots exist", () => {
+  assert.ok(pitanjaMigration.includes("count(*) from public.round_questions where round_id=next_round.id"));
+  assert.ok(pitanjaMigration.includes(")<>11 then"));
+  assert.ok(pitanjaMigration.includes("interval '110 seconds'"));
+  assert.ok(pitanjaMigration.includes("start_pitanja_round(p_match_id,next_round.id)"));
 });
 test("unsupported engines remain pending rather than being silently skipped", () => {
   assert.match(migration, /engine_start_not_implemented/);
