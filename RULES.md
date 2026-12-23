@@ -48,7 +48,7 @@
 
 ### Spojnice — maksimum 48
 - Osam parova; svaki tačan par vredi 6 poena. Vremensko ograničenje je 50 sekundi prema serverskom satu.
-- Samo jedan konačan pokušaj po paru; posle potvrde par se zaključava.
+- Svaki levi pojam ima jedan konačan pokušaj. Tačan par zaključava oba pojma; kod pogrešnog pokušaja levi pojam se zaključava, a desni ostaje dostupan.
 - Pogrešan par vredi 0 i ne može ponovo da se pokuša.
 
 ### Pitanja — maksimum 60
