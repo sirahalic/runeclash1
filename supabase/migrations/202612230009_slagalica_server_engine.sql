@@ -33,7 +33,7 @@ begin
  if m.player_a is null or m.player_b is null then raise exception 'two_players_required'; end if;
  select * into r from public.match_rounds where id=p_round_id and match_id=p_match_id for update;
  if not found or r.round_type<>'slagalica' or r.status<>'active' then raise exception 'round_not_active'; end if;
- if r.started_at is not null or r.server_state<>'{}'::jsonb then raise exception 'round_already_started'; end if;
+ if r.server_state<>'{}'::jsonb then raise exception 'round_already_started'; end if;
  select word into source from public.slagalica_lexicon where approved and token_count between 7 and 12 order by random() limit 1;
  if source is null then raise exception 'slagalica_dictionary_unavailable'; end if;
  tokens:=public.slagalica_tokens(source);
@@ -114,6 +114,7 @@ begin
  'tiles',case when r.status in('active','finished') then r.server_state->'tiles' else null end,
  'hasAnswered',mine.id is not null,
  'answer',case when mine.id is not null then jsonb_build_object('word',mine.evaluation->>'word','valid',(mine.evaluation->>'valid')::boolean,'points',mine.awarded_points) else null end,
+ 'opponentAnswer',case when r.status='finished' then (select jsonb_build_object('word',mm.evaluation->>'word','points',mm.awarded_points) from public.match_moves mm where mm.round_id=p_round_id and mm.player_id=opponent and mm.move_type='slagalica_answer') else null end,
  'scores',jsonb_build_object('you',my_score,'opponent',other_score),
  'computerSolutions',case when r.status='finished' then best else null end,
  'sourceWord',case when r.status='finished' then r.server_state->>'sourceWord' else null end);
