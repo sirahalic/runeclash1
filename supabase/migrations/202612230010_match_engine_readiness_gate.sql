@@ -59,7 +59,7 @@ begin
  return jsonb_build_object('status','active','matchId',p_match_id,'currentRoundId',first_round.id,'currentRoundType','slagalica','deadlineAt',first_round.deadline_at,'roundStarted',started);
 end $$;
 create or replace function public.activate_queued_matches_after_engine_change()
-returns trigger language plpgsql security definer set search_path=public,pg_temp as $
+returns trigger language plpgsql security definer set search_path=public,pg_temp as $$
 declare queued_match record;
 begin
  if new.ready then
