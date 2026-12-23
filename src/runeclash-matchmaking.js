@@ -127,6 +127,14 @@ async function syncMatchState() {
     const state = await request("state", { matchId: activeMatchId });
     if (state.status === "active" && state.currentRoundId && state.currentRoundType) {
       mountRound(state);
+    } else if (state.status === "reconnect_grace") {
+      view("Veza je prekinuta", "Meč je pauziran samo za povratak igrača; serverski sat runde se ne zaustavlja.", `
+        <div class="panel hero" style="margin:0">
+          <div style="font-size:42px">📶</div>
+          <h2>Povratak u meč</h2>
+          <p class="muted">Preostalo vreme za ponovno povezivanje: <b>${Math.ceil(Number(state.remainingMs || 0)/1000)} s</b></p>
+          <p class="tiny muted">Ne zatvaraj aplikaciju. Pokušavam automatski da obnovim stanje meča.</p>
+        </div>`);
     } else if (state.status === "waiting_for_engine") {
       mountedRoundKey = "";
       stopDiscipline();
@@ -136,7 +144,7 @@ async function syncMatchState() {
       mountedRoundKey = "";
       stopPolling();
       stopDiscipline();
-      view("🏆 Partija završena", "Svih šest disciplina je obrađeno.", `
+      view("🏆 Partija završena", state.finishReason === "disconnect_timeout" ? "Meč je odlučen jer se protivnik nije vratio u roku od 30 sekundi." : "Svih šest disciplina je obrađeno.", `
         <div class="panel hero"><h2>Konačan rezultat</h2>
           <pre class="tiny">${escapeHtml(JSON.stringify(state.scores || {}, null, 2))}</pre>
           <button id="matchFinishedHome" class="primary wide">Nazad u meni</button>
