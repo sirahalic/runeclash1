@@ -10,6 +10,9 @@ test("Slagalica lexicon requires provenance, licence and manual approval",()=>{
  assert.match(migration,/source_license text not null/);
  assert.match(migration,/source_name text not null/);
  assert.match(migration,/approved boolean not null default false/);
+ assert.match(migration,/is_base_form boolean not null default false/);
+ assert.match(migration,/is_proper boolean not null default false/);
+ assert.match(migration,/is_abbreviation boolean not null default false/);
 });
 test("Serbian digraphs are single tiles and board contains twelve tiles",()=>{
  assert.match(migration,/DŽ\|LJ\|NJ/);
