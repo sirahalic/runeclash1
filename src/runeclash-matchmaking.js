@@ -78,6 +78,9 @@ function pairedScreen(data) {
   if (isActive && data.currentRoundType === "slagalica" && data.currentRoundId && window.RuneClashSlagalica?.mountForMatch) {
     window.RuneClashSlagalica.mountForMatch({ matchId: data.matchId, roundId: data.currentRoundId, render: view });
   }
+  if (isActive && data.currentRoundType === "memorystrike" && data.currentRoundId && window.RuneClashMemoryStrike?.mountForMatch) {
+    window.RuneClashMemoryStrike.mountForMatch({ matchId: data.matchId, roundId: data.currentRoundId, render: view });
+  }
   document.querySelector("#backToMenu")?.addEventListener("click", () => {
     mounted = false;
     stopPolling();
