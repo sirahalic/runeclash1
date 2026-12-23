@@ -13,14 +13,14 @@ Status je zasnovan na stvarnim rezultatima GitHub Actions i živog Supabase proj
 | GitHub Security tests | URAĐENO | Run `51230276010`, conclusion `success`; korak `npm run test:security` je uspešan. |
 | GitHub Quality gates | URAĐENO | Run `51230275892`, conclusion `success`; build aplikacije i security schema tests su uspešni. |
 | Android debug APK | URAĐENO | Run `51230275914`, conclusion `success`; svi koraci build-a i upload-a su uspešni. Artefakt `runeclash-debug-apk`, ID `17620102755`, SHA-256 `7db49a97dd35322fdc12e0d8a56fefe78d43bc5dd602dcb72c37fc8fbdb86fe5`. |
-| Seed sadržaj | DELIMIČNO | U živu bazu ubačeno je 100 zadataka kao `active=false`: po 20 za Slagalicu, MemoryStrike, Kombinacije, Spojnice i Asocijacije. Upit potvrđuje 100 zadataka i 100 prevoda. |
+| Seed sadržaj | DELIMIČNO | U živu bazu ubačeno je 277 zadataka kao `active=false`: po 20 za Slagalicu, MemoryStrike, Kombinacije, Spojnice i Asocijacije, plus 177 urednički odobrenih pitanja. Provera strukture pitanja potvrdila je četiri ponuđena odgovora, tačan indeks, izvor i datum provere; upit potvrđuje unos 277 zadataka i prevoda. |
 | Pitanja | NIJE SPREMNO | U bazi je 0 pitanja. Seed primeri bez urednički potvrđenih izvora nisu uvezeni. |
 | Produkciona spremnost disciplina | NIJE | `round_engine_registry` prikazuje svih šest disciplina sa `ready=false`; nema odobrenih aktivnih zadataka. |
 | Aktivacija seed sadržaja | NAMERNO NIJE | Uvezeni zadaci ostaju neaktivni dok se ne završi urednička provera. Ne aktivirati neproverene odgovore samo da bi se zaobišao readiness gate. |
 | Živi meč sa dva igrača | NIJE PROVERENO | Baza ima 0 igrača i 0 mečeva; nije izvršen end-to-end test sa dva stvarna naloga/uređaja. |
 | Spori internet, prekid i povratak | NIJE PROVERENO | Postoje testovi reconnect logike, ali nije izvršena mrežna simulacija na živom meču niti fizičkim telefonima. |
 | Auth/anonimna prijava | NIJE PROVERENO | Nema kreiranih Auth korisnika; konfiguracija anonymous sign-in nije potvrđena kroz dashboard. |
-| Kompletan 50.000 zadataka | NIJE | Ciljevi su 10k Slagalica, 5k MemoryStrike, 5k Kombinacije, 10k Spojnice, 15k Pitanja, 5k Asocijacije. Trenutno je u bazi samo 100 neaktivnih zadataka. |
+| Kompletan 50.000 zadataka | NIJE | Ciljevi su 10k Slagalica, 5k MemoryStrike, 5k Kombinacije, 10k Spojnice, 15k Pitanja, 5k Asocijacije. Trenutno je u bazi 277 neaktivnih zadataka. |
 
 ## Trenutni sadržaj baze
 
@@ -30,9 +30,9 @@ Status je zasnovan na stvarnim rezultatima GitHub Actions i živog Supabase proj
 | MemoryStrike | 20 | 0 | 5.000 |
 | Kombinacije | 20 | 0 | 5.000 |
 | Spojnice | 20 | 0 | 10.000 |
-| Pitanja | 0 | 0 | 15.000 |
+| Pitanja | 177 | 0 | 15.000 |
 | Asocijacije | 20 | 0 | 5.000 |
-| **Ukupno** | **100** | **0** | **50.000** |
+| **Ukupno** | **277** | **0** | **50.000** |
 
 ## Zaključak
 
