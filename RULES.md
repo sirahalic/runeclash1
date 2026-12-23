@@ -6,7 +6,7 @@
 ## 1. Format meča
 - Standardni meč je 1 na 1; oba igrača dobijaju iste zadatke i iste uslove.
 - Redosled: Slagalica, MemoryStrike, Kombinacije, Spojnice, Pitanja, Asocijacije.
-- Maksimumi: 60 + 60 + 60 + 48 + 60 + 80 = **368 poena po igraču**.
+- Maksimumi: 60 + 60 + 60 + 48 + 66 + 80 = **374 poena po igraču**.
 - Nerešen rezultat rešava se dodatnim pitanjima.
 - Oba igrača dobijaju isto dodatno pitanje i isti vremenski limit.
 - Ako jedan igrač odgovori tačno, a drugi netačno ili mu istekne vreme, pobeđuje igrač sa tačnim odgovorom.
@@ -51,14 +51,12 @@
 - Svaki levi pojam ima jedan konačan pokušaj. Tačan par zaključava oba pojma; kod pogrešnog pokušaja levi pojam se zaključava, a desni ostaje dostupan.
 - Pogrešan par vredi 0 i ne može ponovo da se pokuša.
 
-### Pitanja — maksimum 60
-- Šest pitanja; svako pitanje traje 10 sekundi prema serverskom satu.
-- Tačan odgovor nosi 7 poena i do 3 dodatna poena za brzinu.
-- Bonus za brzinu = floor(3 × preostalo_vreme / dozvoljeno_vreme), ograničeno na raspon 0–3.
-- Tačan odgovor = 7 + bonus.
-- Netačan odgovor: −3 poena.
-- Zbir runde ne može pasti ispod 0.
-- Jedan prihvaćen odgovor po pitanju; vreme meri server.
+### Pitanja — maksimum 66
+- Jedanaest pitanja; svako pitanje traje 10 sekundi prema serverskom satu.
+- Tačan odgovor nosi 6 poena.
+- Netačan odgovor nosi 0 poena.
+- Svako pitanje prihvata samo jedan konačan odgovor po igraču; ponovljeni klik ili zahtev ne menja rezultat.
+- Rezultat runde je zbir bodova, najviše 66 poena.
 
 ### Asocijacije — maksimum 80
 - Četiri kolone: svaka tačna kolona vredi 10 poena; vremensko ograničenje je 75 sekundi prema serverskom satu.
