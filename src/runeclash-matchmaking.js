@@ -146,6 +146,8 @@ async function syncMatchState() {
     } else if (state.status === "active" && state.currentRoundId && state.currentRoundType) {
       mountRound(state);
     } else if (state.status === "reconnect_grace") {
+      mountedRoundKey = "";
+      stopDiscipline();
       view("Veza je prekinuta", "Meč je pauziran samo za povratak igrača; serverski sat runde se ne zaustavlja.", `
         <div class="panel hero" style="margin:0">
           <div style="font-size:42px">📶</div>
