@@ -20,6 +20,7 @@ create or replace function public.create_friend_invite(p_player_id uuid)
 returns jsonb language plpgsql security definer set search_path=public,pg_temp as $$
 declare v_code text; v_invite public.friend_match_invites%rowtype; v_now timestamptz:=clock_timestamp();
 begin
+ perform pg_advisory_xact_lock(hashtext('runeclash:friend-host:'||p_player_id::text));
  if not exists(select 1 from public.players where id=p_player_id) then raise exception 'player_profile_missing'; end if;
  if exists(select 1 from public.matches where status in('queued','active') and (player_a=p_player_id or player_b=p_player_id)) then raise exception 'player_already_in_match'; end if;
  update public.friend_match_invites set status='expired' where host_player_id=p_player_id and status='pending' and expires_at<=v_now;
