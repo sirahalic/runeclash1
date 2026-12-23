@@ -47,8 +47,7 @@
 - Bez pogotka: 0 poena. Pokušaj se obračunava samo jednom.
 
 ### Spojnice — maksimum 48
-- Osam parova; vremensko ograničenje je 50 sekundi prema serverskom satu.
-- Osam parova; svaki tačan par vredi 6 poena.
+- Osam parova; svaki tačan par vredi 6 poena. Vremensko ograničenje je 50 sekundi prema serverskom satu.
 - Samo jedan konačan pokušaj po paru; posle potvrde par se zaključava.
 - Pogrešan par vredi 0 i ne može ponovo da se pokuša.
 
@@ -62,7 +61,7 @@
 - Jedan prihvaćen odgovor po pitanju; vreme meri server.
 
 ### Asocijacije — maksimum 80
-- Četiri kolone: svaka tačna kolona vredi 10 poena.
+- Četiri kolone: svaka tačna kolona vredi 10 poena; vremensko ograničenje je 75 sekundi prema serverskom satu.
 - Tačno konačno rešenje vredi 40 poena.
 - Netačan izbor: −5 poena i blokada 3 sekunde.
 - Svaka kolona i konačno rešenje boduju se najviše jednom.
