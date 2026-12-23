@@ -8,7 +8,7 @@
     "preview": "vite preview",
     "import:content": "node scripts/import-content.mjs",
     "validate:content": "node scripts/validate-content.mjs",
-    "test:security": "node --test tests/security/*.test.mjs tests/pitanja-client.test.mjs tests/matchmaking-client.test.mjs tests/slagalica-client.test.mjs"
+    "test:security": "node --test tests/security/*.test.mjs tests/pitanja-client.test.mjs tests/matchmaking-client.test.mjs tests/slagalica-client.test.mjs tests/slagalica-importer-orchestration.test.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",
