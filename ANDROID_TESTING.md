@@ -9,7 +9,7 @@ The GitHub Actions workflow `.github/workflows/android-apk.yml` builds a debug A
 4. Under **Artifacts**, download `runeclash-debug-apk`.
 5. Unzip it and locate `app-debug.apk`.
 
-The APK is a debug build, not a Play Store release.
+The APK is a debug build, not a Play Store release. APK files install only on Android; they cannot be installed on an iPhone. iPhone testing requires a separate iOS build and TestFlight/App Store signing.
 
 ## Configure online services before a real two-phone match
 
