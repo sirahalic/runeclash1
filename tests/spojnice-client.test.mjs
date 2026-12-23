@@ -45,6 +45,8 @@ test("Spojnice is started and advanced in the official match order", () => {
 test("Spojnice Edge Function authenticates the player and never accepts a player id from the client", () => {
   assert.match(edge, /auth\.auth\.getUser/);
   assert.match(edge, /p_player_id: playerId/);
+  assert.match(edge, /from\("matches"\)/);
+  assert.match(edge, /player_a\.eq/);
   assert.doesNotMatch(edge, /p_player_id:\s*body/);
   assert.match(edge, /spojnice_submit_pair/);
 });
@@ -53,5 +55,6 @@ test("Spojnice client locks a submitted pair, uses a unique idempotency key and 
   assert.match(client, /data-left/);
   assert.match(client, /data-right/);
   assert.match(client, /deadlineAt/);
+  assert.match(migration, /\x27prompt\x27,r\.server_state->>\x27prompt\x27/);
   assert.match(client, /onFinish\?\./);
 });
