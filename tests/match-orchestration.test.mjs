@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
 const migration = await readFile(new URL("../supabase/migrations/202612230013_sequential_round_orchestration.sql", import.meta.url), "utf8");
-const pitanjaMigration = await readFile(new URL("../supabase/migrations/20261223004054_align_pitanja_round_advance_to_eleven.sql", import.meta.url), "utf8");
+const pitanjaMigration = await readFile(new URL("../supabase/migrations/20261223040054_align_pitanja_round_advance_to_eleven.sql", import.meta.url), "utf8");
 const matchmaking = await readFile(new URL("../src/runeclash-matchmaking.js", import.meta.url), "utf8");
 const slagalica = await readFile(new URL("../src/runeclash-slagalica.js", import.meta.url), "utf8");
 const memorystrike = await readFile(new URL("../src/runeclash-memorystrike.js", import.meta.url), "utf8");
