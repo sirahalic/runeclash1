@@ -17,6 +17,8 @@ test("matchmaking activates only after all six server engines are marked ready",
  assert.match(migration,/insert into public\.round_engine_registry[\s\S]*\('slagalica',false\)[\s\S]*\('asocijacije',false\)/);
  assert.match(migration,/exists\(select 1 from public\.round_engine_registry where ready=false\)/);
  assert.match(migration,/public\.slagalica_start_round\(p_match_id,first_round\.id\)/);
+ assert.match(migration,/after insert or update of ready on public\.round_engine_registry/);
+ assert.match(migration,/count\(\*\).*<500/);
  assert.match(matchmaking,/activate_match_if_ready/);
 });
 test("lexicon approval requires a named human reviewer and a base form",()=>{
