@@ -85,6 +85,7 @@ begin
  select * into v_other from public.spojnice_player_states where round_id=p_round_id and player_id=v_opponent;
  select * into s from public.spojnice_player_states where round_id=p_round_id and player_id=p_player_id;
  return jsonb_build_object('roundStatus',(select status from public.match_rounds where id=p_round_id),
+  'prompt',r.server_state->>'prompt',
   'leftItems',coalesce(v_left,'[]'::jsonb),'rightItems',coalesce(v_right,'[]'::jsonb),
   'usedLeft',to_jsonb(s.used_left),'matchedRight',to_jsonb(s.matched_right),
   'score',s.score,'status',s.status,'lastResult',s.last_result,
