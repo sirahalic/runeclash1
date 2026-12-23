@@ -183,7 +183,9 @@ begin
  v_task:=r.server_state->'levels'->p_level_index->'tasks'->p_question_index;
  v_options:=v_task->'options';
  if jsonb_array_length(v_options)<>4 then raise exception 'memorystrike_task_invalid'; end if;
- -- The answer key remains in server_state and is never returned by memorystrike_get_state.\n v_correct:=v_options->>p_answer_index=v_task->>'answer';\n if v_correct then
+ -- The answer key remains in server_state and is never returned by memorystrike_get_state.
+ v_correct:=v_options->>p_answer_index=v_task->>'answer';
+ if v_correct then
    if p_question_index<2 then
      update public.memorystrike_player_states set question_index=question_index+1,
        deadline_at=v_now+((r.server_state->'levels'->p_level_index->>'answerSeconds')::integer*interval '1 second'),
