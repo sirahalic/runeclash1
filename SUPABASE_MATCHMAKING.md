@@ -20,11 +20,11 @@ The player identity is taken from the verified bearer JWT. The client cannot sub
 - A player can leave the queue while still waiting.
 
 ## Important launch boundary
-This migration does **not** start the match. Only Pitanja currently has a server-side round engine; starting a full match before Slagalica, MemoryStrike, Kombinacije, Spojnice and Asocijacije are implemented would violate the approved game order and fairness rules. The paired lobby is therefore created safely, but gameplay activation must wait until all six round engines, content validation and orchestration are ready.
+This migration does **not** guarantee that a complete production match can start. Server engines and clients now exist for all six disciplines, plus reconnect handling and sudden-death tie-break. However, Spojnice and Asocijacije readiness gates require 500 valid active tasks each, and the content currently in the repository is not sufficient or active. The full match must remain blocked until the content pools and live Supabase deployment are ready.
 
 ## Deployment
 1. Apply migrations in order through `202612230008_server_matchmaking.sql` to the intended Supabase project.
-2. Deploy Edge Function `matchmaking`.
+2. Deploy Edge Functions `matchmaking`, `get-match-state`, `submit-move`, `slagalica`, `memorystrike`, `kombinacije`, `spojnice`, `asocijacije` and `tiebreak`.
 3. Enable Anonymous Sign-Ins if the app uses guest sessions.
 4. Test with two distinct authenticated users and confirm one shared queued match and six pending rounds.
 5. Confirm a third user remains waiting and that repeat join does not create duplicate matches.
