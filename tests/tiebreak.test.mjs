@@ -29,7 +29,7 @@ test("Tie-break winner is decided by correctness then server receipt time; both 
 test("Tie-break answers are bound to their exact question to prevent replay on a later question",()=>{
  assert.match(migration,/p_question_index integer/);
  assert.match(migration,/question_index=p_question_index and player_id=p_player_id/);
- assert.match(migration,/unique\(match_id,question_index,player_id\)/);
+ assert.match(migration,/primary key\(match_id,question_index,player_id\)/);
 });
 test("Tie-break Edge Function authenticates and checks match membership",()=>{
  assert.match(edge,/auth\.auth\.getUser/);
