@@ -81,6 +81,14 @@ Deno.serve(async (request: Request) => {
   }
 
   const result = rpc.data as Record<string, unknown>;
+  if (action === "state" && result.status === "tie_break") {
+    const tieBreak = await admin.rpc("get_match_tiebreak_state", {
+      p_match_id: body.matchId,
+      p_player_id: authData.user.id
+    });
+    if (tieBreak.error) return json(500, { error: "tiebreak_state_unavailable" });
+    return json(200, tieBreak.data as Record<string, unknown>);
+  }
   if (action === "join" && (result.status === "paired" || result.status === "matched") && typeof result.matchId === "string") {
     const activation = await admin.rpc("activate_match_if_ready", { p_match_id: result.matchId });
     if (activation.error) return json(500, { error: "match_activation_unavailable" });
