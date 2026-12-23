@@ -176,7 +176,7 @@ async function refresh() {
       <div class="stat"><span class="muted tiny">PROTIVNIK</span><strong>${opponentScore}</strong></div></div>
       <p class="muted tiny">Rezultat je preuzet iz serverske evidencije.</p>
       <button id="pitanjaContinue" class="primary wide">Nastavi</button>`);
-    $("#pitanjaContinue")?.addEventListener("click", () => onFinish?.(myScore, opponentScore));
+    $("#pitanjaContinue")?.addEventListener("click", () => { if (!finishNotified) { finishNotified = true; onFinish?.(myScore, opponentScore); } });
     if (!finishNotified) { finishNotified = true; onFinish?.(myScore, opponentScore); }
   } else {
     message("Čekam da server aktivira rundu Pitanja. Proveri da li je meč pokrenut.");
