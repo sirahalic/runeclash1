@@ -43,7 +43,7 @@ Opseg: statički pregled izvornog koda, SQL migracija, testova i GitHub Actions 
 | Izlazak iz aplikacije / background / foreground | NIJE | Nema dokaza o pouzdanom lifecycle oporavku u klijentskim modulima | Nije testirano na telefonu |
 | Istek vremena | DELIMIČNO | Rokovi na serveru postoje za četiri implementirane discipline | Nema testa svake granice u živom backend-u; dve discipline nedostaju |
 | Nerešeno i dodatna pitanja | NIJE | Tie-break nije implementiran | Nema testa |
-| Sabotaže i zaštita od zloupotrebe | NIJE | Nije pronađen server-side sabotage engine, brojač ni zaštitni prozor | Nema testova |
+| Sabotaže | UKLONJENO IZ OPSEGA | Vlasnik projekta je zatražio potpuno izbacivanje sabotaže; odeljak je uklonjen iz `RULES.md` i funkcija nije deo planirane igre | Nije potreban test sabotaže |
 | Mali i veliki ekrani | DELIMIČNO | `index.html` ima responsive viewport, fluidni layout i media query za širinu do 390 px | Nema Playwright/browser screenshot testova na konkretnim dimenzijama |
 | Srpska slova č ć š ž đ | DELIMIČNO | UTF-8 HTML/izvorni tekst i srpski sadržaj | Nema vizuelnog testa fontova i prikaza na Android/iOS uređajima |
 | Digrafi LJ, NJ, DŽ kao jedna pločica | DELIMIČNO | `src/runeclash-slagalica.js` i Slagalica engine/lexicon | `tests/slagalica-client.test.mjs` sadrži statičku proveru digrafa; nije izvršena UI provera na uređaju |
@@ -67,12 +67,12 @@ Opseg: statički pregled izvornog koda, SQL migracija, testova i GitHub Actions 
 2. Implementirati i registrovati engine-e za Spojnice i Asocijacije.
 3. Implementirati tie-break i pravila završetka meča.
 4. Implementirati reconnect grace period od 30 sekundi i testirati background/foreground.
-5. Dodati sabotage engine ili eksplicitno ukloniti/odložiti pravilo iz produkcionih pravila uz odobrenje vlasnika.
+5. Završiti reconnect grace period od 30 sekundi i povezati lifecycle oporavak (bez sabotaže).
 6. Ukloniti lokalne answer-key podatke iz distributivnog klijentskog paketa ili izolovati demo kod tako da ne bude deo produkcionog APK-a.
 7. Dodati pravi Android projekat/build workflow i testirati na uređajima.
 8. Podesiti Supabase test tajne da integracioni testovi ne budu preskočeni.
 9. Dodati E2E testove za dva naloga, duple/istovremene poteze, timeout, prekid mreže, ponovno povezivanje i nerešeno.
-10. Tek nakon toga pokrenuti najmanje 10.000 bot-vs-bot simulacija sa izveštajem po rundama i sabotiranjem.
+10. Tek nakon toga pokrenuti najmanje 10.000 bot-vs-bot simulacija sa izveštajem po rundama bez sabotaža.
 
 ## Zaključak
 
