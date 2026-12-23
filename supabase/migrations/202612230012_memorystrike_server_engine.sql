@@ -85,7 +85,12 @@ begin
   if not found or m.status<>'active' or m.player_a is null or m.player_b is null then raise exception 'match_not_active'; end if;
   select * into r from public.match_rounds where id=p_round_id and match_id=p_match_id for update;
   if not found or r.round_type<>'memorystrike' or r.status<>'active' then raise exception 'round_not_active'; end if;
-  if r.server_state<>'{}'::jsonb then raise exception 'round_already_started'; end if;
+  if r.server_state<>'{}'::jsonb then
+    if exists(select 1 from public.memorystrike_player_states where round_id=p_round_id) then
+      return jsonb_build_object('started',true,'duplicate',true,'deadlineAt',r.deadline_at);
+    end if;
+    raise exception 'round_already_started';
+  end if;
   v_levels:=jsonb_build_array(public.memorystrike_build_level(0),public.memorystrike_build_level(1),public.memorystrike_build_level(2));
   update public.match_rounds set server_state=jsonb_build_object('levels',v_levels),
     started_at=v_now,deadline_at=v_now+interval '296 seconds' where id=p_round_id;
