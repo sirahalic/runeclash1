@@ -153,7 +153,7 @@ begin
 
   v_now := clock_timestamp();
   if v_question.status <> 'active' or v_question.started_at is null
-     or v_now > v_question.deadline_at then
+     or v_now >= v_question.deadline_at then
     raise exception 'question_deadline_passed' using errcode = '22023';
   end if;
 
