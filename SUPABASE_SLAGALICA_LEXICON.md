@@ -24,9 +24,9 @@ The importer defaults to the CC BY-SA 3.0 source metadata and rejects a differen
 
 ## Matchmaking and round activation
 
-Migration 010 creates a private readiness registry for all six disciplines. All six are initially ready=false. After matchmaking, the Edge Function calls activate_match_if_ready. It atomically changes the match to active, activates round 1 and starts the 45-second Slagalica timer only when all six engine registry entries are ready. Until then the paired lobby continues polling and displays that the match is waiting.
+Migration 010 creates a private readiness registry for all six disciplines. All six are initially ready=false. After matchmaking, the Edge Function calls activate_match_if_ready. It atomically changes the match to active, activates round 1 and starts the 45-second Slagalica timer only when all six engine registry entries are ready. Until then the paired lobby continues polling and displays that the match is waiting. When the final engine is marked ready, a database trigger automatically attempts to activate every queued match; the Edge Function also checks readiness when matchmaking polls.
 
-After Slagalica has been deployed, its dictionary is imported and its integration tests pass, an operator may set its readiness with service-role RPC: set_round_engine_readiness('slagalica', true, 'slagalica-v1').
+After Slagalica has been deployed, at least 500 reviewed base-form words are imported and its integration tests pass, an operator may set its readiness with service-role RPC: set_round_engine_readiness('slagalica', true, 'slagalica-v1').
 
 Do not mark MemoryStrike, Kombinacije, Spojnice, Pitanja or Asocijacije ready until each server engine, content validation, tests and deployment have independently passed. This gate intentionally prevents a Slagalica-only partial match from starting.
 
