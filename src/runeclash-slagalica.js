@@ -28,9 +28,19 @@ function show(data){
 }
 async function submitAnswer(){if(locked||!picked.length)return;locked=true;document.querySelectorAll("[data-tile],#slagalicaSubmit,#slagalicaUndo").forEach(b=>b.disabled=true);const status=$("#slagalicaStatus");if(status)status.textContent="Šaljem odgovor serveru…";stop();try{const result=await request("submit",{tileIndices:picked,idempotencyKey:crypto.randomUUID()});if(status)status.textContent=(result.valid?"Ispravna reč! ":"Reč nije u odobrenom rečniku. ")+(result.awardedPoints>=0?"+":"")+result.awardedPoints+" poena. Odgovor je zaključan.";await refresh()}catch(e){if(status)status.textContent="Predaja nije potvrđena: "+(e.message||"greška servera")}}
 async function refresh(){const data=await request("state");const changed=lastStatus===null||data.roundStatus!==lastStatus||Boolean(data.hasAnswered)!==lastAnswered;if(changed)show(data);else{const mine=$("#slagalicaMyScore"),opponent=$("#slagalicaOpponentScore");if(mine)mine.textContent=String(data.scores?.you??0);if(opponent)opponent.textContent=String(data.scores?.opponent??0)}if(data.roundStatus==="finished")stop()}
+async function connectMatch(options={}) {
+ stop();lastStatus=null;lastAnswered=null;matchId=options.matchId||matchId;roundId=options.roundId||roundId;window.RuneClashSlagalicaRender=options.render;
+ render("🔤 Slagalica · Online","Povezivanje sa aktivnom rundom…",'<p class="tiny muted">Preuzimam stanje sa servera.</p>');
+ await ensureSession();
+ const state=await request("state");
+ if(state.roundStatus==="active"&&!state.tiles) await request("start");
+ await refresh();
+ if(lastStatus==="active"&&!lastAnswered) timer=setInterval(()=>refresh().catch(()=>{}),1000);
+}
 export const RuneClashSlagalica={
+ async mountForMatch(options={}) { try { await connectMatch(options); } catch(e) { render("Slagalica nije dostupna",e.message||"Greška povezivanja",'<button id="slagalicaBack">Nazad u meni</button>'); $("#slagalicaBack")?.addEventListener("click",()=>window.dispatchEvent(new CustomEvent("runeclash:matchmaking-home"))); } },
  async mount(options={}){stop();lastStatus=null;lastAnswered=null;window.RuneClashSlagalicaRender=options.render;render("🔤 Slagalica · Online","Poveži se sa aktivnom rundom na Supabase serveru.",'<label class="tiny muted" for="slagalicaMatchId">ID aktivnog meča</label><input id="slagalicaMatchId" class="wide" placeholder="UUID meča"><label class="tiny muted" for="slagalicaRoundId">ID runde Slagalica</label><input id="slagalicaRoundId" class="wide" placeholder="UUID runde"><button id="slagalicaConnect" class="primary wide" style="margin-top:10px">Poveži Slagalicu</button><p id="slagalicaStatus" class="tiny muted"></p>');
- $("#slagalicaConnect")?.addEventListener("click",async()=>{matchId=$("#slagalicaMatchId").value.trim();roundId=$("#slagalicaRoundId").value.trim();const status=$("#slagalicaStatus");try{if(!/^[0-9a-f-]{36}$/i.test(matchId)||!/^[0-9a-f-]{36}$/i.test(roundId))throw Error("Unesi oba ispravna UUID identifikatora.");await ensureSession();const data=await request("state");if(data.roundStatus==="active"&&!data.tiles){await request("start");}await refresh();timer=setInterval(()=>refresh().catch(()=>{}),1000)}catch(e){if(status)status.textContent=e.message||"Povezivanje nije uspelo."}});
+ $("#slagalicaConnect")?.addEventListener("click",async()=>{const status=$("#slagalicaStatus");try{const id=$("#slagalicaMatchId").value.trim(),rid=$("#slagalicaRoundId").value.trim();if(!/^[0-9a-f-]{36}$/i.test(id)||!/^[0-9a-f-]{36}$/i.test(rid))throw Error("Unesi oba ispravna UUID identifikatora.");await connectMatch({matchId:id,roundId:rid,render:options.render})}catch(e){if(status)status.textContent=e.message||"Povezivanje nije uspelo."}});
  },
  stop
 };
