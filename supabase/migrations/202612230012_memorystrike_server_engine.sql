@@ -47,7 +47,7 @@ begin
   v_options:=array_prepend(v_answer_text,v_coords);
   select array_agg(o order by random()) into v_options from unnest(v_options) o;
   v_tasks:=v_tasks||jsonb_build_array(jsonb_build_object(
-    'prompt','U kom polju se nalazio simbol?','subject',v_symbol,'options',to_jsonb(v_options)));
+    'prompt','U kom polju se nalazio simbol?','subject',v_symbol,'answer',v_answer_text,'options',to_jsonb(v_options)));
 
   -- Task 2: recall the symbol occupying a named cell.
   v_index:=1+floor(random()*(v_rows*v_cols))::integer;
@@ -59,7 +59,7 @@ begin
   v_options:=array_append(v_options,v_symbol);
   select array_agg(o order by random()) into v_options from unnest(v_options) o;
   v_tasks:=v_tasks||jsonb_build_array(jsonb_build_object(
-    'prompt','Koji simbol je bio na polju '||v_answer_text||'?','subject','📍 '||v_answer_text,'options',to_jsonb(v_options)));
+    'prompt','Koji simbol je bio na polju '||v_answer_text||'?','subject','📍 '||v_answer_text,'answer',v_symbol,'options',to_jsonb(v_options)));
 
   -- Task 3: recall the row containing a displayed symbol.
   v_index:=1+floor(random()*(v_rows*v_cols))::integer;
@@ -71,7 +71,7 @@ begin
   v_options:=array_append(v_options,v_answer_text);
   select array_agg(o order by random()) into v_options from unnest(v_options) o;
   v_tasks:=v_tasks||jsonb_build_array(jsonb_build_object(
-    'prompt','U kom redu se nalazio simbol?','subject',v_symbol,'options',to_jsonb(v_options)));
+    'prompt','U kom redu se nalazio simbol?','subject',v_symbol,'answer',v_answer_text,'options',to_jsonb(v_options)));
 
   return jsonb_build_object('rows',v_rows,'cols',v_cols,'displaySeconds',v_display,
     'answerSeconds',v_answer,'points',(p_level+1)*10,'board',to_jsonb(v_board),'tasks',v_tasks);
@@ -178,22 +178,7 @@ begin
  v_task:=r.server_state->'levels'->p_level_index->'tasks'->p_question_index;
  v_options:=v_task->'options';
  if jsonb_array_length(v_options)<>4 then raise exception 'memorystrike_task_invalid'; end if;
- -- Correct option is retained only in server_state; it is reconstructed from the board and task.
- if p_question_index=0 then
-   v_correct:=v_options->>p_answer_index=(select chr(65+((n-1)/((r.server_state->'levels'->p_level_index->>'cols')::integer)))||(((n-1)%((r.server_state->'levels'->p_level_index->>'cols')::integer))+1)::text
-     from generate_series(1,((r.server_state->'levels'->p_level_index->>'rows')::integer)*((r.server_state->'levels'->p_level_index->>'cols')::integer)) n
-     where (r.server_state->'levels'->p_level_index->'board'->>(n-1))=v_task->>'subject' limit 1);
- elsif p_question_index=1 then
-   v_correct:=v_options->>p_answer_index=(r.server_state->'levels'->p_level_index->'board'->>(
-     (ascii(substring(v_task->>'prompt' from 'polju ([A-Z])'))-65)*((r.server_state->'levels'->p_level_index->>'cols')::integer)
-     + substring(v_task->>'prompt' from '([0-9]+)\?')::integer-1));
- else
-   v_correct:=v_options->>p_answer_index='Red '||(
-     select ceil(n::numeric/((r.server_state->'levels'->p_level_index->>'cols')::integer))::integer
-     from generate_series(1,((r.server_state->'levels'->p_level_index->>'rows')::integer)*((r.server_state->'levels'->p_level_index->>'cols')::integer)) n
-     where (r.server_state->'levels'->p_level_index->'board'->>(n-1))=v_task->>'subject' limit 1);
- end if;
- if v_correct then
+ -- The answer key remains in server_state and is never returned by memorystrike_get_state.\n v_correct:=v_options->>p_answer_index=v_task->>'answer';\n if v_correct then
    if p_question_index<2 then
      update public.memorystrike_player_states set question_index=question_index+1,
        deadline_at=v_now+((r.server_state->'levels'->p_level_index->>'answerSeconds')::integer*interval '1 second'),
