@@ -23,4 +23,4 @@ jobs:
         with:
           node-version: 20
       - name: Validate all seed batches
-        run: npm run validate:content -- $(find supabase/seeds -maxdepth 1 -type f \\( -name 'batch-*.json' -o -name 'incult-*.json' \\) | sort)
+        run: npm run validate:content -- $(find supabase/seeds -maxdepth 1 -type f \( -name 'batch-*.json' -o -name 'incult-*.json' \) | sort)
