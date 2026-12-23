@@ -63,8 +63,13 @@ function checkTask(task, file, index) {
       if (new Set(right).size !== 8) fail('desni pojmovi nisu jedinstveni.');
     }
   }
+  if (!['predlog','provereno','odobreno','odbijeno'].includes(task.editorial_status ?? 'predlog')) fail('neispravan urednički status.');
+  if (task.active !== false && task.editorial_status !== 'odobreno') fail('samo odobren zadatak može biti aktivan.');
+  if (!['asocijacije','kombinacije','memorystrike'].includes(task.round_type)) {
+    if (!task.source_name || !/^https:\/\//.test(task.source_url ?? '') || !task.source_license) fail('nedostaje izvor, HTTPS URL ili licenca.');
+  }
+  if (['provereno','odobreno'].includes(task.editorial_status) && !task.verified_at) fail('provereno/odobreno zahteva stvarni datum provere.');
   if (task.round_type === 'pitanja') {
-    if (!task.source_name || !/^https:\/\//.test(task.source_url ?? '') || !task.verified_at) fail('pitanje nema izvor HTTPS i datum provere.');
     if (!Array.isArray(sr?.options) || sr.options.length !== 4 || new Set(sr.options.map(norm)).size !== 4 || !Number.isInteger(sr.answer_index) || sr.answer_index < 0 || sr.answer_index >= 4) fail('pitanje mora imati četiri različite opcije i ispravan ključ.');
     else if (sr.options[sr.answer_index] !== task.payload.correct_answer) fail('answer_index ne odgovara correct_answer.');
   }
