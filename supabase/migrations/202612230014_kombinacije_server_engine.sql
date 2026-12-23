@@ -79,7 +79,7 @@ create or replace function public.kombinacije_submit_guess(
 ) returns jsonb language plpgsql security definer set search_path=public,pg_temp as $$
 declare m public.matches%rowtype; r public.match_rounds%rowtype; s public.kombinacije_player_states%rowtype;
  v_existing public.match_moves%rowtype; v_secret smallint[]; v_symbols jsonb; v_exact integer:=0; v_misplaced integer:=0;
- v_secret_left integer[]; v_guess_left integer[]; v_i integer; v_hit boolean:=false; v_award integer:=0;
+ v_secret_left integer[]; v_guess_left integer[]; v_i integer; v_match_idx integer; v_hit boolean:=false; v_award integer:=0;
  v_now timestamptz:=clock_timestamp(); v_feedback jsonb; v_new_status text;
 begin
  if p_guess is null or cardinality(p_guess)<>4 then raise exception 'invalid_guess'; end if;
@@ -101,9 +101,10 @@ begin
   else v_secret_left:=array_append(v_secret_left,v_secret[v_i]); v_guess_left:=array_append(v_guess_left,p_guess[v_i]); end if;
  end loop;
  foreach v_i in array coalesce(v_guess_left,'{}'::integer[]) loop
-  if array_position(v_secret_left,v_i) is not null then
+  v_match_idx:=array_position(v_secret_left,v_i);
+  if v_match_idx is not null then
    v_misplaced:=v_misplaced+1;
-   v_secret_left:=array_remove(v_secret_left,v_i);
+   v_secret_left[v_match_idx]:=-1;
   end if;
  end loop;
  v_hit:=v_exact=4;
