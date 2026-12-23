@@ -21,6 +21,7 @@ function stopDiscipline() {
   window.RuneClashSlagalica?.stop?.();
   window.RuneClashMemoryStrike?.stop?.();
   window.RuneClashOnline?.stop?.();
+  window.RuneClashKombinacije?.stop?.();
 }
 function stopPolling() {
   if (queuePollHandle) clearInterval(queuePollHandle);
@@ -104,6 +105,8 @@ function mountRound(data) {
     void window.RuneClashSlagalica.mountForMatch(options);
   } else if (data.currentRoundType === "memorystrike" && window.RuneClashMemoryStrike?.mountForMatch) {
     void window.RuneClashMemoryStrike.mountForMatch(options);
+  } else if (data.currentRoundType === "kombinacije" && window.RuneClashKombinacije?.mountForMatch) {
+    void window.RuneClashKombinacije.mountForMatch(options);
   } else if (data.currentRoundType === "pitanja" && window.RuneClashOnline?.mountForMatch) {
     void window.RuneClashOnline.mountForMatch(options);
   } else {
