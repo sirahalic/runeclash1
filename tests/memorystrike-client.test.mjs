@@ -44,7 +44,7 @@ test("Edge Function authenticates the caller and never accepts a player id",()=>
  assert.match(edge,/memorystrike_get_state/);
 });
 test("online screen renders server board, server deadline and locks a single answer",()=>{
- assert.match(client,/Date\.parse\(data\.deadlineAt\)/);
+ assert.match(client,/Date\\.parse\\(data\\.deadlineAt\\|\\|/);
  assert.match(client,/crypto\.randomUUID\(\)/);
  assert.match(client,/document\.querySelectorAll\("\[data-memorystrike-answer\]"\)\.forEach\(b=>b\.disabled=true\)/);
  assert.match(client,/supabase\.functions\.invoke\("memorystrike"/);
