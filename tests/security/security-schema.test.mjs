@@ -41,6 +41,7 @@ test("Pitanja has exactly six indexed question slots and ten-second server deadl
   assert.match(pitanja, /deadline_at = v_now \+ interval '10 seconds'/i);
   assert.match(pitanja, /function public\.start_pitanja_round/i);
   assert.match(pitanja, /v_count <> 6 or v_valid <> 6/i);
+  assert.match(pitanja, /v_now >= v_question\.deadline_at/i);
   assert.match(pitanja, /function public\.advance_pitanja_question/i);
 });
 
