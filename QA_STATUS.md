@@ -8,7 +8,7 @@ Ovaj izveštaj opisuje provereno stanje grane `security/phase-1-lockdown` i živ
 |---|---|---|
 | Radna grana | URAĐENO | Sve izmene su na `security/phase-1-lockdown`; `main` nije menjan. |
 | Pull request | NIJE ZAVRŠEN | PR #4 je otvoren, draft, nije merge-ovan. |
-| Supabase projekat | URAĐENO | Projekat ACTIVE_HEALTHY; 37 migracija evidentirano. |
+| Supabase projekat | URAĐENO | Projekat ACTIVE_HEALTHY; 41 migracija evidentirano. |
 | Edge Functions | URAĐENO | 11/11 funkcija je ACTIVE i `verify_jwt=true`, uključujući `content-editorial`. |
 | Security tests | PROLAZI | GitHub Actions run 51242187504: SUCCESS. |
 | Quality gates | PROLAZI | GitHub Actions run 51242180614: SUCCESS; web build i security schema tests prošli. |
@@ -36,7 +36,9 @@ Svih šest redova u `round_engine_registry` imaju `ready=false`. To je ispravno 
 
 ## Poslednja izmena pravila Pitanja
 
-Na osnovu ranije odobrenog pravila usklađen je serverski engine: 11 pitanja po partiji, 10 sekundi po pitanju, +6 za tačan odgovor, 0 za netačan, maksimalno 66. Isti odgovor se prihvata samo jednom. Izmene su primenjene kroz migracije `align_pitanja_eleven_questions_six_points` i `align_pitanja_round_advance_to_eleven`; CI za ove poslednje izmene još treba ponovo da se potvrdi.
+Na osnovu ranije odobrenog pravila usklađen je serverski engine: 11 pitanja po partiji, 10 sekundi po pitanju, +6 za tačan odgovor, 0 za netačan, maksimalno 66. Isti odgovor se prihvata samo jednom. Usklađeni su i serverski skor constraint (66 poena) i automatski prelaz kroz 11 pitanja. Migracije: `align_pitanja_eleven_questions_six_points`, `align_pitanja_round_advance_to_eleven`, `raise_pitanja_round_score_cap_to_66`. Live SQL provera potvrđuje 11 zadataka, +6/0 i CHECK limit 66.
+
+Kombinacije su prebačene na algoritamsko generisanje četiri simbola i tajne kombinacije; više ne zavise od `public.tasks`. Uklonjen je i pogrešan zahtev za 500 ručno unetih Kombinacija. Live SQL provera potvrđuje generator i readiness funkciju bez tog uslova. Migracija: `make_kombinacije_algorithmic`.
 
 ## Zašto provera sadržaja pada
 
