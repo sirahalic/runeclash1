@@ -4,7 +4,9 @@
 
 `supabase/seeds/approved-pitanja-151-349.json` sadrži 177 pitanja:
 - 148 iz ranije pregledanog paketa 151–300;
-- 29 iz izvornije potkrepljenog paketa 301–349.
+- 29 iz paketa 301–349 sa izvorima navedenim po pitanju.
+
+Kod paketa 151–300 `source_url` vodi do pregledanog CSV fajla, a ne do nezavisnog primarnog izvora za svako pitanje. Zato je taj skup označen kao ranije urednički pregledan, a ne kao nezavisno dokumentovan po pojedinačnom pitanju.
 
 Paket 1451–2200 nije uključen: trenutno je označen kao urednički pregledan/neaktivan, a nije za svako pitanje nezavisno potvrđen izvor.
 
@@ -27,7 +29,9 @@ node scripts/import-approved-questions.mjs supabase/seeds/approved-pitanja-151-3
 Tek nakon potvrde projekta i primene migracije:
 
 ```bash
-SUPABASE_URL="https://PROJECT_REF.supabase.co" \\\nSUPABASE_SERVICE_ROLE_KEY="..." \\\nnode scripts/import-approved-questions.mjs supabase/seeds/approved-pitanja-151-349.json --apply
+export SUPABASE_URL="https://PROJECT_REF.supabase.co"
+export SUPABASE_SERVICE_ROLE_KEY="..."
+node scripts/import-approved-questions.mjs supabase/seeds/approved-pitanja-151-349.json --apply
 ```
 
 ## Zaštitne mere
@@ -37,7 +41,7 @@ SUPABASE_URL="https://PROJECT_REF.supabase.co" \\\nSUPABASE_SERVICE_ROLE_KEY="..
 - Provera izvora, datuma provere, težine i srpskog prevoda.
 - RPC prima samo globalna pitanja discipline `pitanja` sa `active=false`.
 - Ceo batch se izvršava u jednoj PostgreSQL transakciji; greška prekida ceo uvoz.
-- Ponovni uvoz istog sadržaja je idempotentan; postojeći prevodi se porede, nedostajući se dopunjuju.
+- Ponovni uvoz istog sadržaja je idempotentan; postojeći prevodi se porede, a nedostajući dodaju.
 - ID sa drugim sadržajem ili konfliktan prevod prekida transakciju.
 - Duplikat sadržaja pod drugim ID-jem se preskače.
 - RPC nema DELETE/UPDATE putanju i dostupan je samo ulozi `service_role`.
@@ -45,4 +49,4 @@ SUPABASE_URL="https://PROJECT_REF.supabase.co" \\\nSUPABASE_SERVICE_ROLE_KEY="..
 
 ## Status
 
-Supabase MCP trenutno ne prikazuje nijedan projekat. Seed, migracija i importer se pripremaju u Git grani, ali nisu primenjeni na udaljenu bazu. Posle povezivanja projekta treba izvršiti SELECT kontrolu broja i statusa uvezenih redova.
+Supabase MCP trenutno ne prikazuje nijedan projekat. Seed, migracija i importer su pripremljeni u Git grani, ali nisu primenjeni na udaljenu bazu. Posle povezivanja projekta treba izvršiti SELECT kontrolu broja i statusa uvezenih redova.
