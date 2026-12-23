@@ -137,6 +137,7 @@ end $$;
 
 revoke all on function public.advance_match_round(uuid,uuid) from public,anon,authenticated;
 grant execute on function public.advance_match_round(uuid,uuid) to service_role;
+comment on table public.round_engine_registry is 'Each discipline is activated only after its own server engine and content have passed readiness checks.';
 comment on function public.advance_match_round(uuid,uuid) is
  'Service-role only. Advances a two-player match atomically after the current server round is finished; never skips an unready engine.';
 
