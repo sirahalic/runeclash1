@@ -66,5 +66,18 @@ Deno.serve(async (request: Request) => {
     return json(500, { error: "matchmaking_unavailable" });
   }
 
-  return json(200, rpc.data as Record<string, unknown>);
+  const result = rpc.data as Record<string, unknown>;
+  if (action === "join" && (result.status === "paired" || result.status === "matched") && typeof result.matchId === "string") {
+    const activation = await admin.rpc("activate_match_if_ready", { p_match_id: result.matchId });
+    if (activation.error) return json(500, { error: "match_activation_unavailable" });
+    const state = activation.data as Record<string, unknown>;
+    return json(200, {
+      ...result,
+      matchStatus: state.status,
+      currentRoundId: state.currentRoundId ?? null,
+      currentRoundType: state.currentRoundType ?? null,
+      deadlineAt: state.deadlineAt ?? null
+    });
+  }
+  return json(200, result);
 });
