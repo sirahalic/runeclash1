@@ -16,8 +16,8 @@ revoke all on public.slagalica_lexicon from anon, authenticated;
 
 create or replace function public.slagalica_tokens(p_word text)
 returns text[] language sql immutable strict set search_path=public,pg_temp as $$
- select coalesce(array_agg(m[1]),'{}'::text[])
- from regexp_matches(upper(p_word),'DŽ|LJ|NJ|[A-ZČĆŠĐŽ]','g') as m
+ select coalesce(array_agg(captures[1] order by ord),'{}'::text[])
+ from regexp_matches(upper(p_word),'DŽ|LJ|NJ|[A-ZČĆŠĐŽ]','g') with ordinality as matches(captures,ord)
 $$;
 
 create or replace function public.slagalica_start_round(p_match_id uuid,p_round_id uuid)
