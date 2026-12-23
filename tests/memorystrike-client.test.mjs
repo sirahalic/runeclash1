@@ -1,4 +1,3 @@
- assert.match(client,/serverOffsetMs=Date\.parse\(data\.serverNow\)/);
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
@@ -51,6 +50,7 @@ test("Edge Function authenticates the caller and never accepts a player id",()=>
 });
 test("online screen renders server board, server deadline and locks a single answer",()=>{
  assert.match(client,/Date\.parse\(data\.deadlineAt\|\|/);
+ assert.match(client,/serverOffsetMs=Date\.parse\(data\.serverNow\)/);
  assert.match(client,/crypto\.randomUUID\(\)/);
  assert.match(client,/document\.querySelectorAll\("\[data-memorystrike-answer\]"\)\.forEach\(b=>b\.disabled=true\)/);
  assert.match(client,/supabase\.functions\.invoke\("memorystrike"/);
