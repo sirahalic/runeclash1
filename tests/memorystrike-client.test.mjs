@@ -11,12 +11,16 @@ const matchmaking=await readFile(new URL("../src/runeclash-matchmaking.js",impor
 test("MemoryStrike uses the approved server-controlled level and answer timings",()=>{
  for(const seconds of [12,18,20,25,30,35]) assert.match(migration,new RegExp(String(seconds)));
  assert.match(migration,/clock_timestamp\(\)/);
+ assert.match(migration,/deadline_at=s\.deadline_at\+/);
  assert.match(migration,/deadline_at=v_now\+interval '296 seconds'/);
 });
-test("each level has three tasks and level points are awarded only after all three are correct",()=>{
- assert.match(migration,/jsonb_build_array\(public\.memorystrike_build_level\(0\),public\.memorystrike_build_level\(1\),public\.memorystrike_build_level\(2\)\)/);
- assert.match(migration,/if p_question_index<2 then/);
- assert.match(migration,/v_points:=\(p_level_index\+1\)\*10/);
+test("both players use shared absolute deadlines and three tasks per level",()=>{
+ assert.match(migration,/values\(p_round_id,m\.player_a,0,0,'display',v_now\+interval '12 seconds'\)/);
+ assert.match(migration,/while s\.status='active'.*v_loops<7/s);
+ assert.match(migration,/question_index=question_index\+1/);
+ assert.match(migration,/correct_count=correct_count\+1/);
+ assert.match(migration,/if not s\.level_failed and s\.correct_count=3 then/);
+ assert.match(migration,/v_points:=\(s\.level_index\+1\)\*10/);
  assert.match(migration,/total_score integer not null default 0 check \(total_score between 0 and 60\)/);
 });
 test("answer keys stay in server state and are not returned by the state RPC",()=>{
@@ -24,7 +28,7 @@ test("answer keys stay in server state and are not returned by the state RPC",()
  assert.match(migration,/'answer',v_answer_text/);
  assert.match(migration,/'answer',v_symbol/);
  assert.doesNotMatch(stateFn,/v_task->>'answer'/);
- assert.match(stateFn,/'options',v_task->'options'/);
+ assert.match(stateFn,/'options',case when s\.level_failed/);
 });
 test("each player gets one immutable answer per level task and retries are idempotent",()=>{
  assert.match(migration,/memorystrike_one_answer_per_task/);
@@ -33,9 +37,9 @@ test("each player gets one immutable answer per level task and retries are idemp
  assert.match(migration,/return jsonb_build_object\('duplicate',true/);
 });
 test("wrong answers and expired question windows end the current level without points",()=>{
- assert.match(migration,/else\s+update public\.memorystrike_player_states set level_index/);
+ assert.match(migration,/set level_failed=true/);
  assert.match(migration,/v_now>=s\.deadline_at/);
- assert.match(migration,/status=case when p_level_index<2 then 'active' else 'finished' end/);
+ assert.match(migration,/level_failed=false/);
 });
 test("Edge Function authenticates the caller and never accepts a player id",()=>{
  assert.match(edge,/auth\.getUser/);
@@ -50,6 +54,8 @@ test("online screen renders server board, server deadline and locks a single ans
  assert.match(client,/supabase\.functions\.invoke\("memorystrike"/);
  assert.match(client,/data\.phase==="display"/);
  assert.match(client,/data\.phase==="question"/);
+ assert.match(client,/data\.hasAnswered/);
+ assert.match(client,/Čekamo kraj zajedničkog vremenskog prozora/);
 });
 test("game lobby and matchmaking can open the MemoryStrike online screen",()=>{
  assert.match(html,/id="memorystrikeOnline"/);
