@@ -106,7 +106,7 @@ begin
  if r.status='finished' then
    select coalesce(jsonb_agg(jsonb_build_object('word',word,'letters',token_count) order by token_count desc,word),'[]'::jsonb)
    into best from (select word,cardinality(public.slagalica_tokens(word)) as token_count from public.slagalica_lexicon where approved
-   and cardinality(public.slagalica_tokens(word))=token_count
+   and cardinality(public.slagalica_tokens(word))=public.slagalica_lexicon.token_count
    and not exists(select 1 from (select tok,count(*) n from unnest(public.slagalica_tokens(word)) tok group by tok) need
    where need.n>(select count(*) from jsonb_array_elements_text(r.server_state->'tiles') t where t.value=need.tok))
    order by token_count desc,word limit 3) q;
