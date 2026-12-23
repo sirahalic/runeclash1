@@ -31,10 +31,10 @@ Deno.serve(async (request: Request) => {
     return json(400, { error: "invalid_json" });
   }
 
-  const allowed = new Set(["action", "arenaScope"]);
+  const allowed = new Set(["action", "arenaScope", "matchId"]);
   if (Object.keys(body).some((key) => !allowed.has(key))) return json(400, { error: "unexpected_fields" });
   const action = body.action;
-  if (action !== "join" && action !== "leave") return json(400, { error: "invalid_action" });
+  if (action !== "join" && action !== "leave" && action !== "state") return json(400, { error: "invalid_action" });\n  if (action === "state" && (typeof body.matchId !== "string" || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(body.matchId))) return json(400, { error: "invalid_match_id" });
   if (action === "join" && body.arenaScope !== "local" && body.arenaScope !== "global") {
     return json(400, { error: "invalid_arena_scope" });
   }
