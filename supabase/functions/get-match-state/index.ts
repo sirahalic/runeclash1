@@ -82,11 +82,12 @@ Deno.serve(async (request: Request) => {
   }
 
   let roundScores: Record<string, number> = {};
-  if (activeRound?.round_type === "pitanja") {
+  const pitanjaRound = rounds.find((round) => round.round_type === "pitanja");
+  if (pitanjaRound) {
     const { data: scoreRows, error: scoreError } = await admin
       .from("match_round_player_scores")
       .select("player_id,score")
-      .eq("round_id", activeRound.id);
+      .eq("round_id", pitanjaRound.id);
     if (scoreError) return json(500, { error: "scores_unavailable" });
     for (const row of scoreRows ?? []) roundScores[row.player_id] = row.score;
   }
