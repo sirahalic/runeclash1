@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 
 const migration=await readFile(new URL("../supabase/migrations/202612230021_asocijacije_server_engine.sql",import.meta.url),"utf8");
 const orchestration=await readFile(new URL("../supabase/migrations/202612230022_asocijacije_orchestration.sql",import.meta.url),"utf8");
-const gate=await readFile(new URL("../supabase/migrations/202612230023_asocijacije_readiness_gate.sql",import.meta.url),"utf8");
+const gate=await readFile(new URL("../supabase/migrations/20261223040412_adjust_spojnice_asocijacije_content_targets.sql",import.meta.url),"utf8");
 const edge=await readFile(new URL("../supabase/functions/asocijacije/index.ts",import.meta.url),"utf8");
 const client=await readFile(new URL("../src/runeclash-asocijacije.js",import.meta.url),"utf8");
 const matchmaking=await readFile(new URL("../src/runeclash-matchmaking.js",import.meta.url),"utf8");
@@ -34,10 +34,10 @@ test("Asocijacije is activated at round six with the approved 75-second limit",(
  assert.match(matchmaking,/currentRoundType === "asocijacije"/);
  assert.match(html,/runeclash-asocijacije\.js/);
 });
-test("Asocijacije readiness requires 500 valid four-column tasks",()=>{
+test("Asocijacije readiness requires 300 valid four-column tasks",()=>{
  assert.match(gate,/p_round_type='asocijacije'/);
  assert.match(gate,/jsonb_array_length\(t\.payload->'columns'\)=4/);
- assert.match(gate,/\)<500 then raise exception 'asocijacije_content_not_ready'/);
+ assert.match(gate,/\)<300 then raise exception 'asocijacije_content_not_ready'/);
 });
 test("Asocijacije Edge Function authenticates the user and verifies match membership",()=>{
  assert.match(edge,/auth\.auth\.getUser/);
