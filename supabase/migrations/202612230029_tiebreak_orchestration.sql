@@ -18,7 +18,7 @@ begin
  select * into m from public.matches where id=p_match_id for update;
  if not found or p_player_id not in(m.player_a,m.player_b) then raise exception 'match_not_found'; end if;
  if m.status='finished' then
-  return jsonb_build_object('status','finished','matchId',p_match_id,'scores',m.scores);
+  return jsonb_build_object('status','finished','matchId',p_match_id,'scores',m.scores,'winnerId',m.winner_id,'finishReason',m.finish_reason);
  end if;
  if m.status<>'active' then
   return jsonb_build_object('status',m.status,'matchId',p_match_id);
