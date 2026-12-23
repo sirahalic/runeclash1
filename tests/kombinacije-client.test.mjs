@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 const client=await readFile(new URL("../src/runeclash-kombinacije.js",import.meta.url),"utf8");
+const algorithm=await readFile(new URL("../supabase/migrations/20261223040303_make_kombinacije_algorithmic.sql",import.meta.url),"utf8");
 const engine=await readFile(new URL("../supabase/migrations/202612230014_kombinacije_server_engine.sql",import.meta.url),"utf8");
 const edge=await readFile(new URL("../supabase/functions/kombinacije/index.ts",import.meta.url),"utf8");
 const html=await readFile(new URL("../index.html",import.meta.url),"utf8");
@@ -28,3 +29,5 @@ test("Kombinacije secrets are never returned by state RPC",()=>{
 test("Kombinacije module is loaded by the application shell",()=>{
  assert.match(html,/src="\/src\/runeclash-kombinacije\.js"/);
 });
+
+test("Kombinacije generates a four-symbol secret without task-bank records",()=>{ assert.ok(algorithm.includes("floor(random()*4)")); assert.ok(algorithm.includes("kombinacije-v2")); assert.ok(!algorithm.includes("kombinacije_content_not_ready")); assert.ok(!algorithm.includes("from public.tasks")); });
