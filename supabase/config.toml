@@ -1,4 +1,4 @@
-project_id = "runeclash"
+project_id = "zssloxhbxovsjotjfxxd"
 
 [functions.get-match-state]
 verify_jwt = true
