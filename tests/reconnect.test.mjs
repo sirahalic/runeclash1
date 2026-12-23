@@ -26,5 +26,6 @@ test("Match advancement checks presence before moving to another discipline",()=
 test("Client displays reconnect countdown and continues polling authoritative state",()=>{
  assert.match(client,/state\.status === "reconnect_grace"/);
  assert.match(client,/state\.remainingMs/);
+ assert.match(client,/mountedRoundKey = "";\s*stopDiscipline\(\);/);
  assert.match(client,/setInterval\(\(\) => void syncMatchState\(\), 1000\)/);
 });
