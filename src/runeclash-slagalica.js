@@ -1,0 +1,37 @@
+import { createClient } from "@supabase/supabase-js";
+const url=import.meta.env.VITE_SUPABASE_URL,key=import.meta.env.VITE_SUPABASE_ANON_KEY;
+const supabase=url&&key?createClient(url,key,{auth:{persistSession:true,autoRefreshToken:true}}):null;
+const $=s=>document.querySelector(s),escapeHtml=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let matchId="",roundId="",timer=null,locked=false,tiles=[],picked=[];
+function stop(){if(timer)clearInterval(timer);timer=null}
+function render(title,desc,body){if(window.RuneClashSlagalicaRender)window.RuneClashSlagalicaRender(title,desc,body);else $("#app").innerHTML='<section class="panel"><h2>'+title+'</h2><p>'+desc+'</p>'+body+'</section>'}
+async function ensureSession(){if(!supabase)throw Error("Nedostaje Supabase konfiguracija.");let {data,error}=await supabase.auth.getSession();if(error)throw error;if(!data.session){({data,error}=await supabase.auth.signInAnonymously());if(error)throw error}if(!data.session?.user)throw Error("Nije dostupna korisnička sesija.")}
+async function request(action,extra={}){const {data,error}=await supabase.functions.invoke("slagalica",{body:{action,matchId,roundId,...extra}});if(error)throw error;if(data?.error)throw Error(data.error);return data}
+function show(data){
+ tiles=data.tiles||[];locked=Boolean(data.hasAnswered)||data.roundStatus!=="active";picked=[];
+ const deadline=Date.parse(data.deadlineAt);
+ render("🔤 Slagalica","45 sekundi · 12 pločica · 5 poena po slovu · najviše 60",`
+ <div class="row"><span class="badge">SERVER-SKI DUEL</span><b class="timer" id="slagalicaClock">45.0 s</b></div>
+ <div class="stats"><div class="stat"><span class="muted tiny">TI · RUNDA</span><strong>${Number(data.scores?.you||0)}</strong></div><div class="stat"><span class="muted tiny">PROTIVNIK</span><strong>${Number(data.scores?.opponent||0)}</strong></div></div>
+ <div class="letters" id="slagalicaTiles">${tiles.map((t,i)=>'<button class="letter" data-tile="'+i+'" '+(locked?'disabled':'')+'>'+escapeHtml(t)+'</button>').join("")}</div>
+ <div class="slots" id="slagalicaWord"></div>
+ <p class="tiny muted" id="slagalicaStatus">${data.hasAnswered?"Odgovor je trajno zaključan.":locked?"Runda još nije aktivna ili je završena.":"Izaberi pločice redom. Svaka se koristi samo jednom."}</p>
+ <div class="row"><button id="slagalicaUndo" ${locked?'disabled':''}>Vrati poslednju</button><button id="slagalicaSubmit" class="gold" ${locked?'disabled':''}>Potvrdi reč</button></div>
+ ${data.roundStatus==="finished"?'<div class="divider"></div><h3>Vaša reč</h3><p><b>'+escapeHtml(data.answer?.word||"Bez predaje")+'</b> · '+Number(data.answer?.points||0)+' poena</p><h3>Najduže reči računara</h3><ol>'+(data.computerSolutions||[]).map(x=>'<li>'+escapeHtml(x.word)+' ('+x.letters+' slova)</li>').join("")+'</ol>':""}
+ <p class="tiny muted">Server proverava reč, rok i bodove. Posle potvrde nema izmene.</p>`);
+ const paintWord=()=>{$("#slagalicaWord").innerHTML=picked.map(i=>'<button class="slot">'+escapeHtml(tiles[i])+'</button>').join("");document.querySelectorAll("[data-tile]").forEach(b=>b.disabled=locked||picked.includes(+b.dataset.tile))};
+ document.querySelectorAll("[data-tile]").forEach(b=>b.onclick=()=>{if(!locked&&!picked.includes(+b.dataset.tile)){picked.push(+b.dataset.tile);paintWord()}});
+ $("#slagalicaUndo")?.addEventListener("click",()=>{if(!locked){picked.pop();paintWord()}});
+ $("#slagalicaSubmit")?.addEventListener("click",submitAnswer);
+ const tick=()=>{const left=Math.max(0,(deadline-Date.now())/1000),clock=$("#slagalicaClock");if(clock)clock.textContent=left.toFixed(1)+" s";if(left<=0){locked=true;document.querySelectorAll("[data-tile],#slagalicaSubmit,#slagalicaUndo").forEach(b=>b.disabled=true);const s=$("#slagalicaStatus");if(s)s.textContent="Vreme je isteklo. Čekam konačno stanje servera."}};
+ paintWord();tick();stop();if(!locked)timer=setInterval(tick,100);
+}
+async function submitAnswer(){if(locked||!picked.length)return;locked=true;document.querySelectorAll("[data-tile],#slagalicaSubmit,#slagalicaUndo").forEach(b=>b.disabled=true);const status=$("#slagalicaStatus");if(status)status.textContent="Šaljem odgovor serveru…";stop();try{const result=await request("submit",{tileIndices:picked,idempotencyKey:crypto.randomUUID()});if(status)status.textContent=(result.valid?"Ispravna reč! ":"Reč nije u odobrenom rečniku. ")+(result.awardedPoints>=0?"+":"")+result.awardedPoints+" poena. Odgovor je zaključan.";await refresh()}catch(e){if(status)status.textContent="Predaja nije potvrđena: "+(e.message||"greška servera")}}
+async function refresh(){const data=await request("state");show(data);if(data.roundStatus==="finished")stop()}
+export const RuneClashSlagalica={
+ async mount(options={}){stop();window.RuneClashSlagalicaRender=options.render;render("🔤 Slagalica · Online","Poveži se sa aktivnom rundom na Supabase serveru.",'<label class="tiny muted" for="slagalicaMatchId">ID aktivnog meča</label><input id="slagalicaMatchId" class="wide" placeholder="UUID meča"><label class="tiny muted" for="slagalicaRoundId">ID runde Slagalica</label><input id="slagalicaRoundId" class="wide" placeholder="UUID runde"><button id="slagalicaConnect" class="primary wide" style="margin-top:10px">Poveži Slagalicu</button><p id="slagalicaStatus" class="tiny muted"></p>');
+ $("#slagalicaConnect")?.addEventListener("click",async()=>{matchId=$("#slagalicaMatchId").value.trim();roundId=$("#slagalicaRoundId").value.trim();const status=$("#slagalicaStatus");try{if(!/^[0-9a-f-]{36}$/i.test(matchId)||!/^[0-9a-f-]{36}$/i.test(roundId))throw Error("Unesi oba ispravna UUID identifikatora.");await ensureSession();const data=await request("state");if(data.roundStatus==="active"&&!data.tiles){await request("start");}await refresh();timer=setInterval(()=>refresh().catch(()=>{}),1000)}catch(e){if(status)status.textContent=e.message||"Povezivanje nije uspelo."}});
+ },
+ stop
+};
+window.RuneClashSlagalica=RuneClashSlagalica;
