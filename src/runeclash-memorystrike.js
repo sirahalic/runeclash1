@@ -27,7 +27,7 @@ function show(data){
  if(data.phase==="display"){
   const cells=(data.board||[]).map(v=>'<div class="stat" style="padding:clamp(6px,2vw,13px) 1px;font-size:clamp(18px,5vw,28px);min-width:0">'+esc(v)+'</div>').join("");
   body='<div class="row"><span class="badge">ZAPAMTI RASPORED</span><b class="timer" id="memorystrikeClock">-- s</b></div>'+
-   '<div class="stats"><div class="stat"><span class="tiny muted">NIVO</span><strong>'+level+'/3</strong></div><div class="stat"><span class="tiny muted">VREDNOST NIVOA</span><strong>'+points+'</strong></div></div>'+
+   '<div class="stats"><div class="stat"><span class="tiny muted">NIVO</span><strong>'+level+'/3</strong></div><div class="stat"><span class="tiny muted">VREDNOST NIVOA</span><strong>'+points+'</strong></div><div class="stat"><span class="tiny muted">TI · RUNDA</span><strong>'+Number(data.roundScore||0)+'</strong></div><div class="stat"><span class="tiny muted">PROTIVNIK</span><strong>'+Number(data.opponentScore||0)+'</strong></div></div>'+
    '<div style="display:grid;grid-template-columns:repeat('+Number(data.cols||4)+',minmax(0,1fr));gap:5px;margin:14px 0">'+cells+'</div>'+
    '<p class="tiny muted">Zapamti simbole i njihove pozicije. Pitanja počinju kada istekne serversko vreme prikaza.</p>';
  }else if(data.phase==="question"){
