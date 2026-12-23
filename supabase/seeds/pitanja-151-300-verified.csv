@@ -1,0 +1,149 @@
+index,id,kategorija,tezina,tezina_opis,pitanje,opcija_A,opcija_B,opcija_C,opcija_D,tacan_odgovor_slovo,tacan_odgovor_tekst
+0,151,Geografija,1,Lako,Koji je glavni grad Španije?,Barselona,Valensija,Madrid,Sevilja,C,Madrid
+1,152,Geografija,1,Lako,Na kom kontinentu se nalazi reka Amazon?,Africi,Aziji,Južnoj Americi,Severnoj Americi,C,Južnoj Americi
+2,153,Geografija,1,Lako,Koji je najviši planinski vrh na svetu?,K2,Mont Everest,Kilimandžaro,Mon Blan,B,Mont Everest
+3,154,Geografija,1,Lako,Koja država ima oblik čizme?,Grčka,Španija,Italija,Portugalija,C,Italija
+4,155,Geografija,1,Lako,Koji je glavni grad Egipta?,Aleksandrija,Kairo,Giza,Luksor,B,Kairo
+5,156,Geografija,1,Lako,Koja reka protiče kroz Beograd i uliva se u Dunav?,Tisa,Morava,Sava,Drina,C,Sava
+6,157,Geografija,1,Lako,Koji je najveći kontinent na Zemlji po površini?,Afrika,Severna Amerika,Azija,Evropa,C,Azija
+7,158,Geografija,1,Lako,Koji je glavni grad Japana?,Kjoto,Osaka,Tokio,Hirošima,C,Tokio
+8,159,Geografija,2,Srednje,Koji kanal povezuje Sredozemno i Crveno more?,Panamski,Suecki,Kilski,Korintski,B,Suecki
+9,160,Geografija,2,Srednje,Koje dve države u Južnoj Americi nemaju izlaz na more?,Čile i Peru,Bolivija i Paragvaj,Urugvaj i Paragvaj,Ekvador i Bolivija,B,Bolivija i Paragvaj
+10,161,Geografija,2,Srednje,Koji je glavni grad Madagaskara?,Maputo,Najrobi,Antananarivo,Lusaka,C,Antananarivo
+11,162,Geografija,2,Srednje,Koji vulkan na Siciliji je najaktivniji u Evropi?,Vezuv,Stromboli,Etna,Vulkano,C,Etna
+12,163,Geografija,2,Srednje,Koje more razdvaja Italiju i Balkansko poluostrvo?,Tirensko,Jonsko,Jadransko,Egejsko,C,Jadransko
+13,164,Geografija,2,Srednje,Koji je najseverniji glavni grad suverene države na svetu?,Oslo,Helsinki,Rejkjavik,Stokholm,C,Rejkjavik
+14,165,Geografija,2,Srednje,Kroz koju pustinju protiče reka Okavango?,Saharu,Namib,Kalahari,Gobi,C,Kalahari
+15,166,Geografija,2,Srednje,Koji planinski venac razdvaja Francusku i Španiju?,Alpi,Pirineji,Apenini,Karpati,B,Pirineji
+16,167,Geografija,2,Srednje,Koja je najduža reka koja se uliva u Kaspijsko jezero?,Ural,Volga,Kura,Terek,B,Volga
+17,168,Geografija,3,Teško,Kako se zove moreuz između Sumatre i Malezijskog poluostrva?,Sunda prolaz,Malajski prolaz,Lombok prolaz,Makasarski prolaz,B,Malajski prolaz
+18,169,Geografija,3,Teško,Koji je administrativni glavni grad Šri Lanke?,Kolombo,Kandi,Šri Džajavardenepura Kote,Gale,C,Šri Džajavardenepura Kote
+19,170,Geografija,3,Teško,Koja reka nastaje spajanjem reka Brigah i Breg u Švarcvaldu?,Rajna,Majna,Dunav,Elba,C,Dunav
+20,171,Geografija,3,Teško,Koja je najjužnija suverena država na svetu po geografskoj širini?,Novi Zeland,Argentina,Čile,Južnoafrička Republika,C,Čile
+21,172,Geografija,3,Teško,Kako se zove zaliv koji razdvaja Švedsku i Finska?,Finski zaliv,Riški zaliv,Botnički zaliv,Gdanjski zaliv,C,Botnički zaliv
+22,173,Geografija,3,Teško,Koji arhipelag u Pacifiku je nekada nosio naziv Sendvička ostrva?,Fidži,Samoa,Havajska ostrva,Tonga,C,Havajska ostrva
+23,174,Geografija,3,Teško,Koja je najmanja država na afričkom kopnu?,Džibuti,Gambija,Esvatini,Lesoto,B,Gambija
+24,175,Geografija,3,Teško,U kojoj državi se nalazi pustinja Gobi (pored Kine)?,Kazahstanu,Mongoliji,Uzbekistanu,Turkmenistanu,B,Mongoliji
+25,176,Istorija,1,Lako,Koje godine je počeo Drugi svetski rat?,1937.,1939.,1941.,1945.,B,1939.
+26,177,Istorija,1,Lako,Ko je bio prvi predsednik Sjedinjenih Američkih Država?,Tomas Džeferson,Abraham Linkoln,Džordž Vašington,Džon Adams,C,Džordž Vašington
+27,178,Istorija,1,Lako,U kojoj zemlji su izgrađene čuvene piramide u Gizi?,Iraku,Meksiku,Egiptu,Peruu,C,Egiptu
+28,179,Istorija,1,Lako,Koji srpski srednjovekovni vladar je krunisan za cara 1346. godine?,Stefan Nemanja,Kralj Milutin,Stefan Dušan,Knez Lazar,C,Stefan Dušan
+29,180,Istorija,1,Lako,Ko je bio vođa Drugog srpskog ustanka 1815. godine?,Karađorđe,Miloš Obrenović,Vuk Karadžić,Ilija Garašanin,B,Miloš Obrenović
+30,181,Istorija,1,Lako,Kako se zvao čuveni putnički brod koji je potonuo 1912. godine?,Luzitanija,Titanik,Britanik,Olimpik,B,Titanik
+31,182,Istorija,1,Lako,Koja drevna civilizacija je organizovala prve Olimpijske igre?,Rimljani,Egipćani,Stari Grci,Persijanci,C,Stari Grci
+32,183,Istorija,1,Lako,Koje godine je čovek prvi put sleteo na Mesec?,1965.,1969.,1971.,1975.,B,1969.
+33,184,Istorija,2,Srednje,Ko je bio vođa kartaginske vojske koji je prešao Alpe sa slonovima?,Hamilkar,Hasdrubal,Hanibal,Scipion,C,Hanibal
+34,185,Istorija,2,Srednje,Koje godine je održan Berlinski kongres na kom je priznata nezavisnost Srbije?,1856.,1878.,1908.,1912.,B,1878.
+35,186,Istorija,2,Srednje,Koja je bila poslednja aktivna vladarka drevnog Egipta iz dinastije Ptolemejida?,Nefertiti,Hatšepsut,Kleopatra VII,Berenika,C,Kleopatra VII
+36,187,Istorija,2,Srednje,Koje godine je izvršena Oktobarska revolucija u Rusiji?,1905.,1914.,1917.,1922.,C,1917.
+37,188,Istorija,2,Srednje,Koja bitka iz 1942–1943. predstavlja prekretnicu na Istočnom frontu?,Kurska bitka,Staljingradska bitka,Bitka za Moskvu,Bitka za Berlin,B,Staljingradska bitka
+38,189,Istorija,2,Srednje,Ko je osnovao Mongolsko carstvo početkom XIII veka?,Kublaj-kan,Džingis-kan,Tamerlan,Ogedej-kan,B,Džingis-kan
+39,190,Istorija,2,Srednje,Koje godine je osnovan vojni savez NATO?,1945.,1949.,1955.,1961.,B,1949.
+40,191,Istorija,2,Srednje,Ko je bio otac Svetog Save (Rastka Nemanjića)?,Stefan Prvovenčani,Stefan Nemanja,Vukan Nemanjić,Uroš I,B,Stefan Nemanja
+41,192,Istorija,2,Srednje,Koji rimski car je kodifikovao rimsko pravo u 'Corpus Iuris Civilis'?,Konstantin,Teodosije,Justinijan I,Marko Aurelije,C,Justinijan I
+42,193,Istorija,3,Teško,U kom gradu je 1415. godine spaljen češki reformator Jan Hus?,Pragu,Beču,Konstancu,Nirnbergu,C,Konstancu
+43,194,Istorija,3,Teško,Ko je bio štampar prve srpske ćirilične knjige 'Oktoih prvoglasnik' 1494.?,Vuk Karadžić,Jeromonah Makarije,Božidar Vuković,Sava Mrkalj,B,Jeromonah Makarije
+44,195,Istorija,3,Teško,Koje godine je održana Bitka kod Austerlica (Bitka tri cara)?,1800.,1805.,1812.,1815.,B,1805.
+45,196,Istorija,3,Teško,Kako se zvao sovjetski svemirski brod u kom je leteo Jurij Gagarin?,Sojuz 1,Sputnjik 2,Vostok 1,Voshod 1,C,Vostok 1
+46,197,Istorija,3,Teško,Koja civilizacija je izgradila grad Čičen Ica na Jukatanu?,Asteci,Inke,Maje,Tolteci,C,Maje
+47,198,Istorija,3,Teško,Kako se zvao američki program ekonomske obnove Evrope posle Drugog svetskog rata?,Trumanova doktrina,Maršalov plan,Nju dil,Kejnsov plan,B,Maršalov plan
+48,199,Istorija,3,Teško,Koja civilizacija je prva izumela klinasto pismo u Mesopotamiji?,Asirci,Vavilonci,Sumeri,Akađani,C,Sumeri
+49,200,Istorija,3,Teško,Ko je bio pisac Sretenjskog ustava iz 1835. godine?,Ilija Garašanin,Dimitrije Davidović,Jovan Sterija Popović,Avram Petronijević,B,Dimitrije Davidović
+50,201,Nauka i priroda,1,Lako,Koja je hemijska formula vode?,CO2,H2O,O2,NaCl,B,H2O
+51,202,Nauka i priroda,1,Lako,Koliko planeta ima u Sunčevom sistemu?,7,8,9,10,B,8
+52,203,Nauka i priroda,1,Lako,Koji organ pumpa krv kroz ljudsko telo?,Pluća,Jetra,Srce,Bubrezi,C,Srce
+53,204,Nauka i priroda,1,Lako,Koja je najbliža zvezda Zemlji?,Proksima Kentauri,Sirijus,Sunce,Severnjača,C,Sunce
+54,205,Nauka i priroda,1,Lako,Koji hemijski element ima simbol Fe?,Fluor,Fosfor,Gvožđe,Francijum,C,Gvožđe
+55,206,Nauka i priroda,1,Lako,Koja životinja je najveći sisar na svetu?,Afrički slon,Plavi kit,Beli medved,Žirafa,B,Plavi kit
+56,207,Nauka i priroda,1,Lako,Na koliko stepeni Celzijusa ključa čista voda na normalnom pritisku?,90 °C,95 °C,100 °C,110 °C,C,100 °C
+57,208,Nauka i priroda,1,Lako,Koji je hemijski naziv za kuhinjsku so?,Kalcijum-karbonat,Natrijum-hlorid,Kalijum-hlorid,Natrijum-bikarbonat,B,Natrijum-hlorid
+58,209,Nauka i priroda,2,Srednje,Koja je najduža i najjača kost u ljudskom telu?,Goljenična kost,Nadlaktica,Butna kost,Karlica,C,Butna kost
+59,210,Nauka i priroda,2,Srednje,Koji naučnik je postavio teoriju opšte relativnosti 1915. godine?,Isak Njutn,Nils Bor,Albert Ajnštajn,Maks Plank,C,Albert Ajnštajn
+60,211,Nauka i priroda,2,Srednje,Koliko pari rebara ima prosečan odrastao čovek?,10,11,12,14,C,12
+61,212,Nauka i priroda,2,Srednje,Koja legura nastaje mešanjem bakra i kalaja?,Mesing,Čelik,Bronza,Duraluminijum,C,Bronza
+62,213,Nauka i priroda,2,Srednje,Koji gas se koristi kao nezapaljiva zamena za vodonik u balonima?,Azot,Argon,Helijum,Neon,C,Helijum
+63,214,Nauka i priroda,2,Srednje,Koja planeta Sunčevog sistema ima najkraći dan (najbrže rotira)?,Merkur,Mars,Jupiter,Saturn,C,Jupiter
+64,215,Nauka i priroda,2,Srednje,Koja čestica u atomskom jezgru nema električni naboj?,Proton,Elektron,Neutron,Pozitron,C,Neutron
+65,216,Nauka i priroda,2,Srednje,Kako se zove jedinica za merenje jačine zvuka?,Herc,Decibel,Paskal,Lumen,B,Decibel
+66,217,Nauka i priroda,2,Srednje,Koji deo ljudskog oka je zadužen za prepoznavanje boja?,Štapići,Čepići,Rožnjača,Zenica,B,Čepići
+67,218,Nauka i priroda,3,Teško,Ko je otkrio zakon elektromagnetne indukcije 1831. godine?,Džejms Maksvel,Majkl Faradej,Andre-Mari Amper,Alesandro Volta,B,Majkl Faradej
+68,219,Nauka i priroda,3,Teško,Koji naučnik je otkrio radioaktivnost uranijuma 1896. godine?,Pjer Kiri,Anri Bekerel,Vilhelm Rendgen,Ernest Raderford,B,Anri Bekerel
+69,220,Nauka i priroda,3,Teško,Koja kiselina se nalazi u ljudskom želucu?,Sumporna,Azotna,Hlorovodonična,Sirćetna,C,Hlorovodonična
+70,221,Nauka i priroda,3,Teško,Ko je formulisao tri zakona planetarnog kretanja?,Nikola Kopernik,Galileo Galilej,Johanes Kepler,Tiho Brahe,C,Johanes Kepler
+71,222,Nauka i priroda,3,Teško,Koji deo mozga prvenstveno kontroliše ravnotežu i koordinaciju?,Veliki mozak,Mali mozak,Produžena moždina,Hipotalamus,B,Mali mozak
+72,223,Nauka i priroda,3,Teško,Ko je razvio prvu uspešnu vakcinu protiv velikih boginja 1796. godine?,Luj Paster,Edvard Džener,Robert Koh,Jonas Salk,B,Edvard Džener
+73,224,Nauka i priroda,3,Teško,Kako se naziva fenomen prelamanja svetlosti pri prelasku iz jedne sredine u drugu?,Difrakcija,Refleksija,Refrakcija,Disperzija,C,Refrakcija
+74,226,Književnost i umetnost,1,Lako,Ko je napisao bajku 'Ružno pače'?,Braća Grim,Hans Kristijan Andersen,Šarl Pero,Oskar Vajld,B,Hans Kristijan Andersen
+75,227,Književnost i umetnost,1,Lako,Ko je napisao ep 'Ilijada' i 'Odiseja'?,Sofokle,Euripid,Homer,Vergilije,C,Homer
+76,228,Književnost i umetnost,1,Lako,Ko je autor tragedije 'Romeo i Julija'?,Kristofer Marlou,Vilijam Šekspir,Džon Milton,Ben Džonson,B,Vilijam Šekspir
+77,229,Književnost i umetnost,1,Lako,Koji srpski pisac je napisao 'Prokletu avliju'?,Miloš Crnjanski,Ivo Andrić,Branko Ćopić,Danilo Kiš,B,Ivo Andrić
+78,230,Književnost i umetnost,1,Lako,Ko je napisao roman 'Mali princ'?,Žil Vern,Antoan de Sent Egziperi,Viktor Igo,Aleksandar Dima,B,Antoan de Sent Egziperi
+79,231,Književnost i umetnost,1,Lako,Koji kompozitor je napisao 'Devetu simfoniju' i 'Odu radosti'?,Mocart,Ludvig van Betoven,Franc Šubert,Johanes Brams,B,Ludvig van Betoven
+80,232,Književnost i umetnost,1,Lako,Ko je napisao roman 'Ana Karenjina'?,Fjodor Dostojevski,Lav Nikolajevič Tolstoj,Ivan Turgenjev,Anton Čehov,B,Lav Nikolajevič Tolstoj
+81,234,Književnost i umetnost,2,Srednje,Ko je napisao roman 'Seobe'?,Ivo Andrić,Miloš Crnjanski,Borislav Pekić,Dobrica Ćosić,B,Miloš Crnjanski
+82,235,Književnost i umetnost,2,Srednje,Ko je autor tragedije 'Faust'?,Fridrih Šiler,Johan Volfgang fon Gete,Hajnrih Hajne,Tomas Man,B,Johan Volfgang fon Gete
+83,236,Književnost i umetnost,2,Srednje,U kom gradu se nalazi čuveni muzej Prado?,Barseloni,Madridu,Lisabonu,Sevilji,B,Madridu
+84,237,Književnost i umetnost,2,Srednje,Kako se zove glavni junak romana 'Stranac' Albera Kamija?,Raskoljnikov,Merso,K.,Sartr,B,Merso
+85,238,Književnost i umetnost,2,Srednje,Ko je napisao satirične pripovetke 'Vođa' i 'Danga'?,Branislav Nušić,Radoje Domanović,Stevan Sremac,Laza Lazarević,B,Radoje Domanović
+86,239,Književnost i umetnost,2,Srednje,Ko je naslikao plafon Sikstinske kapele u Vatikanu?,Leonardo da Vinči,Mikelanđelo Buonaroti,Donatelo,Karavađo,B,Mikelanđelo Buonaroti
+87,240,Književnost i umetnost,2,Srednje,"Koji francuski filozof je izrekao 'Mislim, dakle postojim'?",Volter,Žan-Žak Ruso,Rene Dekart,Blez Paskal,C,Rene Dekart
+88,241,Književnost i umetnost,2,Srednje,Ko je napisao antičku tragediju 'Antigona'?,Eshil,Sofokle,Euripid,Aristofan,B,Sofokle
+89,242,Književnost i umetnost,2,Srednje,Koji slikar je bio jedan od najpoznatijih predstavnika nadrealizma?,Klod Mone,Salvador Dali,Pjer Ogist Renoar,Edvard Munk,B,Salvador Dali
+90,243,Književnost i umetnost,3,Teško,Ko je napisao zbirku pripovedaka 'Dekameron' u XIV veku?,Dante Aligijeri,Đovani Bokačo,Frančesko Petrarka,Ludoviko Ariosto,B,Đovani Bokačo
+91,244,Književnost i umetnost,3,Teško,Koji antički filozof je napisao dijalog 'Država' (Politeia)?,Sokrat,Platon,Aristotel,Epikur,B,Platon
+92,245,Književnost i umetnost,3,Teško,Ko je komponovao 'Nedovršenu simfoniju' (Simfoniju br. 8 u h-molu)?,Jozef Hajdn,Franc Šubert,Robert Šuman,Feliks Mendelson,B,Franc Šubert
+93,246,Književnost i umetnost,3,Teško,Koji je autor čuvene skulpture 'Mislilac'?,Antonio Kanova,Ogist Roden,Konstantin Brankuši,Alberto Đakometi,B,Ogist Roden
+94,247,Književnost i umetnost,3,Teško,Ko je napisao zbirku pesama 'Kora' 1953. godine?,Miodrag Pavlović,Vasko Popa,Branko Miljković,Stevan Raičković,B,Vasko Popa
+95,248,Književnost i umetnost,3,Teško,Koji nemački filozof je napisao 'Tako je govorio Zaratustra'?,Artur Šopenhauer,Fridrih Niče,Martin Hajdeger,Karl Marks,B,Fridrih Niče
+96,249,Književnost i umetnost,3,Teško,Ko je komponovao operu 'Čarobna frula'?,Đoakino Rosini,Volfgang Amadeus Mocart,Đuzepe Verdi,Rihard Vagner,B,Volfgang Amadeus Mocart
+97,250,Književnost i umetnost,3,Teško,"Koji umetnički pravac je dobio ime po slici Kloda Monea 'Impresija, rađanje sunca'?",Ekspresionizam,Impresionizam,Kubizam,Fovizam,B,Impresionizam
+98,251,Film i muzika,1,Lako,Ko je bio poznat kao 'Kralj popa'?,Elvis Prisli,Majkl Džekson,Prins,Džordž Majkl,B,Majkl Džekson
+99,252,Film i muzika,1,Lako,Kako se zove tajni agent 007 iz romana Ijana Fleminga?,Džejson Born,Itan Hant,Džejms Bond,Šerlok Holms,C,Džejms Bond
+100,253,Film i muzika,1,Lako,Koja pevačica izvodi naslovnu pesmu za film 'Titanik'?,Vitni Hjuston,Maraja Keri,Selin Dion,Madona,C,Selin Dion
+101,254,Film i muzika,1,Lako,"Koji reditelj je snimio filmove 'Ajkula', 'E.T.' i 'Park iz doba jure'?",Džordž Lukas,Stiven Spilberg,Džejms Kameron,Martin Skorseze,B,Stiven Spilberg
+102,255,Film i muzika,1,Lako,U kom fiktivnom gradu živi porodica Simpson?,Saut Park,Springfild,Kvahog,Gotam,B,Springfild
+103,256,Film i muzika,1,Lako,Koji animirani Diznijev film iz 1994. je inspirisan 'Hamletom'?,Aladin,Kralj lavova,Lepotica i zver,Herkul,B,Kralj lavova
+104,257,Film i muzika,1,Lako,Iz kog grada potiče čuveni bend The Beatles?,Londona,Mančestera,Liverpula,Birmingema,C,Liverpula
+105,258,Film i muzika,1,Lako,Ko je režirao film 'Maratonci trče počasni krug'?,Goran Paskaljević,Slobodan Šijan,Dušan Kovačević,Živojin Pavlović,B,Slobodan Šijan
+106,259,Film i muzika,2,Srednje,Ko je režirao kultni film 'Kum' (The Godfather) iz 1972.?,Martin Skorseze,Frensis Ford Kopola,Brajan de Palma,Serđo Leone,B,Frensis Ford Kopola
+107,260,Film i muzika,2,Srednje,Ko je bio pevač i gitarista američkog grandž benda Nirvana?,Edi Veder,Kris Kornel,Kurt Kobejn,Lejn Stejli,C,Kurt Kobejn
+108,261,Film i muzika,2,Srednje,Koji film Kristofera Nolana iz 2010. govori o ulasku u tuđe snove?,Interstelar,Početak (Inception),Memento,Prestiž,B,Početak (Inception)
+109,262,Film i muzika,2,Srednje,Kako se zove kontinent na kom se odvija veći deo serije 'Igra prestola'?,Esos,Vesteros,Sotoros,Međuzemlje,B,Vesteros
+110,263,Film i muzika,2,Srednje,Koja švedska grupa je pobedila na Evroviziji 1974. pesmom 'Waterloo'?,Roxette,Ace of Base,ABBA,Europe,C,ABBA
+111,264,Film i muzika,2,Srednje,Koji glumac igra glavnu ulogu u Skorsezeovom filmu 'Taksista'?,Al Paćino,Robert de Niro,Dastin Hofman,Harvi Kajtel,B,Robert de Niro
+112,265,Film i muzika,2,Srednje,Kako se zove čuvena operska kuća u Milanu?,Teatro di San Karlo,Milanska skala,La Feniče,Teatro Arđentina,B,Milanska skala
+113,266,Film i muzika,2,Srednje,Koji jugoslovenski film Gorana Markovića prati epidemiju variole u Beogradu?,Nacionalna klasa,Variola vera,Specijalno vaspitanje,Sabirni centar,B,Variola vera
+114,267,Film i muzika,2,Srednje,Koja pevačica drži rekord po broju osvojenih Gremi nagrada?,Tejlor Svift,Adel,Bijonse,Areta Frenklin,C,Bijonse
+115,268,Film i muzika,3,Teško,"Koji reditelj je snimio trilere 'Psiho', 'Vrtoglavica' i 'Ptice'?",Bili Vajlder,Alfred Hičkok,Roman Polanski,Fric Lang,B,Alfred Hičkok
+116,269,Film i muzika,3,Teško,Kako se zvao čuveni muzički festival održan u avgustu 1969. u državi Njujork?,Kočela,Monterej,Vudstok,Glastonberi,C,Vudstok
+117,270,Film i muzika,3,Teško,Koji kompozitor je autor čuvene muzike za vesterne Serđa Leonea?,Nino Rota,Enio Morikone,Henri Mančini,Moris Žar,B,Enio Morikone
+118,271,Film i muzika,3,Teško,Koji glumac tumači lik Voltera Vajta u seriji 'Čista hemija' (Breaking Bad)?,Bob Odenkirk,Brajan Kranston,Aron Pol,Đankarlo Espozito,B,Brajan Kranston
+119,272,Film i muzika,3,Teško,Koji reditelj je snimio film 'Sedmi pečat' iz 1957. godine?,Karl Teodor Drajer,Ingmar Bergman,Federiko Felini,Fransoa Trifo,B,Ingmar Bergman
+120,273,Film i muzika,3,Teško,Koja grupa je objavila album 'Nevermind' 1991. godine?,Pearl Jam,Soundgarden,Nirvana,Alice in Chains,C,Nirvana
+121,274,Film i muzika,3,Teško,Kako se zove izmišljeni metal od kog je napravljen štit Kapetana Amerike?,Adamantijum,Vibranijum,Mitril,Unobtanijum,B,Vibranijum
+122,275,Film i muzika,3,Teško,Koji je prvi dugometražni animirani film studija Volt Dizni iz 1937. godine?,Pinokio,Snežana i sedam patuljaka,Fantazija,Bambi,B,Snežana i sedam patuljaka
+123,276,Sport i opšta kultura,1,Lako,Na koliko godina se održavaju Letnje olimpijske igre?,Na 2 godine,Na 3 godine,Na 4 godine,Na 5 godina,C,Na 4 godine
+124,277,Sport i opšta kultura,1,Lako,Koliko igrača čini jednu vaterpolo ekipu u bazenu (sa golmanom)?,5,6,7,8,C,7
+125,278,Sport i opšta kultura,1,Lako,Koliko slova ima srpska ćirilica (Vukova azbuka)?,28,30,32,34,B,30
+126,279,Sport i opšta kultura,1,Lako,Koliko ima znakova u zapadnom horoskopu?,10,12,13,14,B,12
+127,280,Sport i opšta kultura,1,Lako,Koja država je osvojila najviše titula svetskog prvaka u fudbalu?,Nemačka,Italija,Brazil,Argentina,C,Brazil
+128,281,Sport i opšta kultura,1,Lako,Kako se zove najpoznatija biciklistička trka u Francuskoj?,Điro d'Italija,Vuelta a Espanja,Tur d'Frans,Pariz-Rube,C,Tur d'Frans
+129,282,Sport i opšta kultura,1,Lako,Koliko meseci u godini ima tačno 30 dana?,3,4,5,6,B,4
+130,283,Sport i opšta kultura,1,Lako,Koliko poena vredi uspešno slobodno bacanje u košarci?,1,2,3,4,A,1
+131,284,Sport i opšta kultura,2,Srednje,"Koji srpski košarkaš je tri puta bio MVP regularnog dela NBA lige (2021, 2022, 2024)?",Bogdan Bogdanović,Nikola Jokić,Vlade Divac,Predrag Stojaković,B,Nikola Jokić
+132,285,Sport i opšta kultura,2,Srednje,U kom gradu se nalazi teniski kompleks Vimbldon?,Mančesteru,Birmingemu,Londonu,Edinburgu,C,Londonu
+133,286,Sport i opšta kultura,2,Srednje,Kako se u tenisu naziva rezultat 40:40 u gemu?,Taj-brejk,Đus,Advantidž,Let,B,Đus
+134,287,Sport i opšta kultura,2,Srednje,Koji bokser je rođen pod imenom Kasijus Klej?,Majk Tajson,Džo Frejzer,Muhamed Ali,Džordž Forman,C,Muhamed Ali
+135,288,Sport i opšta kultura,2,Srednje,Koliko krugova čini olimpijski simbol?,4,5,6,7,B,5
+136,289,Sport i opšta kultura,2,Srednje,Koja je država domaćin Zimskih olimpijskih igara 2026. godine?,Francuska,Švajcarska,Italija,Austrija,C,Italija
+137,290,Sport i opšta kultura,2,Srednje,Kako se u šahu naziva istovremeni potez kralja i topa?,En passant,Rokada,Pat,Šah-mat,B,Rokada
+138,291,Sport i opšta kultura,2,Srednje,U kom gradu su održane Letnje olimpijske igre 2024. godine?,Tokiju,Los Anđelesu,Parizu,Londonu,C,Parizu
+139,292,Sport i opšta kultura,2,Srednje,Koliko čunjeva se obara u standardnom kuglanju?,8,9,10,12,C,10
+140,293,Sport i opšta kultura,3,Teško,Koja država je izmislila stoni tenis krajem XIX veka?,Kina,Japan,Engleska,Južna Koreja,C,Engleska
+141,294,Sport i opšta kultura,3,Teško,Kako se zove nauka koja proučava novac i kovanice?,Filatelija,Numizmatika,Heraldika,Paleografija,B,Numizmatika
+142,295,Sport i opšta kultura,3,Teško,Koji je najtvrđi oblik ugljenika u prirodi?,Grafit,Fuleren,Dijamant,Grafen,C,Dijamant
+143,296,Sport i opšta kultura,3,Teško,Kako se u golfu naziva rezultat od dva udarca ispod para na rupi?,Brdi,Igl,Bogi,Par,B,Igl
+144,297,Sport i opšta kultura,3,Teško,Koji je rimski broj za 900?,DCCCC,CM,XM,LM,B,CM
+145,298,Sport i opšta kultura,3,Teško,Kako se zove japanska veština uzgoja patuljastog drveća u posudama?,Ikebana,Origami,Bonsai,Kintsugi,C,Bonsai
+146,299,Sport i opšta kultura,3,Teško,Koji grad je bio domaćin Zimskih olimpijskih igara 1984. godine u Jugoslaviji?,Beograd,Zagreb,Sarajevo,Ljubljana,C,Sarajevo
+147,300,Sport i opšta kultura,3,Teško,Koliko tačaka ukupno ima na standardnoj kockici za igru (od 1 do 6)?,18,20,21,24,C,21
