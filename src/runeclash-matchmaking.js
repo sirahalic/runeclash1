@@ -47,7 +47,8 @@ function waitingScreen(note = "Tražimo igrača sličnog rejtinga. Možeš bezbe
   document.querySelector("#cancelMatchmaking")?.addEventListener("click", leave);
 }
 function pairedScreen(data) {
-  stopPolling();
+  const isActive = data.matchStatus === "active";
+  if (isActive) stopPolling();
   const opponent = data.opponentNickname || "Pronađen protivnik";
   view("🤝 Protivnik pronađen!", "Meč je napravljen na Supabase serveru.", `
     <div class="panel hero" style="margin:0">
@@ -60,18 +61,21 @@ function pairedScreen(data) {
         <div class="stat"><span class="muted tiny">DISCIPLINA</span><strong>6</strong></div>
       </div>
       <div class="divider"></div>
-      <p><b>Priprema kompletnog meča</b></p>
+      <p><b>${isActive ? "Meč je aktiviran" : "Priprema kompletnog meča"}</b></p>
       <div class="tiny muted" style="text-align:left;line-height:2">
-        1. 🔤 Slagalica — čeka aktivaciju<br>
+        1. 🔤 Slagalica — ${isActive && data.currentRoundType === "slagalica" ? "aktivna" : "čeka aktivaciju"}<br>
         2. 🧠 MemoryStrike — čeka aktivaciju<br>
         3. 🧩 Kombinacije — čeka aktivaciju<br>
         4. 🔗 Spojnice — čeka aktivaciju<br>
         5. ❓ Pitanja — čeka aktivaciju<br>
         6. 💡 Asocijacije — čeka aktivaciju
       </div>
-      <p class="tiny muted">Meč je bezbedno kreiran, ali neće početi dok svih šest disciplina ne bude spremno na serveru.</p>
+      <p class="tiny muted">${isActive ? "Server je aktivirao kompletnu partiju. Otvaramo prvu disciplinu." : "Meč čeka proveru svih šest serverskih disciplina. Provera se automatski ponavlja."}</p>
       <button id="backToMenu" class="primary wide">Nazad u glavni meni</button>
     </div>`);
+  if (isActive && data.currentRoundType === "slagalica" && data.currentRoundId && window.RuneClashSlagalica?.mountForMatch) {
+    window.RuneClashSlagalica.mountForMatch({ matchId: data.matchId, roundId: data.currentRoundId, render: view });
+  }
   document.querySelector("#backToMenu")?.addEventListener("click", () => {
     mounted = false;
     stopPolling();
