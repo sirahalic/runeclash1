@@ -8,12 +8,12 @@ Ovaj izveštaj opisuje provereno stanje grane `security/phase-1-lockdown` i živ
 |---|---|---|
 | Radna grana | URAĐENO | Sve izmene su na `security/phase-1-lockdown`; `main` nije menjan. |
 | Pull request | NIJE ZAVRŠEN | PR #4 je otvoren, draft, nije merge-ovan. |
-| Supabase projekat | URAĐENO | Projekat je dostupan; 35 migracija je evidentirano. |
+| Supabase projekat | URAĐENO | Projekat ACTIVE_HEALTHY; 37 migracija evidentirano. |
 | Edge Functions | URAĐENO | 11/11 funkcija je ACTIVE i `verify_jwt=true`, uključujući `content-editorial`. |
-| Security tests | PROLAZI | GitHub Actions run 51241105255: SUCCESS. |
-| Quality gates | PROLAZI | GitHub Actions run 51241105227: SUCCESS. |
-| Provera seed sadržaja | PADA | GitHub Actions run 51241105211: FAILURE; detalji ispod. |
-| Android debug APK | PROLAZI | Run 51241105206: SUCCESS. Artefakt `runeclash-debug-apk`, ID 17624381720. |
+| Security tests | PROLAZI | GitHub Actions run 51242187504: SUCCESS. |
+| Quality gates | PROLAZI | GitHub Actions run 51242180614: SUCCESS; web build i security schema tests prošli. |
+| Provera seed sadržaja | PADA | GitHub Actions run 51242187483: FAILURE; neispravni/nepotpuni seed podaci. |
+| Android debug APK | PROLAZI | Run 51242187485: SUCCESS; artefakt ID 17624851322 (debug APK, ističe 06.01.2027). |
 | Produkcioni APK | NIJE SPREMAN | Postoji debug APK, ne potpisan release za Google Play. |
 | Test sa dva stvarna igrača | NIJE TESTIRANO | U bazi je 0 Auth korisnika, 0 igrača i 0 mečeva. |
 | Mrežni prekid na živom meču | NIJE TESTIRANO | Postoje automatski testovi reconnect logike, ali ne i potvrđen test na dva uređaja. |
@@ -34,9 +34,13 @@ Svi postojeći zadaci trenutno imaju `editorial_status='predlog'` i `active=fals
 
 Svih šest redova u `round_engine_registry` imaju `ready=false`. To je ispravno dok sadržaj i engine-i ne prođu proveru.
 
+## Poslednja izmena pravila Pitanja
+
+Na osnovu ranije odobrenog pravila usklađen je serverski engine: 11 pitanja po partiji, 10 sekundi po pitanju, +6 za tačan odgovor, 0 za netačan, maksimalno 66. Isti odgovor se prihvata samo jednom. Izmene su primenjene kroz migracije `align_pitanja_eleven_questions_six_points` i `align_pitanja_round_advance_to_eleven`; CI za ove poslednje izmene još treba ponovo da se potvrdi.
+
 ## Zašto provera sadržaja pada
 
-Run 51241105211 pokazuje da seed paketi nisu spremni za uvoz/odobravanje:
+Run 51242187483 pokazuje da seed paketi nisu spremni za uvoz/odobravanje:
 - Zadaci iz `batch-001-60-tasks.json` i `batch-002-60-tasks.json` nemaju potrebne izvore, HTTPS adrese i licence.
 - Primeri Spojnica u tim paketima imaju po 4 para, a pravilo zahteva tačno 8.
 - Više Asocijacija sadrži rešenje u tragu ili preklapanje sa konačnim rešenjem.
@@ -57,4 +61,4 @@ Ovi zadaci ostaju predlozi. Ne popunjavati izvore, licence ili datume provere iz
 
 Ne deaktivirati, brisati, prepisivati niti menjati aktivnost postojećih zadataka bez izričitog odobrenja korisnika. Novi uvezeni zadaci ostaju `active=false` i `editorial_status='predlog'` dok ne prođu proveru i odobrenje.
 
-**Zaključak:** osnovni serverski engine-i, zaštita, CI testovi i debug APK postoje. RuneClash još nije spreman za javno puštanje ili potvrđenu online partiju sa dva igrača.
+**Zaključak:** osnovni serverski engine-i, zaštita, CI testovi i debug APK postoje. RuneClash još nije spreman za javno puštanje ili potvrđenu online partiju sa dva igrača. Najnoviji debug APK je izgrađen, ali zbog 0 odobrenih/aktivnih zadataka i `ready=false` za svih šest disciplina nije upotrebljiv za pravi kompletan meč.
