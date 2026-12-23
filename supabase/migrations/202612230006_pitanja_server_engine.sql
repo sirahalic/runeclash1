@@ -233,7 +233,7 @@ create or replace function public.start_pitanja_round(
 language plpgsql
 security definer
 set search_path = public, pg_temp
-as $
+as $$
 declare
   v_match public.matches%rowtype;
   v_round public.match_rounds%rowtype;
@@ -285,7 +285,7 @@ begin
 
   return jsonb_build_object('started', true, 'questionIndex', 0, 'deadlineAt', v_now + interval '10 seconds');
 end;
-$;
+$$;
 
 revoke all on function public.start_pitanja_round(uuid, uuid) from public, anon, authenticated;
 grant execute on function public.start_pitanja_round(uuid, uuid) to service_role;
