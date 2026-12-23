@@ -37,7 +37,7 @@ begin
  select * into r from public.match_rounds where id=p_round_id and match_id=p_match_id for update;
  if not found or r.round_type<>'slagalica' or r.status<>'active' then raise exception 'round_not_active'; end if;
  if r.server_state<>'{}'::jsonb then raise exception 'round_already_started'; end if;
- select word into source from public.slagalica_lexicon where approved and is_base_form and not is_proper and not is_abbreviation and token_count between 7 and 12 order by random() limit 1;
+ select word into source from public.slagalica_lexicon where approved and is_base_form and not is_proper and not is_abbreviation and token_count between 7 and 12 and token_count=cardinality(public.slagalica_tokens(word)) order by random() limit 1;
  if source is null then raise exception 'slagalica_dictionary_unavailable'; end if;
  tokens:=public.slagalica_tokens(source);
  if cardinality(tokens)<7 or cardinality(tokens)>12 then raise exception 'invalid_source_word'; end if;
