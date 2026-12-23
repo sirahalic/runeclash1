@@ -98,7 +98,7 @@ begin
   'hasAnswered',v_my_answer.player_id is not null,'opponentAnswered',v_other_answer.player_id is not null);
 end $$;
 
-create or replace function public.submit_match_tiebreak_answer(p_match_id uuid,p_player_id uuid,p_idempotency_key uuid,p_answer_index smallint)
+create or replace function public.submit_match_tiebreak_answer(p_match_id uuid,p_player_id uuid,p_question_index integer,p_idempotency_key uuid,p_answer_index smallint)
 returns jsonb language plpgsql security definer set search_path=public,pg_temp as $$
 declare m public.matches%rowtype; q public.match_tiebreak_questions%rowtype; tr public.task_translations%rowtype;
  old public.match_tiebreak_answers%rowtype; v_now timestamptz:=clock_timestamp(); v_correct boolean; v_result jsonb;
@@ -106,12 +106,10 @@ begin
  if p_answer_index not between 0 and 3 then raise exception 'invalid_answer'; end if;
  select * into m from public.matches where id=p_match_id and (player_a=p_player_id or player_b=p_player_id) for update;
  if not found or m.status<>'active' then raise exception 'match_not_found'; end if;
- v_result:=public.advance_match_tiebreak(p_match_id);
- if v_result->>'status'<>'tie_break' then return v_result; end if;
- select * into q from public.match_tiebreak_questions where match_id=p_match_id and status='active' order by question_index desc limit 1 for update;
- if not found or v_now>=q.deadline_at then raise exception 'tiebreak_deadline_passed'; end if;
- select * into old from public.match_tiebreak_answers where match_id=p_match_id and question_index=q.question_index and player_id=p_player_id;
+ select * into old from public.match_tiebreak_answers where match_id=p_match_id and question_index=p_question_index and player_id=p_player_id;
  if found then return jsonb_build_object('duplicate',true,'correct',old.correct); end if;
+ select * into q from public.match_tiebreak_questions where match_id=p_match_id and question_index=p_question_index and status='active' for update;
+ if not found or v_now>=q.deadline_at then raise exception 'tiebreak_deadline_passed'; end if;
  select * into tr from public.task_translations where task_id=q.task_id and locale='sr';
  v_correct:=p_answer_index=tr.answer_index;
  insert into public.match_tiebreak_answers(match_id,question_index,player_id,idempotency_key,answer_index,correct,received_at)
@@ -122,8 +120,8 @@ end $$;
 
 revoke all on function public.advance_match_tiebreak(uuid) from public,anon,authenticated;
 revoke all on function public.get_match_tiebreak_state(uuid,uuid) from public,anon,authenticated;
-revoke all on function public.submit_match_tiebreak_answer(uuid,uuid,uuid,smallint) from public,anon,authenticated;
+revoke all on function public.submit_match_tiebreak_answer(uuid,uuid,integer,uuid,smallint) from public,anon,authenticated;
 grant execute on function public.advance_match_tiebreak(uuid) to service_role;
 grant execute on function public.get_match_tiebreak_state(uuid,uuid) to service_role;
-grant execute on function public.submit_match_tiebreak_answer(uuid,uuid,uuid,smallint) to service_role;
+grant execute on function public.submit_match_tiebreak_answer(uuid,uuid,integer,uuid,smallint) to service_role;
 commit;
