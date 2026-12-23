@@ -5,6 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
 const migration=await readFile(new URL("../supabase/migrations/202612230010_match_engine_readiness_gate.sql",import.meta.url),"utf8");
+const orchestration=await readFile(new URL("../supabase/migrations/202612230013_sequential_round_orchestration.sql",import.meta.url),"utf8");
 const audit=await readFile(new URL("../supabase/migrations/202612230011_slagalica_lexicon_review_audit.sql",import.meta.url),"utf8");
 const extractor=new URL("../scripts/extract-hunspell-candidates.mjs",import.meta.url);
 const importer=await readFile(new URL("../scripts/import-slagalica-lexicon.mjs",import.meta.url),"utf8");
@@ -12,10 +13,12 @@ const matchmaking=await readFile(new URL("../supabase/functions/matchmaking/inde
 const client=await readFile(new URL("../src/runeclash-matchmaking.js",import.meta.url),"utf8");
 const game=await readFile(new URL("../src/runeclash-slagalica.js",import.meta.url),"utf8");
 
-test("matchmaking activates only after all six server engines are marked ready",()=>{
+test("matchmaking starts Slagalica when ready and gates each following round separately",()=>{
  assert.match(migration,/ready boolean not null default false/);
  assert.match(migration,/insert into public\.round_engine_registry[\s\S]*\('slagalica',false\)[\s\S]*\('asocijacije',false\)/);
- assert.match(migration,/exists\(select 1 from public\.round_engine_registry where ready=false\)/);
+ assert.match(orchestration,/where round_type='slagalica'/);
+ assert.match(orchestration,/advance_match_round/);
+ assert.match(orchestration,/waiting_for_engine/);
  assert.match(migration,/public\.slagalica_start_round\(p_match_id,first_round\.id\)/);
  assert.match(migration,/after insert or update of ready on public\.round_engine_registry/);
  assert.match(migration,/count\(\*\).*<500/);
@@ -41,8 +44,10 @@ test("Hunspell extraction creates unapproved candidates, never automatic approve
 test("paired lobby keeps waiting until readiness gate activates and then auto-mounts Slagalica",()=>{
  assert.match(client,/data\.matchStatus === "active"/);
  assert.match(client,/mountForMatch/);
- assert.match(client,/setInterval\(\(\) => \{ void poll\(\); \}, 3000\)/);
+ assert.match(client,/setInterval\(\(\) => void poll\(\), 3000\)/);
+ assert.match(client,/syncMatchState/);
  assert.match(game,/async mountForMatch\(options=\{\}\)/);
  assert.match(game,/request\("state"\)/);
  assert.match(game,/request\("start"\)/);
+ assert.match(game,/onFinish\?\.\(data\.scores/);
 });
