@@ -47,6 +47,7 @@
 - Bez pogotka: 0 poena. Pokušaj se obračunava samo jednom.
 
 ### Spojnice — maksimum 48
+- Osam parova; vremensko ograničenje je 50 sekundi prema serverskom satu.
 - Osam parova; svaki tačan par vredi 6 poena.
 - Samo jedan konačan pokušaj po paru; posle potvrde par se zaključava.
 - Pogrešan par vredi 0 i ne može ponovo da se pokuša.
@@ -76,7 +77,6 @@
 - Rešenja se ne šalju klijentu pre nego što ih pravila dozvole otkriti.
 
 ## 4. Prekid veze
-## 5. Prekid veze
 - Prekid veze ne zaustavlja server-ski sat.
 - Rok za povratak je 30 sekundi.
 - Povratak u roku nastavlja iz aktuelnog server-skog stanja.
@@ -95,12 +95,12 @@
 Pre puštanja implementacije u produkciju potrebno je:
 1. Jedinični test za svaku rundu, bodovanje, tajmere, pokušaje i zaključavanje poteza.
 2. Granični testovi: poslednja dozvoljena milisekunda, posle isteka, dupli i istovremeni zahtevi, neispravni odgovori, minimum/maksimum bodova.
-4. Reconnect testovi na 29.999 ms, 30.000 ms i nakon 30.000 ms.
-5. Najmanje 10.000 bot-vs-bot simulacija sa identičnim zadacima za oba igrača i različitim profilima veštine (početnik, prosečan, iskusan i veoma brz).
-6. Izveštaj: prosečan rezultat po rundi, raspodela pobeda, nerešeni ishodi i doprinos svake runde razlici.
-8. Prag upozorenja za balans:
+3. Reconnect testovi na 29.999 ms, 30.000 ms i nakon 30.000 ms.
+4. Najmanje 10.000 bot-vs-bot simulacija sa identičnim zadacima za oba igrača i različitim profilima veštine (početnik, prosečan, iskusan i veoma brz).
+5. Izveštaj: prosečan rezultat po rundi, raspodela pobeda, nerešeni ishodi i doprinos svake runde razlici.
+6. Prag upozorenja za balans:
    - Runda dobija upozorenje ako objašnjava više od **40% varijanse razlika u ukupnom rezultatu** između igrača.
-9. Rezultati simulacije moraju navesti metod, profil botova, broj simulacija i ograničenja. Simulacija botova nije dokaz fer-pleja među ljudima; služi za otkrivanje očigledne neravnoteže i dalju kalibraciju.
+7. Rezultati simulacije moraju navesti metod, profil botova, broj simulacija i ograničenja. Simulacija botova nije dokaz fer-pleja među ljudima; služi za otkrivanje očigledne neravnoteže i dalju kalibraciju.
 
 ## 8. Odobrenje
 Vlasnik projekta je izričito dao dozvolu za nastavak izrade aplikacije i implementaciju pravila u fazama. Ova dozvola ne menja dogovorena pravila i ne daje pravo da se nedostajući detalji izmišljaju. Svaka disciplina mora imati testove bodovanja, tajmera, validacije i zaštite od ponovljenog poteza pre povezivanja sa produkcionim mečevima.
