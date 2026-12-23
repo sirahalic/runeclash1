@@ -53,7 +53,26 @@ function drawQuestion(task, data) {
       <div class="stat"><span class="muted tiny">PROTIVNIK · RUNDA</span><strong id="onlineOpponent">${opponentScore}</strong></div>
     </div>
     <p class="tiny muted">Bodove i rok potvrđuje Supabase server. Klijentski sat je samo prikaz.</p>
+    <button class="wide" id="reportContentError" type="button">⚑ Prijavi grešku u pitanju</button>
+    <p class="tiny muted" id="reportContentStatus"></p>
   `);
+  document.querySelector("#reportContentError")?.addEventListener("click", async () => {
+    const reportText = window.prompt("Opiši grešku u ovom zadatku (najmanje 5 znakova):");
+    if (!reportText || reportText.trim().length < 5) return;
+    const reportButton = document.querySelector("#reportContentError");
+    const status = document.querySelector("#reportContentStatus");
+    if (reportButton) reportButton.disabled = true;
+    try {
+      const { error } = await supabase.functions.invoke("content-editorial", {
+        body: { action: "report", taskId: String(task.id), reportText: reportText.trim() }
+      });
+      if (error) throw error;
+      if (status) status.textContent = "Hvala. Prijava je poslata uredniku.";
+    } catch (error) {
+      if (status) status.textContent = "Prijava nije poslata. Proveri vezu i prijavu.";
+      if (reportButton) reportButton.disabled = false;
+    }
+  });
   document.querySelectorAll("[data-online-answer]").forEach((button) => {
     button.addEventListener("click", () => submitAnswer(Number(button.dataset.onlineAnswer), button));
   });
