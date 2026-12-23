@@ -3,7 +3,7 @@ const url=import.meta.env.VITE_SUPABASE_URL,key=import.meta.env.VITE_SUPABASE_AN
 const supabase=url&&key?createClient(url,key,{auth:{persistSession:true,autoRefreshToken:true}}):null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let matchId="",roundId="",pollTimer=null,clockTimer=null,active=false,busy=false,current=null,renderView=null,onFinish=null,serverOffsetMs=0;
+let matchId="",roundId="",pollTimer=null,clockTimer=null,active=false,busy=false,current=null,renderView=null,onFinish=null,serverOffsetMs=0,finishNotified=false;
 function stop(){if(pollTimer)clearInterval(pollTimer);if(clockTimer)clearInterval(clockTimer);pollTimer=null;clockTimer=null;active=false}
 function render(title,desc,body){if(renderView)renderView(title,desc,body);else $("#app").innerHTML='<section class="panel"><h2>'+title+'</h2><p>'+desc+'</p>'+body+'</section>'}
 async function ensureSession(){
@@ -70,7 +70,7 @@ async function refresh(){
   const a=$("#memorystrikeMyScore"),b=$("#memorystrikeOpponentScore");
   if(a)a.textContent=String(data.roundScore||0);if(b)b.textContent=String(data.opponentScore||0);
  }
- if(data.roundStatus==="finished"){stop();status("Runda završena.");}
+ if(data.roundStatus==="finished"){stop();status("Runda završena.");if(!finishNotified){finishNotified=true;onFinish?.(Number(data.totalScore||0),Number(data.opponentScore||0));}}
 }
 async function submit(answerIndex,button){
  if(!active||busy||!current||current.phase!=="question"||(Date.now()+serverOffsetMs)>=Date.parse(current.deadlineAt))return;
@@ -84,7 +84,7 @@ async function submit(answerIndex,button){
  finally{busy=false;await refresh().catch(e=>status(e.message||"Greška pri osvežavanju."));}
 }
 async function connect(options={}){
- stop();matchId=options.matchId||matchId;roundId=options.roundId||roundId;renderView=options.render||renderView;onFinish=options.onFinish||onFinish;
+ stop();finishNotified=false;matchId=options.matchId||matchId;roundId=options.roundId||roundId;renderView=options.render||renderView;onFinish=options.onFinish||onFinish;
  render("🧠 MemoryStrike · Online","Povezivanje sa aktivnom rundom…",'<p class="tiny muted">Proveravam serversko stanje.</p>');
  await ensureSession();
  try{await request("start")}catch(e){if(!String(e.message).includes("already_started"))throw e;}
