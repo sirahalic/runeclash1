@@ -15,6 +15,7 @@ let current = null;
 let myScore = 0;
 let opponentScore = 0;
 let onFinish = null;
+let finishNotified = false;
 let matchId = "";
 
 function stopTimers() {
@@ -176,6 +177,7 @@ async function refresh() {
       <p class="muted tiny">Rezultat je preuzet iz serverske evidencije.</p>
       <button id="pitanjaContinue" class="primary wide">Nastavi</button>`);
     $("#pitanjaContinue")?.addEventListener("click", () => onFinish?.(myScore, opponentScore));
+    if (!finishNotified) { finishNotified = true; onFinish?.(myScore, opponentScore); }
   } else {
     message("Čekam da server aktivira rundu Pitanja. Proveri da li je meč pokrenut.");
   }
@@ -183,11 +185,33 @@ async function refresh() {
 function renderFrame(title, desc, body) { renderFrameCallback(title, desc, body); }
 let renderFrameCallback = null;
 
+async function connectMatch(options = {}) {
+    stopTimers();
+    renderFrameCallback = options.render;
+    onFinish = options.onFinish || null;
+    finishNotified = false;
+    matchId = options.matchId || "";
+    active = false;
+    busy = false;
+    current = null;
+    currentRoundId = null;
+    await ensureSession();
+    active = true;
+    await refresh();
+    if (active) pollHandle = setInterval(() => refresh().catch((error) => message(error.message || "Greška servera.")), 500);
+  }
+
 export const RuneClashOnline = {
+  async mountForMatch(options = {}) {
+    try { await connectMatch(options); }
+    catch (error) { renderFrameCallback = options.render; renderFrame("Pitanja nisu dostupna", error.message || "Greška povezivanja.", '<p class="tiny muted">Pokušaj ponovo kada server bude dostupan.</p>'); }
+  },
+  stop() { active = false; stopTimers(); },
   async mount(options) {
     stopTimers();
     renderFrameCallback = options.render;
     onFinish = options.onFinish;
+    finishNotified = false;
     active = false;
     busy = false;
     current = null;
