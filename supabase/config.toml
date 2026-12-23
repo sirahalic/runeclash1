@@ -1,0 +1,34 @@
+project_id = "zssloxhbxovsjotjfxxd"
+
+[functions.get-match-state]
+verify_jwt = true
+
+[functions.submit-move]
+verify_jwt = true
+
+[functions.matchmaking]
+verify_jwt = true
+
+[functions.slagalica]
+verify_jwt = true
+
+[functions.memorystrike]
+verify_jwt = true
+
+[functions.kombinacije]
+verify_jwt = true
+
+[functions.spojnice]
+verify_jwt = true
+
+[functions.asocijacije]
+verify_jwt = true
+
+[functions.tiebreak]
+verify_jwt = true
+
+[functions.friend-invites]
+verify_jwt = true
+
+[functions.content-editorial]
+verify_jwt = true

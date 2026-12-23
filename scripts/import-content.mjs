@@ -85,10 +85,14 @@ for (let i = 0; i < batch.length; i += 100) {
   skippedTasks += chunk.length - uniqueChunk.length;
   const taskRows = uniqueChunk.map(t => ({
     id:t.id, round_type:t.round_type, arena_scope:t.arena_scope ?? 'global',
-    country_code:t.country_code ?? null, payload:t.payload, active:t.active ?? false,
+    country_code:t.country_code ?? null, payload:t.payload, active:false,
     category:t.category ?? 'opste', difficulty:t.difficulty,
     source_name:t.source_name ?? null, source_url:t.source_url ?? null,
-    verified_at:t.verified_at ?? null, content_hash:t.content_hash
+    verified_at:t.verified_at ?? null, content_hash:t.content_hash,
+    source_license:t.source_license ?? null, source_ref:t.source_ref ?? null,
+    editorial_status:t.editorial_status ?? 'predlog', status_reason:t.status_reason ?? null,
+    reviewed_by:null, reviewed_at:null,
+    generator_version:t.generator_version ?? null, generator_params:t.generator_params ?? {}
   }));
   const inserted = uniqueChunk.length ? await insert('tasks', taskRows) : [];
   insertedTasks += inserted.length;

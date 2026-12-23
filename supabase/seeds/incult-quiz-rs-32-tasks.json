@@ -1,0 +1,962 @@
+[
+  {
+    "id": "icult-sr-0001",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "tradicija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "muškarci"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko tradicionalno priprema belmuž u Srbiji?",
+        "options": [
+          "žene",
+          "deca",
+          "muškarci",
+          "umetnici"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0002",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "kultura",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "svakog četvrtka"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko često se sud za vode u Valensiji sastaje da rešava sporove oko raspodele vode?",
+        "options": [
+          "jednom mesečno",
+          "svakog četvrtka",
+          "svakog ponedeljka i četvrtka",
+          "svakog dana"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_quiz": "Kviz 1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0003",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "tradicija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "maj"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "U kom mesecu se u Bugarskoj održava Festival ruža?",
+        "options": [
+          "mart",
+          "april",
+          "maj",
+          "jun"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0004",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "hrana",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "durum pšenica, matični kvasac, so i voda"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji su sastojci italijanskog hleba Altamura?",
+        "options": [
+          "meko pšenično brašno, kvasac, so i voda",
+          "durum pšenica, matični kvasac, so i voda",
+          "durum pšenica, pivski kvasac, so i voda",
+          "durum pšenica, matični kvasac, ulje, so i voda"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_quiz": "Kviz 1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0005",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "jezik",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "latinskog"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Iz kog jezika, prema In-Cult kvizu, potiče reč „poslovica“?",
+        "options": [
+          "starogrčkog",
+          "novogrčkog",
+          "latinskog",
+          "slovenskog"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0006",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "tradicija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "jednaka prava za sve građane"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Šta gradonačelnik Ulma obećava na svečanosti Švormontaga?",
+        "options": [
+          "jednaka prava za sve građane",
+          "prava zanatlija",
+          "fiksnu cenu hleba",
+          "smanjenje poreza"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "source_quiz": "Kviz 1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0007",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "muzika",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Romi"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji narod se najčešće povezuje sa vranjskim trubačkim orkestrima u Srbiji?",
+        "options": [
+          "Srbi",
+          "Romi",
+          "Italijani",
+          "Mađari"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_quiz": "Kviz 1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0008",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "umetnost",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "religiozno pozorište"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja vrsta performansa je misteriozna igra Elča?",
+        "options": [
+          "lirska opera",
+          "tradicionalni ples",
+          "religiozno pozorište",
+          "klasični balet"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0009",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "tradicija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "crveno"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje boje treba da bude prvo jaje koje bugarske devojčice Lazarke farbaju?",
+        "options": [
+          "plavo",
+          "žuto",
+          "crveno",
+          "roze"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0010",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "muzika",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "duvačkim"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kojoj vrsti muzičkih instrumenata pripadaju italijanske/sardinijske launede?",
+        "options": [
+          "udaračkim",
+          "gudačkim",
+          "duvačkim",
+          "električnim"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0011",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "tradicija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "momci"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko tradicionalno igra rumunski banatski ples „brau“?",
+        "options": [
+          "momci",
+          "devojke",
+          "muškarci i žene",
+          "deca"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "source_quiz": "Kviz 1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0012",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "kultura",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "u centru sela"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Gde se obično nalaze pekare u nemačkim selima?",
+        "options": [
+          "na njivama ispred sela",
+          "pored jezera",
+          "u centru sela",
+          "na najvišoj tački sela"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0013",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "priroda",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "održavanje biodiverziteta"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je jedna od prednosti transhumance, sezonskog premeštanja stoke?",
+        "options": [
+          "smanjenje saobraćaja u selima",
+          "održavanje biodiverziteta",
+          "promovisanje industrije",
+          "sprečavanje prekomerne težine stoke"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_quiz": "Kviz 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0014",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "tradicija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "drijena"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Od kog drveta se u Bugarskoj pravi survaknica?",
+        "options": [
+          "trešnje",
+          "drijena",
+          "lovora",
+          "jele"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_quiz": "Kviz 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0015",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "tradicija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "žene"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko su, prema kvizu, bili prvi čuvari znanja o lekovitom i jestivom bilju?",
+        "options": [
+          "muškarci",
+          "žene",
+          "farmaceuti",
+          "seljaci"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_quiz": "Kviz 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0016",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "tradicija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "zima"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "U koje godišnje doba se praktikuje koledanje?",
+        "options": [
+          "leto",
+          "proleće",
+          "zima",
+          "jesen"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0017",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "tradicija",
+    "difficulty": 2,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "ljubav i poštovanje"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Šta simbolizuju srpski liciderski kolačići u obliku srca?",
+        "options": [
+          "ljubav i poštovanje",
+          "rad i marljivost",
+          "smrt i sećanje",
+          "svet i prirodu"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "source_quiz": "Kviz 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0018",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "hrana",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "Badnje veče"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Za koji praznik se u Bugarskoj, prema kvizu, priprema prikazani obredni hleb?",
+        "options": [
+          "Badnje veče",
+          "Lazarev dan",
+          "Dan očeva",
+          "Vaskrs"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "source_quiz": "Kviz 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0019",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "istorija",
+    "difficulty": 4,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "od predrimskih vremena"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Od kada se planina Sorat u Italiji smatra svetim mestom?",
+        "options": [
+          "od 1800. godine",
+          "od srednjeg veka",
+          "od predrimskih vremena",
+          "od rimskog perioda"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0020",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "hrana",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "iz Osmanskog carstva"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Odakle, prema kvizu, potiče jelo sarmale?",
+        "options": [
+          "iz Rumunije",
+          "iz Osmanskog carstva",
+          "iz Bugarske",
+          "iz Srbije"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_quiz": "Kviz 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0021",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "tradicija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "pevanje ritualnih pesama"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji ritual se u Srbiji izvodi da bi se pčele vratile u košnicu?",
+        "options": [
+          "pevanje ritualnih pesama",
+          "ples oko košnice",
+          "priprema obrednog hleba",
+          "koledanje"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "source_quiz": "Kviz 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0022",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "jezik",
+    "difficulty": 4,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "15%"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliki procenat svetske populacije se, prema kvizu, u 21. veku obrazuje na ćiriličnom pismu?",
+        "options": [
+          "10%",
+          "15%",
+          "25%",
+          "40%"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_quiz": "Kviz 4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0023",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "istorija",
+    "difficulty": 4,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "1814."
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Od koje godine se praznik Gospe Maja na planini Sorat proslavlja poslednje nedelje maja?",
+        "options": [
+          "1814.",
+          "1714.",
+          "1914.",
+          "2014."
+        ],
+        "answer_index": 0,
+        "extra": {
+          "source_quiz": "Kviz 4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0024",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "istorija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "2017."
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje godine je „Mărțișor“ upisan na UNESCO listu nematerijalnog kulturnog nasleđa?",
+        "options": [
+          "2007.",
+          "2012.",
+          "2017.",
+          "2020."
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0025",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "hrana",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "10 godina"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko godina, prema kvizu, špansko vino Fondillon mora najmanje da provede u buradima pre konzumiranja?",
+        "options": [
+          "5 godina",
+          "10 godina",
+          "15 godina",
+          "20 godina"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_quiz": "Kviz 4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0026",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "muzika",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "20. veku"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "U kom veku je postalo poznato sviranje gajde u Kaloferu u Bugarskoj?",
+        "options": [
+          "18. veku",
+          "19. veku",
+          "20. veku",
+          "21. veku"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0027",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "tradicija",
+    "difficulty": 4,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "1510."
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje godine je nastao sadašnji festival „Oh Bej! Oh Bej!“?",
+        "options": [
+          "1410.",
+          "1510.",
+          "1610.",
+          "1710."
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_quiz": "Kviz 4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0028",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "umetnost",
+    "difficulty": 4,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "1681."
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje godine je naslikana ikona Bogorodice iz rumunskog manastira Nikula?",
+        "options": [
+          "1581.",
+          "1681.",
+          "1781.",
+          "1881."
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_quiz": "Kviz 4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0029",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "istorija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "1848."
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje godine je bila nemačka martovska revolucija povezana sa pesmom „Misli su slobodne“?",
+        "options": [
+          "1830.",
+          "1848.",
+          "1871.",
+          "1918."
+        ],
+        "answer_index": 1,
+        "extra": {
+          "source_quiz": "Kviz 4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0030",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "istorija",
+    "difficulty": 4,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "14. veka"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Iz kog veka potiču prvi spomeni Šabačkog vašara u Srbiji?",
+        "options": [
+          "12. veka",
+          "13. veka",
+          "14. veka",
+          "15. veka"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0031",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "istorija",
+    "difficulty": 3,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "9. veku"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Prema narodnom predanju, u kom veku je otkriven grob Svetog Jakova u Španiji?",
+        "options": [
+          "7. veku",
+          "8. veku",
+          "9. veku",
+          "10. veku"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icult-sr-0032",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "tradicija",
+    "difficulty": 1,
+    "active": false,
+    "source_name": "In-Cult — Kviz pitanja sa ponuđenim odgovorima (RS)",
+    "source_url": "https://www.in-cult-game.eu/PDFs/Quiz_Questions-with-Solutions_RS.pdf",
+    "verified_at": "2026-12-23",
+    "payload": {
+      "correct_answer": "6. maja"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kog datuma u maju se u Srbiji slavi Đurđevdan?",
+        "options": [
+          "4. maja",
+          "5. maja",
+          "6. maja",
+          "7. maja"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "source_quiz": "Kviz 4"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RuneClash · Urednički panel</title>
+<style>
+:root{color-scheme:dark}body{margin:0;background:#101923;color:#eef3ff;font:15px system-ui;padding:18px}
+main{max-width:980px;margin:auto}.card{background:#1b2b38;border:1px solid #35505d;border-radius:14px;padding:16px;margin:12px 0}
+input,textarea,select,button{font:inherit;padding:10px;border-radius:9px;border:1px solid #49606b;background:#10202a;color:white;width:100%;box-sizing:border-box;margin:5px 0}
+button{cursor:pointer;background:#344e73;font-weight:700}.approve{background:#236b52}.reject{background:#80394b}.checked{background:#725a2c}
+.meta{color:#b5c5d0;font-size:13px;overflow-wrap:anywhere}.actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.small{font-size:12px;color:#bdc9d4}
+label{display:block;margin-top:8px}.payload{white-space:pre-wrap;overflow-wrap:anywhere;background:#101d27;padding:10px;border-radius:8px}
+@media(max-width:620px){.fields,.actions{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>RuneClash — urednički panel</h1>
+<p class="small">Samo korisnici sa Supabase app_metadata.role = admin mogu da pregledaju i odobravaju zadatke. Proveri izvor i licencu pre odobravanja. Odobrenje aktivira zadatak.</p>
+<section class="card">
+<h2>Prijava</h2>
+<label>Supabase URL</label><input id="url" placeholder="https://....supabase.co">
+<label>Javni publishable/anon ključ</label><input id="key" placeholder="Supabase publishable/anon key">
+<label>E-pošta urednika</label><input id="email" type="email" autocomplete="username">
+<label>Lozinka</label><input id="password" type="password" autocomplete="current-password">
+<button id="login">Prijavi se</button><p id="status" class="small" aria-live="polite"></p>
+</section>
+<section>
+<div class="actions">
+<button id="refresh">Učitaj zadatke</button><button id="reports">Prijave grešaka</button>
+<select id="filter"><option value="predlog">Predlozi</option><option value="provereno">Provereno</option><option value="odbijeno">Odbijeno</option><option value="odobreno">Odobreno</option></select>
+</div>
+<div id="queue"></div>
+</section>
+</main>
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.49.1';
+let db=null;
+const $=s=>document.querySelector(s);
+const status=t=>$('#status').textContent=t;
+const node=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
+$('#login').onclick=async()=>{
+ try{
+  db=createClient($('#url').value.trim(),$('#key').value.trim());
+  const {error}=await db.auth.signInWithPassword({email:$('#email').value,password:$('#password').value});
+  if(error)throw error;
+  status('Prijava uspešna. Učitavam predloge…');await load();
+ }catch(e){status('Greška: '+e.message);}
+};
+async function call(body){
+ const {data:{session}}=await db.auth.getSession();
+ if(!session)throw Error('Prijava je istekla.');
+ const {data,error}=await db.functions.invoke('content-editorial',{body});
+ if(error)throw error;
+ return data;
+}
+function field(parent,labelText,id,value,type='text',placeholder=''){
+ const wrap=node('label','',labelText);
+ const input=node('input');input.id=id;input.type=type;input.value=value||'';input.placeholder=placeholder;
+ wrap.append(input);parent.append(wrap);return input;
+}
+function makeCard(task){
+ const tr=(task.task_translations||[]).find(x=>x.locale==='sr')||{};
+ const card=node('article','card');
+ card.append(node('h3','',tr.prompt||task.id));
+ card.append(node('p','meta','ID: '+task.id+' · '+task.round_type+' · '+task.category+' · težina '+task.difficulty));
+ if(tr.options?.length)card.append(node('p','', 'Odgovori: '+tr.options.join(' / ')));
+ const payload=node('details');const summary=node('summary','', 'Prikaži ceo zadatak');payload.append(summary,node('pre','payload',JSON.stringify(task.payload,null,2)));card.append(payload);
+ const fields=node('div','fields');
+ const sourceName=field(fields,'Naziv izvora','sourceName-'+task.id,task.source_name,'text','Npr. Wikidata / zvanični izvor / RuneClash original');
+ const sourceUrl=field(fields,'HTTPS adresa izvora','sourceUrl-'+task.id,task.source_url,'url','https://…');
+ const sourceRef=field(fields,'Oznaka izvora / Q-ID','sourceRef-'+task.id,task.source_ref,'text','Npr. Q-ID ili identifikator');
+ const sourceLicense=field(fields,'Licenca','sourceLicense-'+task.id,task.source_license,'text','Npr. CC0 1.0 ili RuneClash original');
+ const verifiedAt=field(fields,'Datum provere','verifiedAt-'+task.id,(task.verified_at||'').slice(0,10),'date');
+ const generatorVersion=field(fields,'Verzija generatora','generatorVersion-'+task.id,task.generator_version,'text','Samo za algoritamske zadatke');
+ card.append(fields);
+ const reason=node('textarea');reason.rows=2;reason.placeholder='Napomena urednika ili razlog odbijanja';card.append(node('label','', 'Beleška / razlog'),reason);
+ const actions=node('div','actions');
+ const checked=node('button','checked','Označi provereno');
+ const approve=node('button','approve','Odobri i aktiviraj');
+ const reject=node('button','reject','Odbij');
+ actions.append(checked,approve,reject);card.append(actions);
+ const metadata=()=>({
+  sourceName:sourceName.value.trim(),sourceUrl:sourceUrl.value.trim(),sourceRef:sourceRef.value.trim(),
+  sourceLicense:sourceLicense.value.trim(),verifiedAt:verifiedAt.value,generatorVersion:generatorVersion.value.trim()
+ });
+ checked.onclick=()=>review(task.id,'provereno',reason.value,metadata());
+ approve.onclick=()=>review(task.id,'odobreno',reason.value,metadata());
+ reject.onclick=()=>review(task.id,'odbijeno',reason.value,metadata());
+ return card;
+}
+async function load(){
+ if(!db)return;
+ try{
+  const data=await call({action:'list',status:$('#filter').value});
+  $('#queue').replaceChildren(...(data.tasks||[]).map(makeCard));
+  status('Prikazano zadataka: '+(data.tasks||[]).length);
+ }catch(e){status('Greška: '+e.message);}
+}
+async function review(taskId,statusValue,reason,metadata){
+ try{
+  await call({action:'review',taskId,status:statusValue,reason,...metadata});
+  status(statusValue==='odobreno'?'Zadatak je odobren i aktiviran.':'Status sačuvan: '+statusValue);
+  await load();
+ }catch(e){status('Greška: '+e.message);}
+}
+$('#refresh').onclick=load;$('#filter').onchange=load;
+$('#reports').onclick=async()=>{
+ try{
+  const data=await call({action:'reports'});const cards=(data.reports||[]).map(r=>{
+   const card=node('article','card');card.append(node('h3','', 'Prijava · zadatak '+r.task_id));
+   card.append(node('p','',r.report_text));card.append(node('p','meta','Vreme: '+r.created_at+' · status: '+r.status));return card;
+  });
+  $('#queue').replaceChildren(...cards);status('Otvorene prijave: '+cards.length);
+ }catch(e){status('Greška: '+e.message);}
+};
+</script>
+</body>
+</html>

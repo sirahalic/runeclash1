@@ -1,0 +1,959 @@
+[
+  {
+    "id": "pyt-sr-000304",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Indija",
+      "source_name": "United Nations Data",
+      "source_url": "https://data.un.org/legacy/en/iso/in.html"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja država ima najviše stanovnika prema procenama UN za 2025. godinu?",
+        "options": [
+          "Indija",
+          "SAD",
+          "Indonezija",
+          "Kina"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "explanation": "Indija"
+        }
+      }
+    ],
+    "source_name": "United Nations Data",
+    "source_url": "https://data.un.org/legacy/en/iso/in.html",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000305",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Pariz",
+      "source_name": "Encyclopaedia Britannica",
+      "source_url": "https://www.britannica.com/place/Seine-River"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kroz koji glavni grad protiče reka Sena?",
+        "options": [
+          "Rim",
+          "Pariz",
+          "Berlin",
+          "Brisel"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "explanation": "Pariz"
+        }
+      }
+    ],
+    "source_name": "Encyclopaedia Britannica",
+    "source_url": "https://www.britannica.com/place/Seine-River",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000306",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Jadransko",
+      "source_name": "Encyclopaedia Britannica",
+      "source_url": "https://www.britannica.com/place/Adriatic-Sea"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje more se nalazi između Apeninskog i Balkanskog poluostrva?",
+        "options": [
+          "Egejsko",
+          "Crno",
+          "Jadransko",
+          "Baltičko"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "explanation": "Jadransko"
+        }
+      }
+    ],
+    "source_name": "Encyclopaedia Britannica",
+    "source_url": "https://www.britannica.com/place/Adriatic-Sea",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000308",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Otava",
+      "source_name": "Government of Canada",
+      "source_url": "https://www.canada.ca/en/canadian-heritage/services/capital.html"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je glavni grad Kanade?",
+        "options": [
+          "Toronto",
+          "Vankuver",
+          "Montreal",
+          "Otava"
+        ],
+        "answer_index": 3,
+        "extra": {
+          "explanation": "Otava"
+        }
+      }
+    ],
+    "source_name": "Government of Canada",
+    "source_url": "https://www.canada.ca/en/canadian-heritage/services/capital.html",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000309",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Geografija",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Vatikan",
+      "source_name": "Encyclopaedia Britannica",
+      "source_url": "https://www.britannica.com/place/Vatican-City"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je najmanja suverena država na svetu po površini?",
+        "options": [
+          "Vatikan",
+          "Monako",
+          "San Marino",
+          "Lihtenštajn"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "explanation": "Vatikan"
+        }
+      }
+    ],
+    "source_name": "Encyclopaedia Britannica",
+    "source_url": "https://www.britannica.com/place/Vatican-City",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000312",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "1989.",
+      "source_name": "Encyclopaedia Britannica",
+      "source_url": "https://www.britannica.com/topic/Berlin-Wall"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje godine je otvorena granica kod Berlinskog zida, čime je počeo njegov pad?",
+        "options": [
+          "1987.",
+          "1989.",
+          "1993.",
+          "1991."
+        ],
+        "answer_index": 1,
+        "extra": {
+          "explanation": "1989."
+        }
+      }
+    ],
+    "source_name": "Encyclopaedia Britannica",
+    "source_url": "https://www.britannica.com/topic/Berlin-Wall",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000313",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Vuk Stefanović Karadžić",
+      "source_name": "Encyclopaedia Britannica",
+      "source_url": "https://www.britannica.com/biography/Vuk-Stefanovic-Karadzic"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je reformisao srpski književni jezik i pravopis u 19. veku?",
+        "options": [
+          "Đura Daničić",
+          "Dositej Obradović",
+          "Vuk Stefanović Karadžić",
+          "Jovan Sterija Popović"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "explanation": "Vuk Stefanović Karadžić"
+        }
+      }
+    ],
+    "source_name": "Encyclopaedia Britannica",
+    "source_url": "https://www.britannica.com/biography/Vuk-Stefanovic-Karadzic",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000314",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Konstantin i Licinije",
+      "source_name": "Fordham University Medieval Sourcebook",
+      "source_url": "https://sourcebooks.fordham.edu/source/edict-milan.asp"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji rimski carevi su se 313. godine dogovorili o verskoj toleranciji poznatoj kao Milanski sporazum?",
+        "options": [
+          "Neron i Trajan",
+          "Marko Aurelije i Komod",
+          "Dioklecijan i Galerije",
+          "Konstantin i Licinije"
+        ],
+        "answer_index": 3,
+        "extra": {
+          "explanation": "Konstantin i Licinije"
+        }
+      }
+    ],
+    "source_name": "Fordham University Medieval Sourcebook",
+    "source_url": "https://sourcebooks.fordham.edu/source/edict-milan.asp",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000316",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Stari Egipćani",
+      "source_name": "UNESCO World Heritage Centre",
+      "source_url": "https://whc.unesco.org/en/list/86/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja drevna civilizacija je izgradila piramide u Gizi?",
+        "options": [
+          "Stari Egipćani",
+          "Vavilonci",
+          "Rimljani",
+          "Maje"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "explanation": "Stari Egipćani"
+        }
+      }
+    ],
+    "source_name": "UNESCO World Heritage Centre",
+    "source_url": "https://whc.unesco.org/en/list/86/",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000317",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Đorđe Petrović Karađorđe",
+      "source_name": "Encyclopaedia Britannica",
+      "source_url": "https://www.britannica.com/event/Serbian-Revolution"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je predvodio Prvi srpski ustanak koji je počeo 1804. godine?",
+        "options": [
+          "Miloš Obrenović",
+          "Đorđe Petrović Karađorđe",
+          "Stevan Sinđelić",
+          "Hajduk Veljko"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "explanation": "Đorđe Petrović Karađorđe"
+        }
+      }
+    ],
+    "source_name": "Encyclopaedia Britannica",
+    "source_url": "https://www.britannica.com/event/Serbian-Revolution",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000318",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "1912.",
+      "source_name": "Encyclopaedia Britannica",
+      "source_url": "https://www.britannica.com/topic/Titanic"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koje godine je potonuo putnički brod Titanik?",
+        "options": [
+          "1910.",
+          "1914.",
+          "1912.",
+          "1918."
+        ],
+        "answer_index": 2,
+        "extra": {
+          "explanation": "1912."
+        }
+      }
+    ],
+    "source_name": "Encyclopaedia Britannica",
+    "source_url": "https://www.britannica.com/topic/Titanic",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000319",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Istorija",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Johan Gutenberg",
+      "source_name": "Encyclopaedia Britannica",
+      "source_url": "https://www.britannica.com/biography/Johannes-Gutenberg"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko se najčešće navodi kao pionir evropske štampe pokretnim metalnim slovima u 15. veku?",
+        "options": [
+          "Leonardo da Vinči",
+          "Galileo Galilej",
+          "Džejms Vat",
+          "Johan Gutenberg"
+        ],
+        "answer_index": 3,
+        "extra": {
+          "explanation": "Johan Gutenberg"
+        }
+      }
+    ],
+    "source_name": "Encyclopaedia Britannica",
+    "source_url": "https://www.britannica.com/biography/Johannes-Gutenberg",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000320",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Au",
+      "source_name": "Royal Society of Chemistry",
+      "source_url": "https://www.rsc.org/periodic-table/element/79/gold"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji je hemijski simbol za zlato?",
+        "options": [
+          "Au",
+          "Fe",
+          "Pb",
+          "Ag"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "explanation": "Au"
+        }
+      }
+    ],
+    "source_name": "Royal Society of Chemistry",
+    "source_url": "https://www.rsc.org/periodic-table/element/79/gold",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000322",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "206",
+      "source_name": "Cleveland Clinic",
+      "source_url": "https://my.clevelandclinic.org/health/body/25130-human-skeleton"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko kostiju se najčešće navodi za odraslog čoveka?",
+        "options": [
+          "186",
+          "206",
+          "226",
+          "256"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "explanation": "206"
+        }
+      }
+    ],
+    "source_name": "Cleveland Clinic",
+    "source_url": "https://my.clevelandclinic.org/health/body/25130-human-skeleton",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000323",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Ugljen-dioksid",
+      "source_name": "Encyclopaedia Britannica",
+      "source_url": "https://www.britannica.com/science/photosynthesis"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji gas biljke uzimaju iz vazduha tokom fotosinteze?",
+        "options": [
+          "Kiseonik",
+          "Azot",
+          "Ugljen-dioksid",
+          "Vodonik"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "explanation": "Ugljen-dioksid"
+        }
+      }
+    ],
+    "source_name": "Encyclopaedia Britannica",
+    "source_url": "https://www.britannica.com/science/photosynthesis",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000324",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Gepard",
+      "source_name": "Smithsonian's National Zoo",
+      "source_url": "https://nationalzoo.si.edu/animals/cheetah"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je najbrža kopnena životinja u kratkom sprintu?",
+        "options": [
+          "Lav",
+          "Antilopa",
+          "Konj",
+          "Gepard"
+        ],
+        "answer_index": 3,
+        "extra": {
+          "explanation": "Gepard"
+        }
+      }
+    ],
+    "source_name": "Smithsonian's National Zoo",
+    "source_url": "https://nationalzoo.si.edu/animals/cheetah",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000325",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "100 °C",
+      "source_name": "NIST Chemistry WebBook",
+      "source_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=4"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Na kojoj temperaturi čista voda ključa pri standardnom atmosferskom pritisku od 1 atm?",
+        "options": [
+          "100 °C",
+          "90 °C",
+          "110 °C",
+          "120 °C"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "explanation": "100 °C"
+        }
+      }
+    ],
+    "source_name": "NIST Chemistry WebBook",
+    "source_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=4",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000327",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Vitamin D",
+      "source_name": "NIH Office of Dietary Supplements",
+      "source_url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji vitamin koža može da sintetiše pod uticajem UVB zračenja?",
+        "options": [
+          "Vitamin A",
+          "Vitamin D",
+          "Vitamin C",
+          "Vitamin B12"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "explanation": "Vitamin D"
+        }
+      }
+    ],
+    "source_name": "NIH Office of Dietary Supplements",
+    "source_url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000328",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Plavi kit",
+      "source_name": "Natural History Museum",
+      "source_url": "https://www.nhm.ac.uk/discover/blue-whale.html"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koja je najveća životinja za koju se zna da je ikada živela na Zemlji?",
+        "options": [
+          "Afrički slon",
+          "Tiranosaurus",
+          "Plavi kit",
+          "Kit-ajkula"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "explanation": "Plavi kit"
+        }
+      }
+    ],
+    "source_name": "Natural History Museum",
+    "source_url": "https://www.nhm.ac.uk/discover/blue-whale.html",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000329",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Nauka i priroda",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Albert Ajnštajn",
+      "source_name": "Nobel Prize",
+      "source_url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji naučnik je razvio specijalnu i opštu teoriju relativnosti?",
+        "options": [
+          "Stiven Hoking",
+          "Isak Njutn",
+          "Nils Bor",
+          "Albert Ajnštajn"
+        ],
+        "answer_index": 3,
+        "extra": {
+          "explanation": "Albert Ajnštajn"
+        }
+      }
+    ],
+    "source_name": "Nobel Prize",
+    "source_url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000332",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Vilijam Šekspir",
+      "source_name": "Folger Shakespeare Library",
+      "source_url": "https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je napisao tragediju „Romeo i Julija“?",
+        "options": [
+          "Vilijam Šekspir",
+          "Džordž Bajron",
+          "Oskar Vajld",
+          "Čarls Dikens"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "explanation": "Vilijam Šekspir"
+        }
+      }
+    ],
+    "source_name": "Folger Shakespeare Library",
+    "source_url": "https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000334",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Antoan de Sent Egziperi",
+      "source_name": "The Little Prince official website",
+      "source_url": "https://www.lepetitprince.com/en/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je autor novele „Mali princ“?",
+        "options": [
+          "Žil Vern",
+          "Antoan de Sent Egziperi",
+          "Viktor Igo",
+          "Alber Kami"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "explanation": "Antoan de Sent Egziperi"
+        }
+      }
+    ],
+    "source_name": "The Little Prince official website",
+    "source_url": "https://www.lepetitprince.com/en/",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000339",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Književnost i umetnost",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Vinsent van Gog",
+      "source_name": "The Museum of Modern Art",
+      "source_url": "https://www.moma.org/collection/works/79802"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Ko je naslikao „Zvezdanu noć“ (The Starry Night)?",
+        "options": [
+          "Klod Mone",
+          "Pablo Pikaso",
+          "Vinsent van Gog",
+          "Salvador Dali"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "explanation": "Vinsent van Gog"
+        }
+      }
+    ],
+    "source_name": "The Museum of Modern Art",
+    "source_url": "https://www.moma.org/collection/works/79802",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000341",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film, muzika i sport",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "5",
+      "source_name": "FIBA",
+      "source_url": "https://www.fiba.basketball/documents"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko igrača jednog košarkaškog tima istovremeno igra na terenu?",
+        "options": [
+          "7",
+          "4",
+          "6",
+          "5"
+        ],
+        "answer_index": 3,
+        "extra": {
+          "explanation": "5"
+        }
+      }
+    ],
+    "source_name": "FIBA",
+    "source_url": "https://www.fiba.basketball/documents",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000344",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film, muzika i sport",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Hogvorts",
+      "source_name": "Wizarding World",
+      "source_url": "https://www.wizardingworld.com/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Kako se zove škola čarobnjaštva koju pohađa Hari Poter?",
+        "options": [
+          "Hogvorts",
+          "Durmstrang",
+          "Ilvermorny",
+          "Bobatons"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "explanation": "Hogvorts"
+        }
+      }
+    ],
+    "source_name": "Wizarding World",
+    "source_url": "https://www.wizardingworld.com/",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000346",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film, muzika i sport",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Emir Kusturica",
+      "source_name": "Festival de Cannes",
+      "source_url": "https://www.festival-cannes.com/en/artist/emir-kusturica/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji srpski reditelj je osvojio Zlatnu palmu u Kanu 1985. i 1995. godine?",
+        "options": [
+          "Goran Paskaljević",
+          "Emir Kusturica",
+          "Slobodan Šijan",
+          "Srđan Dragojević"
+        ],
+        "answer_index": 1,
+        "extra": {
+          "explanation": "Emir Kusturica"
+        }
+      }
+    ],
+    "source_name": "Festival de Cannes",
+    "source_url": "https://www.festival-cannes.com/en/artist/emir-kusturica/",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000347",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film, muzika i sport",
+    "difficulty": 2,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Hokeju na ledu",
+      "source_name": "National Hockey League",
+      "source_url": "https://www.nhl.com/stanley-cup"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "U kom sportu se dodeljuje trofej Stenli kup (Stanley Cup)?",
+        "options": [
+          "Košarci",
+          "Američkom fudbalu",
+          "Hokeju na ledu",
+          "Bejzbolu"
+        ],
+        "answer_index": 2,
+        "extra": {
+          "explanation": "Hokeju na ledu"
+        }
+      }
+    ],
+    "source_name": "National Hockey League",
+    "source_url": "https://www.nhl.com/stanley-cup",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000348",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film, muzika i sport",
+    "difficulty": 3,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "Rasel Krou",
+      "source_name": "American Film Institute",
+      "source_url": "https://catalog.afi.com/Film/54074-GLADIATOR"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koji glumac tumači Maksimusa u filmu „Gladijator“ iz 2000. godine?",
+        "options": [
+          "Mel Gibson",
+          "Bred Pit",
+          "Džerard Batler",
+          "Rasel Krou"
+        ],
+        "answer_index": 3,
+        "extra": {
+          "explanation": "Rasel Krou"
+        }
+      }
+    ],
+    "source_name": "American Film Institute",
+    "source_url": "https://catalog.afi.com/Film/54074-GLADIATOR",
+    "verified_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "pyt-sr-000349",
+    "round_type": "pitanja",
+    "arena_scope": "global",
+    "category": "Film, muzika i sport",
+    "difficulty": 1,
+    "active": false,
+    "payload": {
+      "type": "multiple_choice",
+      "correct_answer": "12 minuta",
+      "source_name": "NBA Official Rules",
+      "source_url": "https://official.nba.com/rule-no-5-scoring-and-timing/"
+    },
+    "translations": [
+      {
+        "locale": "sr",
+        "prompt": "Koliko minuta traje jedna regularna četvrtina NBA utakmice?",
+        "options": [
+          "12 minuta",
+          "15 minuta",
+          "8 minuta",
+          "10 minuta"
+        ],
+        "answer_index": 0,
+        "extra": {
+          "explanation": "12 minuta"
+        }
+      }
+    ],
+    "source_name": "NBA Official Rules",
+    "source_url": "https://official.nba.com/rule-no-5-scoring-and-timing/",
+    "verified_at": "2026-12-23T00:00:00Z"
+  }
+]

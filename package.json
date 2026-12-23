@@ -7,14 +7,19 @@
     "build": "vite build",
     "preview": "vite preview",
     "import:content": "node scripts/import-content.mjs",
-    "validate:content": "node scripts/validate-content.mjs"
+    "validate:content": "node scripts/validate-content.mjs",
+    "test:security": "node --test tests/security/*.test.mjs tests/pitanja-client.test.mjs tests/matchmaking-client.test.mjs tests/match-orchestration.test.mjs tests/slagalica-client.test.mjs tests/memorystrike-client.test.mjs tests/kombinacije-client.test.mjs tests/spojnice-client.test.mjs tests/slagalica-importer-orchestration.test.mjs tests/asocijacije-client.test.mjs tests/reconnect.test.mjs tests/tiebreak.test.mjs tests/friend-invites.test.mjs tests/pitanja-preparation.test.mjs",
+    "import:wikidata": "node scripts/import-wikidata.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",
     "@capacitor/core": "^6.2.0",
-    "@capacitor/ios": "^6.2.0"
+    "@capacitor/ios": "^6.2.0",
+    "@supabase/supabase-js": "^2.49.1"
   },
   "devDependencies": {
-    "vite": "^5.4.0"
+    "vite": "^5.4.0",
+    "@capacitor/cli": "^6.2.0",
+    "typescript": "^5.7.3"
   }
 }
