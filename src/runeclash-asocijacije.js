@@ -42,9 +42,13 @@ async function refresh(){
 async function perform(action,extra){
  if(!active||busy||remaining()<=0||penalty()>0)return;
  busy=true;
- try{await request(action,extra);await refresh()}
+ try{await request(action,extra)}
  catch(error){const el=$("#asocFeedback");if(el)el.textContent=error.message||"Server nije prihvatio potez."}
- finally{busy=false;draw()}
+ finally{
+  busy=false;
+  try{await refresh()}catch(error){const el=$("#asocFeedback");if(el)el.textContent=error.message||"Veza je prekinuta."}
+  draw();
+ }
 }
 async function reveal(column){return perform("reveal",{column})}
 async function submitColumn(column){
