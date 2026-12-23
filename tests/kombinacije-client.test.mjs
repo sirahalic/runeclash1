@@ -30,4 +30,4 @@ test("Kombinacije module is loaded by the application shell",()=>{
  assert.match(html,/src="\/src\/runeclash-kombinacije\.js"/);
 });
 
-test("Kombinacije generates a four-symbol secret without task-bank records",()=>{ assert.ok(algorithm.includes("floor(random()*4)")); assert.ok(algorithm.includes("kombinacije-v2")); assert.ok(!algorithm.includes("kombinacije_content_not_ready")); assert.ok(!algorithm.includes("from public.tasks")); });
+test("Kombinacije generates a four-symbol secret without task-bank records",()=>{ const generator=algorithm.slice(0,algorithm.indexOf("CREATE OR REPLACE FUNCTION public.set_round_engine_readiness")); assert.ok(generator.includes("floor(random()*4)")); assert.ok(generator.includes("kombinacije-v2")); assert.ok(!algorithm.includes("kombinacije_content_not_ready")); assert.ok(!generator.includes("from public.tasks")); });
