@@ -257,10 +257,9 @@ begin
     return jsonb_build_object('advanced', false);
   end if;
 
-  select count(*) into v_players
+  select case when bot_opponent then 1 else 2 end into v_players
   from public.matches
-  where id = p_match_id and status = 'active'
-    and player_a is not null and player_b is not null;
+  where id = p_match_id and status = 'active';
 
   select count(*) into v_answers
   from public.match_moves
